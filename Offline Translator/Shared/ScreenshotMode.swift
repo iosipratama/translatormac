@@ -69,6 +69,7 @@ enum ScreenshotMode {
         case "ja": japaneseTrip
         case "zh-Hans": chineseTrip
         case "ko": koreanTrip
+        case "de": germanTrip
         default: sampleTrip
         }
     }
@@ -217,6 +218,55 @@ enum ScreenshotMode {
         Sample(source: "fr", target: "ko",
                text: "Le musée est fermé le mardi. Les billets réservés en ligne sont valables toute la journée.",
                translation: "박물관은 화요일에 휴관합니다. 온라인으로 예약한 티켓은 하루 종일 유효합니다.",
+               hoursAgo: 122),
+    ]
+
+    /// A traveller from Germany, newest first: Tokyo today, Barcelona
+    /// before it. Translations come from Apple's on-device models.
+    private static let germanTrip: [Sample] = [
+        Sample(source: "de", target: "ja",
+               text: "Können wir nach dem Auschecken unser Gepäck bis zum Abend hierlassen?",
+               translation: "チェックアウト後、荷物をここで夕方まで預けてもらえますか？",
+               hoursAgo: 0.2, isSaved: true),
+        Sample(source: "ja", target: "de",
+               text: "朝食は2階のレストランで、7時から10時までです。",
+               translation: "Das Frühstück findet im Restaurant im 2. Stock von 7 bis 10 Uhr statt.",
+               hoursAgo: 1.4),
+        Sample(source: "de", target: "ja",
+               text: "Kann ich mit Karte bezahlen?",
+               translation: "カードで支払えますか？",
+               hoursAgo: 3, isSaved: true),
+        Sample(source: "de", target: "ja",
+               text: "Zum Meiji-Jingu, bitte.",
+               translation: "明治神宮へお願いします。",
+               hoursAgo: 5, isSaved: true),
+        Sample(source: "ja", target: "de",
+               text: "台風の影響で、明日の新幹線は午前中運休となります。",
+               translation: "Aufgrund des Taifuns wird der Shinkansen morgen am Vormittag ausgesetzt.",
+               hoursAgo: 20),
+        Sample(source: "de", target: "ja",
+               text: "Ich bin allergisch gegen Krebstiere. Sind in diesem Gericht Garnelen oder Krabben?",
+               translation: "私は甲殻類にアレルギーがあります。この料理にはエビやカニが入っていますか？",
+               hoursAgo: 26, isSaved: true),
+        Sample(source: "de", target: "en",
+               text: "Mein Flug wurde gestrichen. Können Sie mich auf den frühesten Flug morgen umbuchen?",
+               translation: "My flight was cancelled. Can you rebook me for the earliest flight tomorrow?",
+               hoursAgo: 49, isSaved: true),
+        Sample(source: "en", target: "de",
+               text: "Boarding for your flight to Tokyo begins at gate 23 at 9:40 p.m.",
+               translation: "Der Einstieg für Ihren Flug nach Tokio beginnt um 21:40 Uhr am Gate 23.",
+               hoursAgo: 53),
+        Sample(source: "es", target: "de",
+               text: "Debido a una huelga, el servicio de metro estará reducido este jueves.",
+               translation: "Aufgrund eines Streiks wird der U-Bahn-Service diesen Donnerstag eingeschränkt sein.",
+               hoursAgo: 98),
+        Sample(source: "de", target: "es",
+               text: "Ist heute Abend um 20 Uhr noch ein Tisch für zwei auf der Terrasse frei?",
+               translation: "¿Hay todavía una mesa para dos en la terraza disponible esta noche a las 20 horas?",
+               hoursAgo: 100, isSaved: true),
+        Sample(source: "es", target: "de",
+               text: "La Sagrada Família abre a las 9. Las entradas compradas en línea no se pueden cambiar.",
+               translation: "Die Sagrada Família öffnet um 9 Uhr. Online gekaufte Tickets können nicht geändert werden.",
                hoursAgo: 122),
     ]
 
