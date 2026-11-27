@@ -82,7 +82,8 @@ if [[ $APP_LANG != en ]]; then
         LANGS_PAIR=(ja fr); LANGS="金曜日の夜7時に4名で予約したいです。静かな席はありますか？"
         PRIVATE_PAIR=(en ja); PRIVATE="Your appointment is confirmed for tomorrow at 10:00 a.m. Please bring your passport and insurance card to the front desk on the day."
         SAY_PAIR=(ja zh-Hans); SAY="甲殻類のアレルギーがあります。この料理にエビやカニは入っていますか？"
-        SAVED_ROW=4    # the Paris terrace table; Korean readings are letter-by-letter, so not shown off
+        SAVED_ROW=6    # the Paris terrace table; Korean readings are letter-by-letter, so not shown off
+        RECENT_PAIR=(ja en); RECENT_ROW=9    # the Paris rail strike notice, French into Japanese, no reading
         ;;
     *) echo "No localized set for $APP_LANG yet"; exit 1 ;;
     esac
@@ -100,6 +101,11 @@ if [[ $APP_LANG != en ]]; then
     app -e 'keystroke "3" using command down'; sleep 2
     select_row $SAVED_ROW
     shot 5-save-the-phrases
+    echo "Extra: Recent, for a history screen"
+    launch $RECENT_PAIR NO
+    app -e 'keystroke "2" using command down'; sleep 2
+    select_row $RECENT_ROW
+    shot 6-recent
     echo "Done: $OUT"
     exit 0
 fi
