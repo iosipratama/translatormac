@@ -51,42 +51,61 @@ enum ProPlan: String, CaseIterable, Identifiable, Sendable {
         }
     }
 
+    /// The line under the plan's name.
+    var tagline: LocalizedStringResource {
+        switch self {
+        case .weekly: "Cancel anytime"
+        case .yearly: "Cancel anytime"
+        case .lifetime: "Pay once"
+        }
+    }
+
     var callToAction: LocalizedStringResource {
         switch self {
         case .weekly: "Start Weekly Plan"
-        case .yearly: "Start Yearly Plan"
+        case .yearly: "Continue"
         case .lifetime: "Buy Lifetime"
         }
     }
 
-    /// The terms under the button, in plain words.
+    /// The terms under the button, in plain words. For a subscription,
+    /// together with the price and period on the plan's row, these are the
+    /// auto-renewal terms App Review asks for: what it costs, how often,
+    /// and that it renews until cancelled.
     var terms: LocalizedStringResource {
         switch self {
-        case .weekly: "Renews automatically each week until you cancel. Cancel anytime in App Store settings."
-        case .yearly: "Renews automatically each year until you cancel. Cancel anytime in App Store settings."
-        case .lifetime: "One payment. No renewals."
+        case .weekly: "Renews every week. Cancel anytime."
+        case .yearly: "Renews every year. Cancel anytime."
+        case .lifetime: "One payment. No subscription."
         }
     }
 
-    /// "9.99 / year", "24.99 once".
+    /// A yearly price spread over 12 months, rounded to the currency's
+    /// smallest unit, which is why the note says "About".
+    nonisolated static func monthlyPrice(ofYearly price: Decimal, format: Decimal.FormatStyle.Currency) -> String {
+        (price / 12).formatted(format)
+    }
+
+    /// "9.99 / year"; Lifetime's tagline already says it's paid once.
     func priceLine(for product: Product) -> String {
         switch self {
         case .weekly: String(localized: "\(product.displayPrice) / week")
         case .yearly: String(localized: "\(product.displayPrice) / year")
-        case .lifetime: String(localized: "\(product.displayPrice) once")
+        case .lifetime: product.displayPrice
         }
     }
 
-    /// The line under the price that puts it in perspective.
-    func priceNote(for product: Product) -> String {
+    /// The line under the price that puts it in perspective; `nil` when
+    /// the price says it all.
+    func priceNote(for product: Product) -> String? {
         switch self {
         case .weekly:
             return String(localized: "Billed every week")
         case .yearly:
-            let monthly = (product.price / 12).formatted(product.priceFormatStyle)
+            let monthly = Self.monthlyPrice(ofYearly: product.price, format: product.priceFormatStyle)
             return String(localized: "About \(monthly) a month")
         case .lifetime:
-            return String(localized: "One-time purchase")
+            return nil
         }
     }
 }

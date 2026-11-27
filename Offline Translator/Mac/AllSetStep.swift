@@ -41,7 +41,7 @@ struct AllSetStep: View {
                 .keyboardShortcut(.defaultAction)
                 .disabled(model.isDownloading)
         }
-        .padding(EdgeInsets(top: 44, leading: 60, bottom: 12, trailing: 60))
+        .padding(EdgeInsets(top: 44, leading: 60, bottom: 36, trailing: 60))
     }
 
     /// The heading follows what's actually happening, so it never says
@@ -55,7 +55,8 @@ struct AllSetStep: View {
 
     private var phase: Phase {
         if model.requested.isEmpty { return .nothingChosen }
-        if model.isDownloading { return .downloading }
+        // Still prompting, or accepted and downloading in the background.
+        if model.isDownloading || !model.isFinished { return .downloading }
         return model.hasFailedDownloads ? .partlyDone : .done
     }
 
@@ -79,16 +80,16 @@ struct AllSetStep: View {
     private var title: LocalizedStringKey {
         switch phase {
         case .downloading: "Downloading languages…"
-        case .partlyDone: "Almost done"
+        case .partlyDone: "Some languages didn’t download"
         case .done, .nothingChosen: "You’re all set"
         }
     }
 
     private var subtitle: LocalizedStringKey {
         switch phase {
-        case .downloading: "Progress appears in a macOS window."
+        case .downloading: "macOS shows the download progress in a separate window."
         case .done: "These languages now work offline."
-        case .partlyDone: "Some languages didn’t download. Try again, or add them later in Settings."
+        case .partlyDone: "Try again, or add them later in Settings."
         case .nothingChosen: "You can download languages anytime in Settings."
         }
     }

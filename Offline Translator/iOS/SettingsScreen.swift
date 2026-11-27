@@ -28,6 +28,13 @@ struct SettingsScreen: View {
     @State private var isConfirmingClear = false
     @State private var isRestoring = false
     @State private var sampleSpeaker = TranslationSpeaker()
+    /// Whether this iPhone can use Apple Intelligence for translation. The
+    /// quality choice only exists when it can. It's hidden, not explained,
+    /// when Apple Intelligence is turned off: that was the person's choice,
+    /// and Fast works fully offline. While its models are still downloading
+    /// it's hidden too, and appears on its own once they're ready.
+    @State private var isBestAvailable = TranslationQuality.isBestAvailable
+    @Environment(\.scenePhase) private var scenePhase
 
     var body: some View {
         Form {
@@ -37,20 +44,33 @@ struct SettingsScreen: View {
                 Group {
                     Toggle("Translate as you type", isOn: $translatesAsYouType)
                     Toggle("Show pronunciation", isOn: $showsPronunciation)
-                    Toggle("Read results aloud after voice", isOn: $speaksAfterVoice)
+                    Toggle("Read translations aloud after you speak", isOn: $speaksAfterVoice)
                 }
                 .tint(.green)
-                Picker("Quality", selection: shownQuality) {
-                    ForEach(TranslationQuality.allCases) { quality in
-                        Text(quality.title).tag(quality)
+                if isBestAvailable {
+                    if TranslationQuality.isUnlocked {
+                        Picker("Quality", selection: $quality) {
+                            ForEach(TranslationQuality.allCases) { quality in
+                                Text(quality.title).tag(quality)
+                            }
+                        }
+                        .pickerStyle(.menu)
+                    } else {
+                        // Best quality is a Pro feature: Fast, with a tag.
+                        LabeledContent("Quality") {
+                            HStack(spacing: 8) {
+                                Text(TranslationQuality.fast.title)
+                                ProTag(feature: "Best quality")
+                            }
+                        }
                     }
                 }
-                .pickerStyle(.menu)
-                .disabled(!TranslationQuality.isBestAvailable)
             } header: {
                 Text("Translation")
             } footer: {
-                Text(qualityNote)
+                if isBestAvailable {
+                    Text(qualityNote)
+                }
             }
 
             Section("Voice") {
@@ -112,7 +132,7 @@ struct SettingsScreen: View {
                     restore()
                 } label: {
                     HStack {
-                        Text("Restore Purchase")
+                        Text("Restore Purchases")
                             .foregroundStyle(.textPrimary)
                         Spacer()
                         if isRestoring {
@@ -150,6 +170,13 @@ struct SettingsScreen: View {
         } message: {
             Text("This removes every translation in Recent. Saved translations are kept.")
         }
+        .onChange(of: scenePhase) { _, phase in
+            // Apple Intelligence may have been turned on or off meanwhile.
+            if phase == .active { isBestAvailable = TranslationQuality.isBestAvailable }
+        }
+        .onAppear {
+            isBestAvailable = TranslationQuality.isBestAvailable
+        }
         .onChange(of: quality) {
             Task { await inventory.reload() }
         }
@@ -160,17 +187,9 @@ struct SettingsScreen: View {
 
     // MARK: - Notes
 
-    /// Shows Fast while Best quality can't take effect, so the picker matches
-    /// what translation actually uses; the stored choice is kept for later.
-    private var shownQuality: Binding<TranslationQuality> {
-        Binding {
-            TranslationQuality.isBestAvailable ? quality : .fast
-        } set: { quality = $0 }
-    }
-
     private var qualityNote: String {
-        if let reason = TranslationQuality.bestUnavailableReason {
-            return String(localized: "Uses the languages downloaded to this iPhone. \(reason)")
+        guard TranslationQuality.isUnlocked else {
+            return String(localized: "Best quality uses Apple Intelligence for more natural translations, still offline. Included with Pro.")
         }
         switch quality {
         case .fast:
@@ -183,9 +202,7 @@ struct SettingsScreen: View {
     private var historyNote: LocalizedStringKey {
         // With history off, describing what's kept would be untrue.
         guard keepsHistory else { return "New translations aren’t added to Recent. Saved items still work." }
-        return purchases.hasPro
-            ? "Keeps your newest \(PlanLimits.proHistory) translations on this iPhone. Saved items are never removed."
-            : "Keeps your last \(PlanLimits.freeHistory) translations on this iPhone. Saved items are never removed."
+        return "Keeps your translations on this iPhone until you clear them. Saved translations are never deleted automatically."
     }
 
     private static var version: String {

@@ -13,9 +13,6 @@ struct PlanSection: View {
     @Environment(PurchaseStore.self) private var purchases
     @Environment(ProPresentation.self) private var pro
 
-    @Query(filter: #Predicate<TranslationHistory> { $0.isSaved })
-    private var saved: [TranslationHistory]
-
     @State private var isManagingSubscription = false
 
     var body: some View {
@@ -38,7 +35,7 @@ struct PlanSection: View {
                 }
             } footer: {
                 if purchases.hasRedundantSubscription {
-                    Text("You own Lifetime, so your subscription is no longer needed. Cancel it in Manage Subscription.")
+                    Text("Your yearly plan is still active. To avoid another charge, cancel it in Manage Subscription.")
                 }
             }
             .listRowBackground(Color.surface)
@@ -50,13 +47,22 @@ struct PlanSection: View {
             .listRowBackground(Color.clear)
             .listRowInsets(EdgeInsets())
 
-            Section {
-                LabeledContent("Translations today", value: "\(purchases.translationsUsedToday) of \(PlanLimits.freeTranslationsPerDay)")
-                LabeledContent("Saved", value: "\(saved.count) of \(PlanLimits.freeSaved)")
-            } footer: {
-                Text("Free plan · the daily count resets at midnight.")
+            if case .freeAccess(let end) = purchases.access {
+                Section {
+                    LabeledContent("Free days", value: String(localized: "Everything unlocked"))
+                } footer: {
+                    // The end is midnight, so name the last whole day instead.
+                    Text("Everything is unlocked through \(end.addingTimeInterval(-1), format: .dateTime.weekday(.wide).month().day()). Then the free plan gives you \(PlanLimits.freeTranslationsPerDay) translations a day.")
+                }
+                .listRowBackground(Color.surface)
+            } else {
+                Section {
+                    LabeledContent("Translations left today", value: "\(purchases.remainingFreeTranslations) of \(PlanLimits.freeTranslationsPerDay)")
+                } footer: {
+                    Text("Free translations reset at midnight.")
+                }
+                .listRowBackground(Color.surface)
             }
-            .listRowBackground(Color.surface)
         }
     }
 
@@ -127,7 +133,7 @@ struct PlanSection: View {
     private var planLine: String {
         #if DEBUG
         if purchases.debugPlan == .forcePro, purchases.activePlan == nil {
-            return "Forced on in Settings › Debug"
+            return "Pro, set in Settings › Debug"
         }
         #endif
         switch purchases.activePlan {

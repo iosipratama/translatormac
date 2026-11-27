@@ -18,6 +18,7 @@ struct LibraryScreen: View {
     @Environment(\.modelContext) private var modelContext
     @Environment(PurchaseStore.self) private var purchases
     @Environment(ProPresentation.self) private var pro
+    @Environment(ReviewPrompter.self) private var reviews
 
     @SceneStorage("libraryTab") private var tab: LibraryTab = .saved
     @AppStorage(SettingsKey.keepHistory) private var keepsHistory = true
@@ -75,13 +76,13 @@ struct LibraryScreen: View {
                 }
             }
         }
-        .confirmationDialog("Clear history?", isPresented: $isConfirmingClear, titleVisibility: .visible) {
+        .confirmationDialog("Clear all history?", isPresented: $isConfirmingClear, titleVisibility: .visible) {
             Button("Clear History", role: .destructive) {
                 model.historyWillClear()
                 store.clearRecent()
             }
         } message: {
-            Text("This removes every recent translation from this iPhone. Saved translations stay.")
+            Text("This removes every translation in Recent. Saved translations are kept.")
         }
         .toast($toast, bottomPadding: 8)
         .sensoryFeedback(.success, trigger: savedCount)
@@ -129,9 +130,13 @@ struct LibraryScreen: View {
                 Clipboard.copy(entry.sourceText)
             }
             Button("Read Aloud", systemImage: "speaker.wave.2") {
+                guard purchases.canUsePronunciation else {
+                    pro.present()
+                    return
+                }
                 model.speaker.speak(entry.translatedText, in: LanguageCatalog.language(forIdentifier: entry.targetLanguageID))
             }
-            Button(entry.isSaved ? "Unsave" : "Save", systemImage: entry.isSaved ? "star.slash" : "star") {
+            Button(entry.isSaved ? "Remove from Saved" : "Save", systemImage: entry.isSaved ? "star.slash" : "star") {
                 setSaved(entry, !entry.isSaved)
             }
             if tab == .recent {
@@ -147,19 +152,12 @@ struct LibraryScreen: View {
 
     @ViewBuilder
     private var footer: some View {
-        Group {
-            if hiddenRecentCount > 0, query.isEmpty {
-                Button("See your full history with Pro") { pro.present() }
-                    .font(.subheadline.weight(.semibold))
-                    .foregroundStyle(.accentForeground)
-            }
-            footerText
-                .font(.footnote)
-                .foregroundStyle(.textMuted)
-        }
-        .frame(maxWidth: .infinity)
-        .listRowBackground(Color.clear)
-        .listRowSeparator(.hidden)
+        footerText
+            .font(.footnote)
+            .foregroundStyle(.textMuted)
+            .frame(maxWidth: .infinity)
+            .listRowBackground(Color.clear)
+            .listRowSeparator(.hidden)
     }
 
     private var footerText: Text {
@@ -168,9 +166,6 @@ struct LibraryScreen: View {
         }
         switch tab {
         case .saved:
-            if let limit = purchases.savedLimit {
-                return Text("\(rows.count) of \(limit) saved · never deleted automatically")
-            }
             return Text("\(rows.count) saved · never deleted automatically")
         case .recent:
             return Text("^[\(rows.count) translation](inflect: true) · kept on this iPhone only")
@@ -196,7 +191,7 @@ struct LibraryScreen: View {
                 ContentUnavailableView {
                     Label("No translations yet", systemImage: "clock")
                 } description: {
-                    Text("Translations you finish, copy or save show up here. They stay on this iPhone.")
+                    Text("Translations you make show up here. They stay on this iPhone.")
                 } actions: {
                     startButton("Start Translating", action: showTranslate)
                 }
@@ -204,7 +199,7 @@ struct LibraryScreen: View {
                 ContentUnavailableView {
                     Label("No saved translations", systemImage: "star")
                 } description: {
-                    Text("Tap the star on any translation to keep it here. Saved items are never deleted automatically.")
+                    Text("Tap the star on any translation to keep it here. Saved translations are never deleted automatically.")
                 } actions: {
                     startButton("Start Translating", action: showTranslate)
                 }
@@ -227,11 +222,11 @@ struct LibraryScreen: View {
     // MARK: - Lists
 
     private var store: HistoryStore {
-        HistoryStore(context: modelContext, recentLimit: purchases.historyLimit)
+        HistoryStore(context: modelContext)
     }
 
     private var rows: [TranslationHistory] {
-        let base = tab == .saved ? saved : visibleRecent
+        let base = tab == .saved ? saved : everything
         let query = query.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !query.isEmpty else { return base }
         return base.filter {
@@ -247,24 +242,6 @@ struct LibraryScreen: View {
             .sorted { $0.savedDate > $1.savedDate }
     }
 
-    /// Everything, newest first, with unsaved entries past the plan's limit
-    /// held back. Those only exist after Pro ends, until the next
-    /// translation trims them.
-    private var visibleRecent: [TranslationHistory] {
-        guard !purchases.hasPro else { return everything }
-        var unsavedShown = 0
-        return everything.filter { entry in
-            guard !entry.isSaved else { return true }
-            unsavedShown += 1
-            return unsavedShown <= purchases.historyLimit
-        }
-    }
-
-    private var hiddenRecentCount: Int {
-        guard tab == .recent else { return 0 }
-        return everything.count - visibleRecent.count
-    }
-
     // MARK: - Actions
 
     private func open(_ entry: TranslationHistory) {
@@ -274,12 +251,13 @@ struct LibraryScreen: View {
 
     private func setSaved(_ entry: TranslationHistory, _ isSaved: Bool) {
         if isSaved {
-            guard store.canSave(limit: purchases.savedLimit) else {
+            guard purchases.canSaveNew else {
                 pro.present()
                 return
             }
             store.setSaved(entry, true)
             savedCount += 1
+            reviews.noteSaved(total: store.savedCount())
         } else {
             let savedAt = entry.savedAt
             store.setSaved(entry, false)

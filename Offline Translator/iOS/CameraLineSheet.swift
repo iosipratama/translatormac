@@ -18,6 +18,7 @@ struct CameraLineSheet: View {
     @Environment(\.modelContext) private var modelContext
     @Environment(\.dismiss) private var dismiss
     @Environment(PurchaseStore.self) private var purchases
+    @Environment(ReviewPrompter.self) private var reviews
 
     @State private var savedEntry: TranslationHistory?
     @State private var justCopied = false
@@ -56,20 +57,24 @@ struct CameraLineSheet: View {
 
             HStack(spacing: 12) {
                 RoundIconButton(
-                    title: model.speaker.isSpeaking ? "Stop" : "Read aloud",
+                    title: model.speaker.isSpeaking ? "Stop" : "Read Aloud",
                     systemImage: model.speaker.isSpeaking ? "stop.fill" : "speaker.wave.2.fill",
-                    isProminent: true
+                    isProminent: true,
+                    isLocked: !purchases.canUsePronunciation && !model.speaker.isSpeaking
                 ) {
                     if model.speaker.isSpeaking {
                         model.speaker.stop()
+                    } else if !purchases.canUsePronunciation {
+                        dismiss()
+                        needsPro()
                     } else {
                         model.speaker.speak(translation, in: target)
                     }
                 }
-                .disabled(!model.speaker.canSpeak(target))
+                .disabled(!model.speaker.canSpeak(target) && purchases.canUsePronunciation)
 
                 RoundIconButton(
-                    title: isSaved ? "Remove from Library" : "Save",
+                    title: isSaved ? "Remove from Saved" : "Save",
                     systemImage: isSaved ? "star.fill" : "star",
                     iconColor: isSaved ? .accentForeground : .textPrimary,
                     action: toggleSaved
@@ -103,12 +108,12 @@ struct CameraLineSheet: View {
 
     /// Saving keeps just this line, as its own entry in Library.
     private func toggleSaved() {
-        let store = HistoryStore(context: modelContext, recentLimit: purchases.historyLimit)
+        let store = HistoryStore(context: modelContext)
         if let entry = savedEntry, entry.isSaved {
             store.setSaved(entry, false)
             return
         }
-        guard store.canSave(limit: purchases.savedLimit) else {
+        guard purchases.canSaveNew else {
             dismiss()
             needsPro()
             return
@@ -122,5 +127,6 @@ struct CameraLineSheet: View {
         store.setSaved(entry, true)
         savedEntry = entry
         feedback += 1
+        reviews.noteSaved(total: store.savedCount())
     }
 }

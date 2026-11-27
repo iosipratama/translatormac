@@ -15,7 +15,7 @@ struct AppMenuCommands: Commands {
         CommandGroup(after: .appInfo) {
             // Pro owners find their plan in Settings › Pro instead.
             if !purchases.hasPro {
-                Button("Unlock Pro…") {
+                Button("Upgrade to Pro…") {
                     MainWindowAccess.bringForward()
                     pro.present()
                 }
@@ -79,10 +79,11 @@ struct TranslationCommands: Commands {
 
         CommandMenu("Translation") {
             Button("Translate Now") {
-                model?.requestTranslation()
+                model?.settle()
             }
             .keyboardShortcut(.return, modifiers: .command)
-            .disabled(model?.canTranslateNow != true)
+            // Stays available past the daily limit, where it offers Pro.
+            .disabled(model?.trimmedInput.isEmpty != false)
 
             Button("Swap Languages") {
                 model?.swapLanguages()
@@ -96,7 +97,8 @@ struct TranslationCommands: Commands {
                 model?.toggleSpeech()
             }
             .keyboardShortcut("s", modifiers: [.command, .option])
-            .disabled(model?.canSpeak != true && model?.speaker.isSpeaking != true)
+            // Without Pro it offers Pro, so it only needs a translation.
+            .disabled(model.map { $0.unlocksPro ? !$0.canSpeak && !$0.speaker.isSpeaking : $0.currentResult == nil } ?? true)
 
             Button(model?.isCurrentSaved == true ? "Remove from Saved" : "Save Translation") {
                 model?.toggleSaved()

@@ -17,6 +17,7 @@ struct HistoryContent: View {
     @Environment(\.undoManager) private var undoManager
     @Environment(PurchaseStore.self) private var purchases
     @Environment(ProPresentation.self) private var pro
+    @Environment(ReviewPrompter.self) private var reviews
     @Environment(\.openSettings) private var openSettings
     @AppStorage(SettingsKey.keepHistory) private var keepsHistory = true
     @State private var speaker = TranslationSpeaker()
@@ -215,11 +216,14 @@ struct HistoryContent: View {
             moveSelectionPast(entries)
         }
         for entry in entries where entry.isSaved != isSaved {
-            if isSaved, !store.canSave(limit: purchases.savedLimit) {
+            if isSaved, !purchases.canSaveNew {
                 pro.present()
                 return
             }
             store.setSaved(entry, isSaved, undoManager: undoManager)
+        }
+        if isSaved {
+            reviews.noteSaved(total: store.savedCount())
         }
     }
 
@@ -244,9 +248,6 @@ struct HistoryContent: View {
         HStack {
             if !searchText.isEmpty {
                 Text("^[\(items.count) result](inflect: true)")
-            } else if scope == .saved, let limit = purchases.savedLimit {
-                // The free plan's limit, shown before it's reached.
-                Text("\(items.count) of \(limit) saved · never deleted automatically")
             } else if scope == .saved {
                 Text("\(items.count) saved · never deleted automatically")
             } else {

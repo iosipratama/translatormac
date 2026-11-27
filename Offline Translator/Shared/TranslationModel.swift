@@ -14,7 +14,15 @@ import os
 ///
 /// Translation is live: the screen translates shortly after typing pauses,
 /// keeps the previous result visible while the next one is in flight, and
-/// records a translation to Recent once the person has settled on it.
+/// once the person has settled on a translation, counts it toward the free
+/// plan's daily limit and records it to Recent.
+///
+/// A translation is finished, and counts, the first time any of these
+/// happens to a result: ⌘⏎ (Done on iPhone), Copy, Speak, Save, showing it
+/// to someone, or typing pausing for 2 seconds. Each text counts once,
+/// however much it's edited; a new text starts when the old one is cleared
+/// or replaced in one go (see `TextSession`). Changing or swapping languages
+/// and opening an entry from Recent don't count again.
 @Observable
 final class TranslationModel {
 
@@ -47,6 +55,7 @@ final class TranslationModel {
 
     private let modelContext: ModelContext
     private let purchases: PurchaseStore
+    private let reviews: ReviewPrompter
 
     /// Owned here so the Translation menu can reach it through the model.
     @ObservationIgnored private(set) lazy var speaker = TranslationSpeaker()
@@ -147,18 +156,29 @@ final class TranslationModel {
     /// A pause ended before the translation arrived; record it when it does.
     private var wantsRecord = false
 
-    /// Whether the free tier has been charged for this editing session. Live
-    /// translation re-translates on every pause, so charging per request would
-    /// burn the allowance while typing one sentence.
+    /// Whether this text has been counted toward the free plan's daily
+    /// limit. Live translation re-translates on every pause, so counting per
+    /// request would burn the allowance while typing one sentence.
     private var sessionCounted = false
 
     private(set) var justCopied = false
 
+    // MARK: Pro
+
+    /// Bumped when the person reaches for something Pro unlocks, or for a new
+    /// translation past the daily limit; the window opens the Pro sheet.
+    private(set) var upgradePrompts = 0
+
+    /// The limit's prompt has been shown for this text, so pausing again
+    /// doesn't bring the sheet back while the person keeps editing.
+    private var promptedForLimit = false
+
     // MARK: - Setup
 
-    init(modelContext: ModelContext, purchases: PurchaseStore) {
+    init(modelContext: ModelContext, purchases: PurchaseStore, reviews: ReviewPrompter) {
         self.modelContext = modelContext
         self.purchases = purchases
+        self.reviews = reviews
 
         let defaults = UserDefaults.standard
         sourceLanguage = defaults.string(forKey: DefaultsKey.source)
@@ -296,10 +316,12 @@ final class TranslationModel {
         isAdjustingLanguages = false
 
         // The reverse translation is a new entry in Recent, not an edit of the
-        // one it came from.
+        // one it came from, but not a new text to count.
         currentRecord = nil
         if let translation {
+            let counted = sessionCounted
             inputText = translation
+            sessionCounted = counted
         }
         languagesDidChange()
     }
@@ -410,9 +432,10 @@ final class TranslationModel {
             return
         }
 
-        if oldValue.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
-            // Text went from empty to something: a new editing session.
+        if TextSession.isNewText(from: oldValue, to: inputText) {
+            // Started from empty, or the old text was replaced in one go.
             sessionCounted = false
+            promptedForLimit = false
             currentRecord = nil
         }
 
@@ -433,8 +456,12 @@ final class TranslationModel {
 
         recordTask = Task { [weak self] in
             try? await Task.sleep(for: Timing.pauseBeforeRecording)
-            guard !Task.isCancelled else { return }
-            self?.recordToRecent()
+            guard !Task.isCancelled, let self else { return }
+            if self.needsPro {
+                self.promptForLimit()
+            } else {
+                self.recordToRecent()
+            }
         }
     }
 
@@ -442,11 +469,19 @@ final class TranslationModel {
         inputText = ""
     }
 
-    /// The person is done typing (Done on the iPhone keyboard): translate now
-    /// if live translation is off, and count the translation as made.
+    /// The person is done typing (⌘⏎ on the Mac, Done on the iPhone
+    /// keyboard): translate now if needed, and count the translation as
+    /// finished.
     func settle() {
         guard !trimmedInput.isEmpty else { return }
         recordTask?.cancel()
+        if needsPro {
+            // Asked for explicitly, so the sheet opens even if a pause
+            // already showed it for this text.
+            promptedForLimit = false
+            promptForLimit()
+            return
+        }
         if currentResult == nil, !isTranslating || !translatesAsYouType {
             requestTranslation()
         }
@@ -479,6 +514,7 @@ final class TranslationModel {
         configuration = nil
         currentRecord = nil
         sessionCounted = false
+        promptedForLimit = false
         wantsRecord = false
         wantsSpeech = false
         speaker.stop()
@@ -486,14 +522,34 @@ final class TranslationModel {
 
     // MARK: - Translating
 
-    /// Whether the free tier allows this session to translate. A session that
-    /// has already been charged keeps working even after the allowance runs out.
+    /// Whether the free plan's limit blocks this text. A text that has
+    /// already been counted keeps working after the allowance runs out, so
+    /// nobody is cut off while editing it.
     var needsPro: Bool {
         !trimmedInput.isEmpty && !sessionCounted && !purchases.canTranslate
     }
 
     var canTranslateNow: Bool {
         !trimmedInput.isEmpty && !needsPro
+    }
+
+    /// Pro features and unlimited translations are available right now.
+    var unlocksPro: Bool {
+        purchases.access.unlocksPro
+    }
+
+    /// Opens the Pro sheet, for a locked feature.
+    func requestUpgrade() {
+        upgradePrompts += 1
+    }
+
+    /// Opens the Pro sheet once per text that the daily limit blocks. Only
+    /// when the person pauses or presses ⌘⏎, never mid-typing, and the
+    /// text stays as it is.
+    private func promptForLimit() {
+        guard !promptedForLimit else { return }
+        promptedForLimit = true
+        requestUpgrade()
     }
 
     /// Translates the current text right away; typing normally gets here after
@@ -507,6 +563,7 @@ final class TranslationModel {
             guard allowEmptyInput, needsPreparation else { return }
         } else {
             guard !needsPro else {
+                reviews.noteInterruption()
                 finishTranslating()
                 return
             }
@@ -566,10 +623,6 @@ final class TranslationModel {
             )
             finishTranslating()
 
-            if !sessionCounted {
-                sessionCounted = true
-                purchases.recordTranslation()
-            }
             if wantsRecord {
                 recordToRecent()
             }
@@ -625,9 +678,12 @@ final class TranslationModel {
     /// Each new reading starts at normal speed again.
     private(set) var speaksSlowly = false
 
+    /// Read-aloud is a Pro feature; without it, this offers Pro instead.
     func toggleSpeech() {
         if speaker.isSpeaking {
             speaker.stop()
+        } else if !purchases.canUsePronunciation {
+            requestUpgrade()
         } else if let result = currentResult {
             speaksSlowly = false
             speaker.speak(result.text, in: targetLanguage)
@@ -648,6 +704,8 @@ final class TranslationModel {
     /// Reads the translation aloud as soon as it's ready, as after speaking
     /// on iPhone.
     func speakWhenTranslated() {
+        // Without Pro, stay quiet rather than offering Pro unasked.
+        guard purchases.canUsePronunciation else { return }
         if currentResult != nil {
             if !speaker.isSpeaking { toggleSpeech() }
         } else {
@@ -664,24 +722,29 @@ final class TranslationModel {
         currentRecord?.isSaved ?? false
     }
 
-    /// Returns `false` when the free plan's saved limit is reached and the
-    /// star stays empty; the caller offers Pro.
+    /// Returns `false` when saving needs Pro: the star stays empty and the
+    /// Pro sheet opens. Removing a star always works.
     @discardableResult
     func toggleSaved() -> Bool {
         if let record = currentRecord, record.isSaved {
             history.setSaved(record, false)
             return true
         }
-        guard history.canSave(limit: purchases.savedLimit) else { return false }
+        guard purchases.canSaveNew else {
+            requestUpgrade()
+            return false
+        }
         recordToRecent(force: true)
         guard let record = currentRecord else { return true }
         history.setSaved(record, true)
+        reviews.noteSaved(total: history.savedCount())
         return true
     }
 
     // MARK: - Recent
 
-    /// Writes the translation on screen to Recent, updating this session's
+    /// The translation on screen is finished: counts it toward the daily
+    /// limit the first time, and writes it to Recent, updating this session's
     /// record if there is one. Waits for the translation if it hasn't arrived.
     /// With history off nothing is written unless forced, which saving does:
     /// a starred entry has to exist somewhere.
@@ -691,6 +754,11 @@ final class TranslationModel {
             return
         }
         wantsRecord = false
+        if !sessionCounted {
+            sessionCounted = true
+            purchases.recordTranslation()
+            reviews.noteFinishedTranslation()
+        }
         guard keepsHistory || force else { return }
 
         // Record identifiers, not localized display names, so history stays
@@ -716,7 +784,7 @@ final class TranslationModel {
 
     /// Puts a history entry on the translate screen: its languages, text and
     /// translation, with the entry itself as the session's record so the star
-    /// reflects it. The free tier was already charged when it was made.
+    /// reflects it. It was already counted when it was made.
     func load(_ record: TranslationHistory) {
         speaker.stop()
 
@@ -763,7 +831,7 @@ final class TranslationModel {
     }
 
     private var history: HistoryStore {
-        HistoryStore(context: modelContext, recentLimit: purchases.historyLimit)
+        HistoryStore(context: modelContext)
     }
 
     // MARK: - Persistence
