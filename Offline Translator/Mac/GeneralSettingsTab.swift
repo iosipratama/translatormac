@@ -78,7 +78,9 @@ struct GeneralSettingsTab: View {
                 } minimumValueLabel: {
                     Text("Slow")
                 } maximumValueLabel: {
-                    Text("Fast")
+                    // Its own key: languages word a fast voice differently
+                    // from the Fast translation quality.
+                    Text(String(localized: "SpeakingSpeed.Fast", defaultValue: "Fast", comment: "Settings › General › Fast end of the speaking speed slider."))
                 } onEditingChanged: { editing in
                     if !editing { playSample() }
                 }
