@@ -1,0 +1,3 @@
+Translate Offline gibt es jetzt auf Deutsch, Japanisch, Chinesisch (vereinfacht) und Koreanisch.
+• Die App folgt der Sprache deines Macs
+• Um nur für diese App eine andere Sprache zu wählen, öffne „Systemeinstellungen“ > „Allgemein“ > „Sprache & Region“ und dann „Apps“
