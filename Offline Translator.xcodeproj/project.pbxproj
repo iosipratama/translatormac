@@ -153,6 +153,7 @@
 				Base,
 				ja,
 				"zh-Hans",
+				ko,
 			);
 			mainGroup = 4E387F752EF58777003702F0;
 			minimizedProjectReferenceProxies = 1;

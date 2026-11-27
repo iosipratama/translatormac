@@ -15,6 +15,12 @@
             "state" : "translated",
             "value" : "%@（自动检测）"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@(감지됨)"
+          }
         }
       }
     },
@@ -31,6 +37,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@/周"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@/주"
           }
         }
       }
@@ -49,6 +61,12 @@
             "state" : "translated",
             "value" : "%@/年"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@/년"
+          }
         }
       }
     },
@@ -66,6 +84,12 @@
             "state" : "translated",
             "value" : "Pro版包含%@"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 기능은 Pro에 포함되어 있습니다"
+          }
         }
       }
     },
@@ -82,6 +106,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "尚未下载%@的语言包。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 언어 데이터가 아직 다운로드되지 않았습니다."
           }
         }
       }
@@ -105,6 +135,12 @@
             "state" : "translated",
             "value" : "尚未下载%1$@→%2$@的语言包。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ → %2$@ 언어 데이터가 아직 다운로드되지 않았습니다."
+          }
         }
       },
       "comment" : "Translation errors › Right pane (error) (Message)"
@@ -122,6 +158,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@，Pro版功能"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, Pro 기능"
           }
         }
       }
@@ -144,6 +186,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%1$lld/%2$lld次"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld/%2$lld회"
           }
         }
       },
@@ -168,6 +216,12 @@
             "state" : "translated",
             "value" : "今日免费翻译剩余%1$lld/%2$lld次"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "오늘 남은 무료 번역: %1$lld/%2$lld회"
+          }
         }
       },
       "comment" : "Main window · Translate › Under the source text, free plan. \"3 of 5 free translations left today\"."
@@ -191,6 +245,12 @@
             "state" : "translated",
             "value" : "今日剩余%1$lld/%2$lld次"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "오늘 남은 횟수: %1$lld/%2$lld회"
+          }
         }
       },
       "comment" : "Main window · Translate › Under the source text, free plan, short form when space is tight."
@@ -209,6 +269,12 @@
             "state" : "translated",
             "value" : "此Mac上有%lld种"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 Mac에 %lld개"
+          }
         }
       }
     },
@@ -225,6 +291,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已收藏%lld条·不会自动删除"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "즐겨찾기 %lld개 · 자동으로 삭제되지 않음"
           }
         }
       }
@@ -243,6 +315,12 @@
             "state" : "translated",
             "value" : "每天%lld次翻译"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "하루 %lld회 번역"
+          }
         }
       }
     },
@@ -259,6 +337,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld个字符"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld자"
           }
         }
       }
@@ -277,6 +361,12 @@
             "state" : "translated",
             "value" : "此Mac上已有%lld种语言"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 Mac에 이미 있는 언어 %lld개"
+          }
         }
       }
     },
@@ -293,6 +383,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld个结果"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "결과 %lld개"
           }
         }
       }
@@ -311,6 +407,12 @@
             "state" : "translated",
             "value" : "已选择%lld种·仅首次需要联网"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld개 선택됨 · 처음 한 번만 인터넷 연결 필요"
+          }
         }
       }
     },
@@ -327,6 +429,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld条翻译·仅保存在此Mac上"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역 %lld개 · 이 Mac에만 보관"
           }
         }
       }
@@ -345,6 +453,12 @@
             "state" : "translated",
             "value" : "约合每月%@"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "월 약 %@"
+          }
         }
       }
     },
@@ -361,6 +475,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "关于“Translate Offline”"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate Offline에 관하여"
           }
         }
       }
@@ -379,6 +499,12 @@
             "state" : "translated",
             "value" : "已启用"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용 중"
+          }
         }
       }
     },
@@ -395,6 +521,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "全部19种语言，离线可用"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "19개 언어 모두 오프라인으로"
           }
         }
       }
@@ -413,6 +545,12 @@
             "state" : "translated",
             "value" : "所有语言"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "모든 언어"
+          }
         }
       }
     },
@@ -429,6 +567,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "此Mac上已有"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 Mac에 이미 있음"
           }
         }
       }
@@ -447,6 +591,12 @@
             "state" : "translated",
             "value" : "外观："
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "화면 모드:"
+          }
         }
       }
     },
@@ -463,6 +613,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "自动"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자동"
           }
         }
       }
@@ -481,6 +637,12 @@
             "state" : "translated",
             "value" : "返回"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "뒤로"
+          }
         }
       }
     },
@@ -497,6 +659,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "高质量"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "고품질"
           }
         }
       }
@@ -515,6 +683,12 @@
             "state" : "translated",
             "value" : "已打开“高质量”，无需下载。已下载的语言用于“快速”模式。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "고품질이 켜져 있으므로 다운로드할 필요가 없습니다. 다운로드한 언어는 빠름 모드에서 사용됩니다."
+          }
         }
       }
     },
@@ -531,6 +705,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "“高质量”使用Apple智能，翻译更自然，同样无需联网。Pro版包含此功能。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "고품질은 Apple Intelligence를 사용하여 오프라인 상태 그대로 더 자연스럽게 번역합니다. Pro에 포함되어 있습니다."
           }
         }
       }
@@ -549,6 +729,12 @@
             "state" : "translated",
             "value" : "Apple智能高质量翻译"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple Intelligence 고품질 번역"
+          }
         }
       }
     },
@@ -565,6 +751,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "最划算"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "가장 합리적"
           }
         }
       }
@@ -583,6 +775,12 @@
             "state" : "translated",
             "value" : "每周扣费"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "매주 결제"
+          }
         }
       }
     },
@@ -599,6 +797,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在另一台Mac上购买过？"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다른 Mac에서 구입하셨습니까?"
           }
         }
       }
@@ -617,6 +821,12 @@
             "state" : "translated",
             "value" : "购买终身版"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "평생 이용권 구입"
+          }
         }
       }
     },
@@ -633,6 +843,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "取消"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "취소"
           }
         }
       }
@@ -651,6 +867,12 @@
             "state" : "translated",
             "value" : "可随时取消"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "언제든지 해지 가능"
+          }
         }
       }
     },
@@ -667,6 +889,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "请先选择源语言"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "먼저 번역할 언어를 선택하십시오"
           }
         }
       }
@@ -685,6 +913,12 @@
             "state" : "translated",
             "value" : "选择方案"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "플랜 선택"
+          }
         }
       }
     },
@@ -701,6 +935,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "要清除所有历史记录吗？"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "모든 기록을 지우겠습니까?"
           }
         }
       }
@@ -719,6 +959,12 @@
             "state" : "translated",
             "value" : "清除历史记录"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록 지우기"
+          }
         }
       }
     },
@@ -735,6 +981,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "清除历史记录…"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록 지우기…"
           }
         }
       }
@@ -753,6 +1005,12 @@
             "state" : "translated",
             "value" : "清除文本"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "텍스트 지우기"
+          }
         }
       }
     },
@@ -769,6 +1027,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "清除文本"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "텍스트 지우기"
           }
         }
       }
@@ -787,6 +1051,12 @@
             "state" : "translated",
             "value" : "点按任意翻译上的星标，即可收藏到这里。收藏的翻译不会被自动删除。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역의 별표를 클릭하면 여기에 보관됩니다. 즐겨찾기한 번역은 자동으로 삭제되지 않습니다."
+          }
         }
       }
     },
@@ -803,6 +1073,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "关闭"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "닫기"
           }
         }
       }
@@ -821,6 +1097,12 @@
             "state" : "translated",
             "value" : "继续"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "계속"
+          }
         }
       }
     },
@@ -837,6 +1119,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "继续使用免费版"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "무료로 계속 사용"
           }
         }
       }
@@ -855,6 +1143,12 @@
             "state" : "translated",
             "value" : "已拷贝"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "복사됨"
+          }
         }
       }
     },
@@ -871,6 +1165,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "拷贝"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "복사"
           }
         }
       }
@@ -889,6 +1189,12 @@
             "state" : "translated",
             "value" : "拷贝原文"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "원문 복사"
+          }
         }
       }
     },
@@ -905,6 +1211,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "拷贝译文（⇧⌘C）"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역 복사(⇧⌘C)"
           }
         }
       }
@@ -923,6 +1235,12 @@
             "state" : "translated",
             "value" : "拷贝译文"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역 복사"
+          }
         }
       }
     },
@@ -939,6 +1257,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "无法完成购买。请稍后重试。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "구입을 완료할 수 없습니다. 잠시 후 다시 시도하십시오."
           }
         }
       }
@@ -957,6 +1281,12 @@
             "state" : "translated",
             "value" : "无法连接App Store。请检查网络连接后重试。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Store에 연결할 수 없습니다. 인터넷 연결을 확인하고 다시 시도하십시오."
+          }
         }
       }
     },
@@ -973,6 +1303,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "无法恢复购买。请检查网络连接后重试。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "구입 항목을 복원할 수 없습니다. 인터넷 연결을 확인하고 다시 시도하십시오."
           }
         }
       }
@@ -991,6 +1327,12 @@
             "state" : "translated",
             "value" : "无法识别这是哪种语言。请选择源语言。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "어떤 언어인지 알 수 없습니다. 번역할 언어를 선택하십시오."
+          }
         }
       }
     },
@@ -1007,6 +1349,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "无法翻译"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역할 수 없음"
           }
         }
       }
@@ -1025,6 +1373,12 @@
             "state" : "translated",
             "value" : "无法验证购买。请使用“恢复购买”重试。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "구입을 확인할 수 없습니다. ‘구입 복원’을 사용하여 다시 시도하십시오."
+          }
         }
       }
     },
@@ -1041,6 +1395,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "深色"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다크"
           }
         }
       }
@@ -1059,6 +1419,12 @@
             "state" : "translated",
             "value" : "删除"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "삭제"
+          }
         }
       }
     },
@@ -1075,6 +1441,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "删除此翻译"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 번역 삭제"
           }
         }
       }
@@ -1093,6 +1465,12 @@
             "state" : "translated",
             "value" : "删除此翻译（同时从收藏中删除）"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 번역 삭제(즐겨찾기에서도 삭제)"
+          }
         }
       }
     },
@@ -1109,6 +1487,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "检测语言"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "언어 감지"
           }
         }
       }
@@ -1127,6 +1511,12 @@
             "state" : "translated",
             "value" : "自动检测"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "감지됨"
+          }
         }
       }
     },
@@ -1143,6 +1533,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "完成"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "완료"
           }
         }
       }
@@ -1161,6 +1557,12 @@
             "state" : "translated",
             "value" : "下载"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다운로드"
+          }
         }
       }
     },
@@ -1177,6 +1579,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "下载%lld种语言"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "언어 %lld개 다운로드"
           }
         }
       }
@@ -1195,6 +1603,12 @@
             "state" : "translated",
             "value" : "语言只需下载一次，随时随地都能用。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "언어를 한 번만 다운로드하면 어디서든 사용할 수 있습니다."
+          }
         }
       }
     },
@@ -1211,6 +1625,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已下载"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다운로드됨"
           }
         }
       }
@@ -1229,6 +1649,12 @@
             "state" : "translated",
             "value" : "正在下载语言…"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "언어 다운로드 중…"
+          }
         }
       }
     },
@@ -1245,6 +1671,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "正在下载…"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다운로드 중…"
           }
         }
       }
@@ -1263,6 +1695,12 @@
             "state" : "translated",
             "value" : "每种语言只需下载一次，之后会保存在此Mac上。你也可以稍后在“设置”中添加更多语言。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "각 언어는 한 번만 다운로드하면 이 Mac에 보관됩니다. 나중에 설정에서 더 추가할 수도 있습니다."
+          }
         }
       }
     },
@@ -1279,6 +1717,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "到期日"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "종료일"
           }
         }
       }
@@ -1297,6 +1741,12 @@
             "state" : "translated",
             "value" : "所有功能，不受限制"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "모든 기능을 제한 없이"
+          }
         }
       }
     },
@@ -1314,6 +1764,12 @@
             "state" : "translated",
             "value" : "包含免费版全部功能，另有："
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "무료 플랜의 모든 기능과 함께:"
+          }
         }
       }
     },
@@ -1330,6 +1786,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@前可使用全部功能。升级到Pro版即可继续畅用。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@까지 모든 기능을 사용할 수 있습니다. Pro로 업그레이드하면 계속 모두 사용할 수 있습니다."
           }
         }
       }
@@ -1353,6 +1815,12 @@
             "state" : "translated",
             "value" : "%1$@前可使用全部功能。之后免费版每天可翻译%2$lld次。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@까지 모든 기능을 사용할 수 있습니다. 그 후에는 무료 플랜으로 하루 %2$lld회 번역할 수 있습니다."
+          }
         }
       },
       "comment" : "Settings › Pro, during the free days. %@ is a date like \"Monday, October 26\"."
@@ -1371,6 +1839,12 @@
             "state" : "translated",
             "value" : "快速"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "빠름"
+          }
         }
       }
     },
@@ -1387,6 +1861,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "免费版"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "무료 플랜"
           }
         }
       }
@@ -1405,6 +1885,12 @@
             "state" : "translated",
             "value" : "免费翻译次数每天零点重置。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "무료 번역 횟수는 매일 자정에 초기화됩니다."
+          }
         }
       }
     },
@@ -1421,6 +1907,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "通用"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "일반"
           }
         }
       }
@@ -1439,6 +1931,12 @@
             "state" : "translated",
             "value" : "历史记录已关闭"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록이 꺼져 있음"
+          }
         }
       }
     },
@@ -1455,6 +1953,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "历史记录："
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록:"
           }
         }
       }
@@ -1473,6 +1977,12 @@
             "state" : "translated",
             "value" : "包含"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "포함 내용"
+          }
         }
       }
     },
@@ -1489,6 +1999,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "保留翻译历史记录"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역 기록 보관"
           }
         }
       }
@@ -1507,6 +2023,12 @@
             "state" : "translated",
             "value" : "翻译会保存在此Mac上，直到你清除为止。收藏的翻译不会被自动删除。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "지우기 전까지 번역이 이 Mac에 보관됩니다. 즐겨찾기한 번역은 자동으로 삭제되지 않습니다."
+          }
         }
       }
     },
@@ -1523,6 +2045,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "语言"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "언어"
           }
         }
       }
@@ -1541,6 +2069,12 @@
             "state" : "translated",
             "value" : "所输入文本的语言"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "입력한 텍스트의 언어"
+          }
         }
       }
     },
@@ -1557,6 +2091,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "目标语言"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역될 언어"
           }
         }
       }
@@ -1575,6 +2115,12 @@
             "state" : "translated",
             "value" : "语言"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "언어"
+          }
         }
       }
     },
@@ -1591,6 +2137,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "语言包由此Mac上的其他App共用。若要移除，请前往“系统设置”>“通用”>“语言与地区”>“翻译语言”。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "언어 데이터는 이 Mac의 다른 앱과 공유됩니다. 언어를 제거하려면 시스템 설정 > 일반 > 언어 및 지역 > 번역 언어로 이동하십시오."
           }
         }
       }
@@ -1609,6 +2161,12 @@
             "state" : "translated",
             "value" : "终身版"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "평생 이용권"
+          }
         }
       }
     },
@@ -1625,6 +2183,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "终身版（早期购买）"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "평생 이용권(이전 구입)"
           }
         }
       }
@@ -1643,6 +2207,12 @@
             "state" : "translated",
             "value" : "浅色"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "라이트"
+          }
         }
       }
     },
@@ -1659,6 +2229,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "macOS会在单独的窗口中显示下载进度。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다운로드 진행 상황은 macOS의 별도 윈도우에 표시됩니다."
           }
         }
       }
@@ -1677,6 +2253,12 @@
             "state" : "translated",
             "value" : "由Mekarya制作"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "제작: Mekarya"
+          }
         }
       }
     },
@@ -1693,6 +2275,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "管理语言…"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "언어 관리…"
           }
         }
       }
@@ -1711,6 +2299,12 @@
             "state" : "translated",
             "value" : "管理订阅…"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "구독 관리…"
+          }
         }
       }
     },
@@ -1727,6 +2321,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "移回历史记录"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록으로 되돌리기"
           }
         }
       }
@@ -1745,6 +2345,12 @@
             "state" : "translated",
             "value" : "新的翻译不会添加到历史记录。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "새로운 번역이 기록에 추가되지 않습니다."
+          }
         }
       }
     },
@@ -1761,6 +2367,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "此Mac上没有%@语音。请在“系统设置”>“无障碍”>“阅读与朗读”中添加。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 Mac에 %@ 음성이 없습니다. 시스템 설정 > 손쉬운 사용 > 읽기 및 말하기에서 추가하십시오."
           }
         }
       }
@@ -1779,6 +2391,12 @@
             "state" : "translated",
             "value" : "无需账户，不会上传任何内容。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "계정이 필요 없고 아무것도 업로드되지 않습니다."
+          }
         }
       }
     },
@@ -1795,6 +2413,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "无每日上限"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "일일 한도 없음"
           }
         }
       }
@@ -1813,6 +2437,12 @@
             "state" : "translated",
             "value" : "未找到此Apple账户的Pro版购买记录。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 Apple 계정으로 구입한 Pro가 없습니다."
+          }
         }
       }
     },
@@ -1829,6 +2459,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "没有收藏的翻译"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "즐겨찾기한 번역 없음"
           }
         }
       }
@@ -1847,6 +2483,12 @@
             "state" : "translated",
             "value" : "还没有翻译"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아직 번역 없음"
+          }
         }
       }
     },
@@ -1863,6 +2505,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "此语言组合不可用"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 언어 조합에서 사용할 수 없음"
           }
         }
       }
@@ -1881,6 +2529,12 @@
             "state" : "translated",
             "value" : "尚未下载"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다운로드되지 않음"
+          }
         }
       }
     },
@@ -1897,6 +2551,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "尚未下载"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다운로드되지 않음"
           }
         }
       }
@@ -1915,6 +2575,12 @@
             "state" : "translated",
             "value" : "以后"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "지금 안 함"
+          }
         }
       }
     },
@@ -1931,6 +2597,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "以后"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "지금 안 함"
           }
         }
       }
@@ -1949,6 +2621,12 @@
             "state" : "translated",
             "value" : "你输入的内容不会离开此Mac。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "입력한 내용은 이 Mac 밖으로 나가지 않습니다."
+          }
         }
       }
     },
@@ -1965,6 +2643,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在Mac上离线翻译。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 Mac에서 하는 오프라인 번역."
           }
         }
       }
@@ -1983,6 +2667,12 @@
             "state" : "translated",
             "value" : "此Mac上的语言"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 Mac에 있는 언어"
+          }
         }
       }
     },
@@ -1999,6 +2689,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "一次付费，无需订阅。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "한 번 결제로 끝. 구독이 아닙니다."
           }
         }
       }
@@ -2017,6 +2713,12 @@
             "state" : "translated",
             "value" : "在翻译页面中打开"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역 화면에서 열기"
+          }
         }
       }
     },
@@ -2033,6 +2735,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "打开“设置”…"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설정 열기…"
           }
         }
       }
@@ -2051,6 +2759,12 @@
             "state" : "translated",
             "value" : "打开系统设置…"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "시스템 설정 열기…"
+          }
         }
       }
     },
@@ -2067,6 +2781,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "或连按该行"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "또는 행을 이중 클릭"
           }
         }
       }
@@ -2085,6 +2805,12 @@
             "state" : "translated",
             "value" : "原文"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "원문"
+          }
         }
       }
     },
@@ -2101,6 +2827,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "关闭时，按下⌘⏎进行翻译。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "끄면 ⌘⏎를 눌러 번역합니다."
           }
         }
       }
@@ -2119,6 +2851,12 @@
             "state" : "translated",
             "value" : "一次付费"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "한 번 결제"
+          }
         }
       }
     },
@@ -2135,6 +2873,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "选择你需要的语言，也可以稍后在“设置”中添加。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "필요한 언어를 선택하거나 나중에 설정에서 추가하십시오."
           }
         }
       }
@@ -2153,6 +2897,12 @@
             "state" : "translated",
             "value" : "方案"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "플랜"
+          }
         }
       }
     },
@@ -2169,6 +2919,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "按下⌘⏎进行翻译"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌘⏎를 눌러 번역"
           }
         }
       }
@@ -2187,6 +2943,12 @@
             "state" : "translated",
             "value" : "隐私政策"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "개인정보 처리방침"
+          }
         }
       }
     },
@@ -2204,6 +2966,12 @@
             "state" : "translated",
             "value" : "保护隐私，不上传任何内容"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "업로드 없이 안전하게"
+          }
         }
       }
     },
@@ -2217,6 +2985,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro"
+          }
+        },
+        "ko" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pro"
@@ -2238,6 +3012,12 @@
             "state" : "translated",
             "value" : "Pro版新增"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro 추가 기능"
+          }
         }
       }
     },
@@ -2254,6 +3034,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pro版已启用"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro 사용 중"
           }
         }
       }
@@ -2272,6 +3058,12 @@
             "state" : "translated",
             "value" : "Pro版没有每日上限，并解锁所有功能。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro를 사용하면 일일 한도가 없어지고 모든 기능이 잠금 해제됩니다."
+          }
         }
       }
     },
@@ -2288,6 +3080,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "发音"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "발음"
           }
         }
       }
@@ -2306,6 +3104,12 @@
             "state" : "translated",
             "value" : "发音与朗读"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "발음 표시 및 소리 내어 읽기"
+          }
         }
       }
     },
@@ -2322,6 +3126,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "发音：%@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "발음: %@"
           }
         }
       }
@@ -2340,6 +3150,12 @@
             "state" : "translated",
             "value" : "此Mac已在“屏幕时间”中关闭购买。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 Mac의 스크린 타임에서 구입이 꺼져 있습니다."
+          }
         }
       }
     },
@@ -2356,6 +3172,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已恢复购买"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "구입 항목이 복원됨"
           }
         }
       }
@@ -2374,6 +3196,12 @@
             "state" : "translated",
             "value" : "正在购买…"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "구입 중…"
+          }
         }
       }
     },
@@ -2390,6 +3218,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "质量："
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "품질:"
           }
         }
       }
@@ -2408,6 +3242,12 @@
             "state" : "translated",
             "value" : "在App Store评分"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Store에서 평가하기"
+          }
         }
       }
     },
@@ -2424,6 +3264,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "为“Translate Offline”评分"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate Offline 평가하기"
           }
         }
       }
@@ -2442,6 +3288,12 @@
             "state" : "translated",
             "value" : "朗读"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "소리 내어 읽기"
+          }
         }
       }
     },
@@ -2458,6 +3310,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已就绪"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "준비됨"
           }
         }
       }
@@ -2476,6 +3334,12 @@
             "state" : "translated",
             "value" : "历史记录"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록"
+          }
         }
       }
     },
@@ -2492,6 +3356,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "翻译历史记录"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역 기록"
           }
         }
       }
@@ -2510,6 +3380,12 @@
             "state" : "translated",
             "value" : "删除所有未收藏的翻译"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "즐겨찾기하지 않은 번역 모두 제거"
+          }
         }
       }
     },
@@ -2526,6 +3402,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "取消收藏"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "즐겨찾기에서 제거"
           }
         }
       }
@@ -2544,6 +3426,12 @@
             "state" : "translated",
             "value" : "取消收藏（⌘D）"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "즐겨찾기에서 제거(⌘D)"
+          }
         }
       }
     },
@@ -2560,6 +3448,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "续订日期"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "갱신일"
           }
         }
       }
@@ -2578,6 +3472,12 @@
             "state" : "translated",
             "value" : "每周自动续订，可随时取消。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "매주 자동 갱신됩니다. 언제든지 해지할 수 있습니다."
+          }
         }
       }
     },
@@ -2594,6 +3494,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "每年自动续订，可随时取消。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "매년 자동 갱신됩니다. 언제든지 해지할 수 있습니다."
           }
         }
       }
@@ -2612,6 +3518,12 @@
             "state" : "translated",
             "value" : "恢复购买"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "구입 복원"
+          }
         }
       }
     },
@@ -2628,6 +3540,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "正在恢复…"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "복원 중…"
           }
         }
       }
@@ -2646,6 +3564,12 @@
             "state" : "translated",
             "value" : "收藏"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "즐겨찾기에 추가"
+          }
         }
       }
     },
@@ -2662,6 +3586,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "收藏（⌘D）"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "즐겨찾기에 추가(⌘D)"
           }
         }
       }
@@ -2680,6 +3610,12 @@
             "state" : "translated",
             "value" : "收藏翻译"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역을 즐겨찾기에 추가"
+          }
         }
       }
     },
@@ -2696,6 +3632,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "收藏"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "즐겨찾기"
           }
         }
       }
@@ -2714,6 +3656,12 @@
             "state" : "translated",
             "value" : "收藏常用语"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자주 쓰는 문장 즐겨찾기"
+          }
         }
       }
     },
@@ -2730,6 +3678,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "搜索"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "검색"
           }
         }
       }
@@ -2748,6 +3702,12 @@
             "state" : "translated",
             "value" : "查看Pro版方案"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro 플랜 보기"
+          }
         }
       }
     },
@@ -2764,6 +3724,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "选择此方案"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 플랜을 선택합니다"
           }
         }
       }
@@ -2782,6 +3748,12 @@
             "state" : "translated",
             "value" : "显示所有语言"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "모든 언어 보기"
+          }
         }
       }
     },
@@ -2798,6 +3770,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "查看Pro版方案"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro 플랜 보기"
           }
         }
       }
@@ -2816,6 +3794,12 @@
             "state" : "translated",
             "value" : "显示发音"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "발음 표시"
+          }
         }
       }
     },
@@ -2832,6 +3816,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在翻译页面中显示此翻译"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역 화면에서 이 번역 보기"
           }
         }
       }
@@ -2850,6 +3840,12 @@
             "state" : "translated",
             "value" : "显示Pro版方案"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro 플랜을 표시합니다"
+          }
         }
       }
     },
@@ -2866,6 +3862,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "暂时跳过"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "지금은 건너뛰기"
           }
         }
       }
@@ -2884,6 +3886,12 @@
             "state" : "translated",
             "value" : "慢"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "느리게"
+          }
         }
       }
     },
@@ -2900,6 +3908,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "部分语言未能下载"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "일부 언어를 다운로드하지 못함"
           }
         }
       }
@@ -2918,6 +3932,12 @@
             "state" : "translated",
             "value" : "朗读"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "말하기"
+          }
         }
       }
     },
@@ -2934,6 +3954,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "朗读译文"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역 말하기"
           }
         }
       }
@@ -2952,6 +3978,12 @@
             "state" : "translated",
             "value" : "朗读译文（⌥⌘S）"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역 말하기(⌥⌘S)"
+          }
         }
       }
     },
@@ -2968,6 +4000,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "朗读译文"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역 말하기"
           }
         }
       }
@@ -2986,6 +4024,12 @@
             "state" : "translated",
             "value" : "语速"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "말하기 속도"
+          }
         }
       }
     },
@@ -3002,6 +4046,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "语速："
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "말하기 속도:"
           }
         }
       }
@@ -3026,6 +4076,12 @@
             "state" : "translated",
             "value" : "快"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "빠르게"
+          }
         }
       }
     },
@@ -3042,6 +4098,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "开始翻译"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역 시작하기"
           }
         }
       }
@@ -3060,6 +4122,12 @@
             "state" : "translated",
             "value" : "开始按周订阅"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "주간 플랜 시작"
+          }
         }
       }
     },
@@ -3076,6 +4144,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "状态"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "상태"
           }
         }
       }
@@ -3094,6 +4168,12 @@
             "state" : "translated",
             "value" : "只留在此Mac上"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 Mac 안에서만"
+          }
         }
       }
     },
@@ -3110,6 +4190,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "依然免费"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "계속 무료"
           }
         }
       }
@@ -3128,6 +4214,12 @@
             "state" : "translated",
             "value" : "停止"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "중단"
+          }
         }
       }
     },
@@ -3144,6 +4236,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "停止朗读"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "말하기 중단"
           }
         }
       }
@@ -3162,6 +4260,12 @@
             "state" : "translated",
             "value" : "停止朗读"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "말하기 중단"
+          }
         }
       }
     },
@@ -3178,6 +4282,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "互换语言"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "언어 바꾸기"
           }
         }
       }
@@ -3196,6 +4306,12 @@
             "state" : "translated",
             "value" : "互换语言（⇧⌘S）"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "언어 바꾸기(⇧⌘S)"
+          }
         }
       }
     },
@@ -3212,6 +4328,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "改为终身版…"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "평생 이용권으로 전환…"
           }
         }
       }
@@ -3230,6 +4352,12 @@
             "state" : "translated",
             "value" : "使用条款"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이용 약관"
+          }
         }
       }
     },
@@ -3246,6 +4374,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "要翻译的文本"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역할 텍스트"
           }
         }
       }
@@ -3264,6 +4398,12 @@
             "state" : "translated",
             "value" : "感谢你早期购买Translate Offline。你当初的购买已包含Pro版。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate Offline을 일찍 구입해 주셔서 감사합니다. 이전 구입에 Pro가 포함되어 있습니다."
+          }
         }
       }
     },
@@ -3280,6 +4420,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "感谢你对Translate Offline的支持。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate Offline을 응원해 주셔서 감사합니다."
           }
         }
       }
@@ -3298,6 +4444,12 @@
             "state" : "translated",
             "value" : "感谢你对Translate Offline的支持。将于%@到期。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate Offline을 응원해 주셔서 감사합니다. %@에 종료됩니다."
+          }
         }
       }
     },
@@ -3314,6 +4466,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "感谢你对Translate Offline的支持。将于%@续订。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate Offline을 응원해 주셔서 감사합니다. %@에 갱신됩니다."
           }
         }
       }
@@ -3332,6 +4490,12 @@
             "state" : "translated",
             "value" : "感谢你体验Translate Offline的全部功能。从明天起，你将使用免费版。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate Offline의 모든 기능을 사용해 주셔서 감사합니다. 내일부터 무료 플랜으로 전환됩니다."
+          }
         }
       }
     },
@@ -3348,6 +4512,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "感谢你体验Translate Offline的全部功能。你现在使用的是免费版，需要更多功能时，随时可以升级到Pro版。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate Offline의 모든 기능을 사용해 주셔서 감사합니다. 이제 무료 플랜을 사용하며, 더 필요할 때는 언제든지 Pro를 이용할 수 있습니다."
           }
         }
       }
@@ -3366,6 +4536,12 @@
             "state" : "translated",
             "value" : "检测到的语言"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "감지된 언어"
+          }
         }
       }
     },
@@ -3382,6 +4558,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "没有要翻译的内容。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역할 내용이 없습니다."
           }
         }
       }
@@ -3400,6 +4582,12 @@
             "state" : "translated",
             "value" : "这些语言现在可以离线使用了。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이제 이 언어들을 오프라인으로 사용할 수 있습니다."
+          }
         }
       }
     },
@@ -3416,6 +4604,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "译文朗读起来就是这样的。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역은 이렇게 읽어 줍니다."
           }
         }
       }
@@ -3434,6 +4628,12 @@
             "state" : "translated",
             "value" : "这会删除历史记录中的所有翻译。收藏的翻译会保留。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록에 있는 모든 번역이 제거됩니다. 즐겨찾기한 번역은 유지됩니다."
+          }
         }
       }
     },
@@ -3450,6 +4650,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "翻译"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역"
           }
         }
       }
@@ -3468,6 +4674,12 @@
             "state" : "translated",
             "value" : "边输入边翻译"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "입력하면서 번역"
+          }
         }
       }
     },
@@ -3484,6 +4696,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "源语言"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역할 언어"
           }
         }
       }
@@ -3502,6 +4720,12 @@
             "state" : "translated",
             "value" : "立即翻译"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "지금 번역"
+          }
         }
       }
     },
@@ -3515,6 +4739,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate Offline"
+          }
+        },
+        "ko" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Translate Offline"
@@ -3536,6 +4766,12 @@
             "state" : "translated",
             "value" : "Translate Offline Pro"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate Offline Pro"
+          }
         }
       }
     },
@@ -3552,6 +4788,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在此Mac上翻译各种语言的文本。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 Mac에서 여러 언어의 텍스트를 번역할 수 있습니다."
           }
         }
       }
@@ -3570,6 +4812,12 @@
             "state" : "translated",
             "value" : "目标语言"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역될 언어"
+          }
         }
       }
     },
@@ -3586,6 +4834,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "翻译次数不受限制。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "횟수 제한 없이 번역할 수 있습니다."
           }
         }
       }
@@ -3604,6 +4858,12 @@
             "state" : "translated",
             "value" : "暂不支持从%@翻译。请选择其他语言。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@에서 번역하는 기능은 지원되지 않습니다. 다른 언어를 선택하십시오."
+          }
         }
       }
     },
@@ -3620,6 +4880,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "暂不支持翻译成%@。请选择其他语言。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@로 번역하는 기능은 지원되지 않습니다. 다른 언어를 선택하십시오."
           }
         }
       }
@@ -3638,6 +4904,12 @@
             "state" : "translated",
             "value" : "正在翻译…"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역 중…"
+          }
         }
       }
     },
@@ -3654,6 +4926,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "翻译"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역"
           }
         }
       }
@@ -3677,6 +4955,12 @@
             "state" : "translated",
             "value" : "暂不支持%1$@与%2$@之间的翻译。请选择其他语言。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ 및 %2$@ 간 번역은 지원되지 않습니다. 다른 언어를 선택하십시오."
+          }
         }
       },
       "comment" : "Translation errors › Right pane (error) (Message)"
@@ -3695,6 +4979,12 @@
             "state" : "translated",
             "value" : "翻译质量"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역 품질"
+          }
         }
       }
     },
@@ -3711,6 +5001,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "翻译："
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역:"
           }
         }
       }
@@ -3729,6 +5025,12 @@
             "state" : "translated",
             "value" : "输入时即显示译文"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "입력하는 대로 번역됩니다"
+          }
         }
       }
     },
@@ -3745,6 +5047,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "今日剩余次数"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "오늘 남은 번역 횟수"
           }
         }
       }
@@ -3763,6 +5071,12 @@
             "state" : "translated",
             "value" : "你的翻译会显示在这里，并保存在此Mac上。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역한 내용이 여기에 표시됩니다. 모두 이 Mac에 보관됩니다."
+          }
         }
       }
     },
@@ -3779,6 +5093,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "重试"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다시 시도"
           }
         }
       }
@@ -3797,6 +5117,12 @@
             "state" : "translated",
             "value" : "请重试，或稍后在“设置”中添加。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다시 시도하거나 나중에 설정에서 추가하십시오."
+          }
         }
       }
     },
@@ -3813,6 +5139,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "请重试，或缩短文本后再试。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다시 시도하거나 더 짧은 텍스트로 시도하십시오."
           }
         }
       }
@@ -3831,6 +5163,12 @@
             "state" : "translated",
             "value" : "在“设置”中打开“保留翻译历史记录”，即可在这里查看翻译。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "여기에서 번역을 보려면 설정에서 ‘번역 기록 보관’을 켜십시오."
+          }
         }
       }
     },
@@ -3847,6 +5185,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "输入或粘贴任何内容即可。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "무엇이든 입력하거나 붙여넣기만 하면 됩니다."
           }
         }
       }
@@ -3865,6 +5209,12 @@
             "state" : "translated",
             "value" : "输入或粘贴文本"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "텍스트를 입력하거나 붙여넣기"
+          }
         }
       }
     },
@@ -3881,6 +5231,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "翻译次数不限"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "무제한 번역"
           }
         }
       }
@@ -3899,6 +5255,12 @@
             "state" : "translated",
             "value" : "升级到Pro版"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro로 업그레이드"
+          }
         }
       }
     },
@@ -3915,6 +5277,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "升级到Pro版…"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro로 업그레이드…"
           }
         }
       }
@@ -3933,6 +5301,12 @@
             "state" : "translated",
             "value" : "使用Apple智能，让每种语言的译文更自然，无需下载。每次翻译会稍慢一些，同样可以离线使用。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple Intelligence를 사용하여 모든 언어를 더 자연스럽게 번역하며, 다운로드할 필요가 없습니다. 번역할 때마다 조금 더 걸리지만, 오프라인에서도 작동합니다."
+          }
         }
       }
     },
@@ -3949,6 +5323,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "使用已下载到此Mac的语言，速度快到可以边输入边翻译。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 Mac에 다운로드한 언어를 사용합니다. 입력하면서 번역할 수 있을 만큼 빠릅니다."
           }
         }
       }
@@ -3972,6 +5352,12 @@
             "state" : "translated",
             "value" : "版本%1$@（%2$@）"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "버전 %1$@(%2$@)"
+          }
         }
       },
       "comment" : "About window › About (Version)"
@@ -3990,6 +5376,12 @@
             "state" : "translated",
             "value" : "网站"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "웹사이트"
+          }
         }
       }
     },
@@ -4006,6 +5398,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "按周订阅"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "주간 플랜"
           }
         }
       }
@@ -4024,6 +5422,12 @@
             "state" : "translated",
             "value" : "欢迎"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "환영합니다"
+          }
         }
       }
     },
@@ -4040,6 +5444,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "欢迎使用Translate Offline"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate Offline 시작하기"
           }
         }
       }
@@ -4058,6 +5468,12 @@
             "state" : "translated",
             "value" : "时间"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "날짜"
+          }
         }
       }
     },
@@ -4074,6 +5490,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "你需要哪些语言？"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "어떤 언어가 필요하십니까?"
           }
         }
       }
@@ -4092,6 +5514,12 @@
             "state" : "translated",
             "value" : "无需联网即可使用"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "인터넷 없이 작동"
+          }
         }
       }
     },
@@ -4108,6 +5536,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "按年订阅"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "연간 플랜"
           }
         }
       }
@@ -4126,6 +5560,12 @@
             "state" : "translated",
             "value" : "你可以随时在“设置”中下载语言。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설정에서 언제든지 언어를 다운로드할 수 있습니다."
+          }
         }
       }
     },
@@ -4142,6 +5582,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "免费体验期今天结束"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "무료 체험 기간이 오늘 종료됩니다"
           }
         }
       }
@@ -4160,6 +5606,12 @@
             "state" : "translated",
             "value" : "免费体验期已结束"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "무료 체험 기간이 종료되었습니다"
+          }
         }
       }
     },
@@ -4176,6 +5628,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "你的购买正在等待批准。批准后将立即解锁Pro版。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "구입 승인을 기다리는 중입니다. 승인되는 즉시 Pro가 잠금 해제됩니다."
           }
         }
       }
@@ -4194,6 +5652,12 @@
             "state" : "translated",
             "value" : "你的文本仍保留在这里。免费翻译次数每天零点重置，Pro版则没有每日上限。"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "입력한 텍스트는 그대로 남아 있습니다. 무료 번역 횟수는 매일 자정에 초기화되며, Pro에는 일일 한도가 없습니다."
+          }
         }
       }
     },
@@ -4210,6 +5674,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "你的按年订阅仍然有效。为避免再次扣费，请在“管理订阅”中取消。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "연간 플랜이 아직 사용 중입니다. 추가 결제를 피하려면 ‘구독 관리’에서 해지하십시오."
           }
         }
       }
@@ -4228,6 +5698,12 @@
             "state" : "translated",
             "value" : "一切就绪"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "준비가 완료되었습니다"
+          }
         }
       }
     },
@@ -4244,6 +5720,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "你未连接网络。请联网后下载，或暂时跳过。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "오프라인 상태입니다. 인터넷에 연결하여 다운로드하거나 지금은 건너뛰십시오."
           }
         }
       }
@@ -4262,6 +5744,12 @@
             "state" : "translated",
             "value" : "今日%lld次免费翻译已用完"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "오늘의 무료 번역 %lld회를 모두 사용했습니다"
+          }
         }
       }
     },
@@ -4278,6 +5766,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "“边输入边翻译”已在“设置”中关闭。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설정에서 ‘입력하면서 번역’이 꺼져 있습니다."
           }
         }
       }
