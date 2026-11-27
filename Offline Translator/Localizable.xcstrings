@@ -1,0 +1,806 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ (detected)" : {
+      "comment" : "Main window · Translate › Left pane header (Title). With Detect Language, after a translation"
+    },
+    "%@ / week" : {
+      "comment" : "Upgrade screen › Weekly plan price. %@ is the localized price."
+    },
+    "%@ / year" : {
+      "comment" : "Upgrade screen › Yearly plan price. %@ is the localized price."
+    },
+    "%@ is included with Pro" : {
+      "comment" : "PRO tags › Any PRO tag (Tooltip)"
+    },
+    "%@ isn’t downloaded yet." : {
+      "comment" : "Translation errors › Right pane (error) (Message)"
+    },
+    "%@ → %@ isn’t downloaded yet." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ → %2$@ isn’t downloaded yet."
+          }
+        }
+      },
+      "comment" : "Translation errors › Right pane (error) (Message)"
+    },
+    "%@, included with Pro" : {
+      "comment" : "PRO tags › Any PRO tag (VoiceOver label)"
+    },
+    "%lld of %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld"
+          }
+        }
+      },
+      "comment" : "Settings › Pro › Translations left today. \"3 of 5\"."
+    },
+    "%lld of %lld free translations left today" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld free translations left today"
+          }
+        }
+      },
+      "comment" : "Main window · Translate › Under the source text, free plan. \"3 of 5 free translations left today\"."
+    },
+    "%lld of %lld left today" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld left today"
+          }
+        }
+      },
+      "comment" : "Main window · Translate › Under the source text, free plan, short form when space is tight."
+    },
+    "%lld on this Mac" : {
+      "comment" : "Settings › Languages › Languages (Header)"
+    },
+    "%lld saved · never deleted automatically" : {
+      "comment" : "Main window · Recent & Saved › Status bar (Saved) (Text)"
+    },
+    "%lld translations a day" : {
+      "comment" : "Free days notice / Upgrade screen › Free plan feature list. \"5 translations a day\"."
+    },
+    "^[%lld character](inflect: true)" : {
+      "comment" : "Main window · Translate › Character count under the source text."
+    },
+    "^[%lld language](inflect: true) already on this Mac" : {
+      "comment" : "Onboarding › Languages step footer, when nothing is selected."
+    },
+    "^[%lld result](inflect: true)" : {
+      "comment" : "Main window · Recent & Saved › Status bar while searching."
+    },
+    "^[%lld selected](inflect: true) · needs internet once" : {
+      "comment" : "Onboarding (first launch) › Languages step (Footer). Languages picked"
+    },
+    "^[%lld translation](inflect: true) · kept on this Mac only" : {
+      "comment" : "Main window · Recent › Status bar under the list."
+    },
+    "About %@ a month" : {
+      "comment" : "Upgrade screen › Plan row 2 (Price / note)"
+    },
+    "About Translate Offline" : {
+      "comment" : "Menu bar › App menu (Item)"
+    },
+    "Active" : {
+      "comment" : "Settings › Pro › Header (Title / badge). Pro"
+    },
+    "All 19 languages, offline" : {
+      "comment" : "Free days notice › Notice (Free item)"
+    },
+    "All languages" : {
+      "comment" : "Settings › Languages › Languages (Header)"
+    },
+    "Already on this Mac" : {
+      "comment" : "Onboarding (first launch) › Languages step (Label)"
+    },
+    "Appearance:" : {
+      "comment" : "Settings › General › Form label for Automatic / Light / Dark."
+    },
+    "Automatic" : {
+      "comment" : "Settings › General › Appearance option: follow the system."
+    },
+    "Back" : {
+      "comment" : "Onboarding (first launch) › Languages step (Buttons). Continue when nothing is picked; Skip for Now only when languages are picked but the Mac is offline"
+    },
+    "Best quality" : {
+      "comment" : "PRO tags › Settings › General (Feature name) | Settings › General › General (Label / options). Only on Macs with Apple Intelligence"
+    },
+    "Best quality is on, so no downloads are needed. Downloaded languages are used with Fast." : {
+      "comment" : "Settings › Languages › Languages (Note). Only with Best quality on"
+    },
+    "Best quality uses Apple Intelligence for more natural translations, still offline. Included with Pro." : {
+      "comment" : "Settings › General › General (Note (locked)). Free plan; next to a PRO tag"
+    },
+    "Best quality with Apple Intelligence" : {
+      "comment" : "Upgrade screen › Features (Item). Only on Macs with Apple Intelligence"
+    },
+    "Best Value" : {
+      "comment" : "Upgrade screen › Plan row 1 (Name / badge). Badge shown in capitals"
+    },
+    "Billed every week" : {
+      "comment" : "Upgrade screen › Weekly plan, line under the price."
+    },
+    "Bought on another Mac?" : {
+      "comment" : "Settings › Pro › Footer (Text). Pro"
+    },
+    "Buy Lifetime" : {
+      "comment" : "Upgrade screen › Main button (Button). Lifetime selected"
+    },
+    "Cancel" : {
+      "comment" : "Main window · Recent & Saved › Clear confirmation (Buttons)"
+    },
+    "Cancel anytime" : {
+      "comment" : "Upgrade screen › Plan row 2 (Tagline)"
+    },
+    "Choose a language to translate from first" : {
+      "comment" : "Main window · Translate › Toolbar (Tooltip). When Detect Language is chosen, so swapping isn't possible"
+    },
+    "Choose a plan" : {
+      "comment" : "Upgrade screen › Plans (VoiceOver label)"
+    },
+    "Clear all history?" : {
+      "comment" : "Main window · Recent & Saved › Clear confirmation (Title). Same alert in Settings › General"
+    },
+    "Clear History" : {
+      "comment" : "Main window · Recent & Saved › Clear confirmation (Buttons)"
+    },
+    "Clear History…" : {
+      "comment" : "Main window · Recent & Saved › Toolbar (Recent) (Button) | Settings › General › General (Button). Opens the same confirmation as in Recent"
+    },
+    "Clear Text" : {
+      "comment" : "Main window · Translate › Left pane header (Button). Icon only | Menu bar › Translation menu (Item)"
+    },
+    "Clear the text" : {
+      "comment" : "Main window · Translate › Left pane header (Tooltip)"
+    },
+    "Click the star on any translation to keep it here. Saved translations are never deleted automatically." : {
+      "comment" : "Main window · Recent & Saved › Empty (Saved) (Message)"
+    },
+    "Close" : {
+      "comment" : "Upgrade screen › Top left (Tooltip)"
+    },
+    "Continue" : {
+      "comment" : "Upgrade screen › Main button (Button). Yearly selected | Onboarding (first launch) › Welcome (Button) | Onboarding (first launch) › Languages step (Buttons). Continue when nothing is picked; Skip for Now only when languages are picked but the Mac is offline"
+    },
+    "Continue with Free" : {
+      "comment" : "Free days notice › Notice (Buttons)"
+    },
+    "Copied" : {
+      "comment" : "Main window · Translate › Right pane footer (Button). Copied shows for 1.5 seconds | Main window · Recent & Saved › Detail pane footer (Button)"
+    },
+    "Copy" : {
+      "comment" : "Main window · Translate › Right pane footer (Button). Copied shows for 1.5 seconds | Main window · Recent & Saved › Detail pane footer (Button)"
+    },
+    "Copy Original" : {
+      "comment" : "Main window · Recent & Saved › Right-click menu (Items)"
+    },
+    "Copy the translation (⇧⌘C)" : {
+      "comment" : "Main window · Translate › Right pane footer (Tooltip) | Main window · Recent & Saved › Detail pane footer (Tooltip)"
+    },
+    "Copy Translation" : {
+      "comment" : "Main window · Recent & Saved › Right-click menu (Items) | Menu bar › Edit menu (Item)"
+    },
+    "Couldn’t complete the purchase. Try again in a moment." : {
+      "comment" : "Purchase messages › Upgrade screen, Settings › Pro (Error)"
+    },
+    "Couldn’t reach the App Store. Check your connection and try again." : {
+      "comment" : "Upgrade screen › Under button (Error). Prices didn't load"
+    },
+    "Couldn’t restore purchases. Check your connection and try again." : {
+      "comment" : "Purchase messages › Restore (Error)"
+    },
+    "Couldn’t tell which language this is. Choose the language you’re translating from." : {
+      "comment" : "Translation errors › Right pane (error) (Message)"
+    },
+    "Couldn’t translate" : {
+      "comment" : "Main window · Translate › Right pane (error) (Title). Message below comes from the Errors section"
+    },
+    "Couldn’t verify the purchase. Use Restore Purchases to try again." : {
+      "comment" : "Purchase messages › Upgrade screen, Settings › Pro (Error)"
+    },
+    "Dark" : {
+      "comment" : "Settings › General › General (Label / options)"
+    },
+    "Delete" : {
+      "comment" : "Main window · Recent & Saved › Right-click menu (Items) | Main window · Recent & Saved › Detail pane footer (Recent) (Button). Icon only"
+    },
+    "Delete this translation" : {
+      "comment" : "Main window · Recent & Saved › Detail pane footer (Recent) (Tooltip)"
+    },
+    "Delete this translation, including from Saved" : {
+      "comment" : "Main window · Recent & Saved › Detail pane footer (Recent) (Tooltip)"
+    },
+    "Detect Language" : {
+      "comment" : "Main window · Translate › Toolbar (Menu item). First item in Translate from"
+    },
+    "Detected" : {
+      "comment" : "Main window · Recent & Saved › Table (Languages column). Detected when the language was detected | Main window · Recent & Saved › Detail pane (Language title). When the source language was detected"
+    },
+    "Done" : {
+      "comment" : "Upgrade screen › Top left (Button (icon)). Done once Pro is active"
+    },
+    "Download" : {
+      "comment" : "Main window · Translate › Right pane (error) (Button). When the language isn't downloaded | Settings › Languages › Languages (Button)"
+    },
+    "Download ^[%lld Language](inflect: true)" : {
+      "comment" : "Onboarding › Languages step, primary button."
+    },
+    "Download a language once, then use it anywhere." : {
+      "comment" : "Onboarding (first launch) › Welcome (Feature). Icon: wifi.slash"
+    },
+    "Downloaded" : {
+      "comment" : "Settings › Languages › Languages (Status)"
+    },
+    "Downloading languages…" : {
+      "comment" : "Onboarding (first launch) › All set step (Title)"
+    },
+    "Downloading…" : {
+      "comment" : "Settings › Languages › Languages (Status)"
+    },
+    "Each one downloads once and stays on this Mac. You can add more later in Settings." : {
+      "comment" : "Onboarding (first launch) › Languages step (Subtitle)"
+    },
+    "Ends" : {
+      "comment" : "Settings › Pro › Plan card (Rows). Pro"
+    },
+    "Every feature, without limits" : {
+      "comment" : "Settings › Pro › Plan card (Value). Includes row"
+    },
+    "Everything in Free, plus:" : {
+      "comment" : "Upgrade screen › Features (Lead-in)"
+    },
+    "Everything is unlocked through %@. Keep it all with Pro." : {
+      "comment" : "Upgrade screen › Header (Subtitle). During the free days"
+    },
+    "Everything is unlocked through %@. Then the free plan gives you %lld translations a day." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Everything is unlocked through %1$@. Then the free plan gives you %2$lld translations a day."
+          }
+        }
+      },
+      "comment" : "Settings › Pro, during the free days. %@ is a date like \"Monday, October 26\"."
+    },
+    "Fast" : {
+      "comment" : "Settings › General › Translation quality option, and the fast end of the speaking speed slider."
+    },
+    "Free plan" : {
+      "comment" : "Settings › Pro › Header (Title). Free plan and during the free days"
+    },
+    "Free translations reset at midnight." : {
+      "comment" : "Settings › Pro › Usage card (Note)"
+    },
+    "General" : {
+      "comment" : "Settings › General › Window (Tab names)"
+    },
+    "History is off" : {
+      "comment" : "Main window · Recent & Saved › Empty (history off) (Title)"
+    },
+    "History:" : {
+      "comment" : "Settings › General › General (Label)"
+    },
+    "Includes" : {
+      "comment" : "Settings › Pro › Plan card (Rows). Pro"
+    },
+    "Keep a history of translations" : {
+      "comment" : "Settings › General › General (Toggle)"
+    },
+    "Keeps your translations on this Mac until you clear them. Saved translations are never deleted automatically." : {
+      "comment" : "Settings › General › General (Note (on))"
+    },
+    "Language" : {
+      "comment" : "Settings › Languages › Languages (Columns)"
+    },
+    "Language of your text" : {
+      "comment" : "Main window · Translate › Toolbar (Tooltip)"
+    },
+    "Language to translate into" : {
+      "comment" : "Main window · Translate › Toolbar (Tooltip)"
+    },
+    "Languages" : {
+      "comment" : "Main window · Recent & Saved › Table (Column headers). Saved column shows in Saved instead of When | Settings › General › Window (Tab names)"
+    },
+    "Languages are shared with other apps on this Mac. To remove one, go to System Settings › General › Language & Region › Translation Languages." : {
+      "comment" : "Settings › Languages › Languages (Footer note)"
+    },
+    "Lifetime" : {
+      "comment" : "Upgrade screen › Plan row 1 (Name / badge). Badge shown in capitals | Settings › Pro › Plan card (Value)"
+    },
+    "Lifetime (original purchase)" : {
+      "comment" : "Settings › Pro › Plan card (Value). Earlier paid buyers"
+    },
+    "Light" : {
+      "comment" : "Settings › General › General (Label / options)"
+    },
+    "macOS shows the download progress in a separate window." : {
+      "comment" : "Onboarding (first launch) › All set step (Message)"
+    },
+    "Made by Mekarya" : {
+      "comment" : "About window › About (Footer)"
+    },
+    "Manage Languages…" : {
+      "comment" : "Main window · Translate › Language menus (Menu item) | Menu bar › Translation menu (Item)"
+    },
+    "Manage Subscription…" : {
+      "comment" : "Upgrade screen › Footer (Links). Manage Subscription only with Yearly; Restore only without Pro | Settings › Pro › Plan card (Buttons). Yearly"
+    },
+    "Move it back to Recent" : {
+      "comment" : "Main window · Recent & Saved › Detail pane footer (Saved) (Tooltip)"
+    },
+    "New translations aren’t added to Recent." : {
+      "comment" : "Settings › General › General (Note (off))"
+    },
+    "No %@ voice is on this Mac. Add one in System Settings › Accessibility › Read & Speak." : {
+      "comment" : "Main window · Translate › Right pane footer (Tooltip). No voice installed for that language"
+    },
+    "No account, and nothing is uploaded." : {
+      "comment" : "Onboarding (first launch) › Welcome (Feature)"
+    },
+    "No daily limit" : {
+      "comment" : "Main window · Sidebar › Sidebar card (bottom) (Title). Shown to everyone without Pro, including during the free days | Main window · Sidebar › Sidebar card (bottom) (VoiceOver label / hint)"
+    },
+    "No Pro purchase found for this Apple Account." : {
+      "comment" : "Purchase messages › Restore (Message)"
+    },
+    "No saved translations" : {
+      "comment" : "Main window · Recent & Saved › Empty (Saved) (Title)"
+    },
+    "No translations yet" : {
+      "comment" : "Main window · Recent & Saved › Empty (Recent) (Title)"
+    },
+    "Not Available for This Pair" : {
+      "comment" : "Main window · Translate › Language menus (Section)"
+    },
+    "Not downloaded" : {
+      "comment" : "Settings › Languages › Languages (Status) | Onboarding (first launch) › All set step (Status / button). Per language"
+    },
+    "Not Downloaded" : {
+      "comment" : "Main window · Translate › Language menus (Section)"
+    },
+    "Not now" : {
+      "comment" : "Upgrade screen › Top left (Tooltip)"
+    },
+    "Not Now" : {
+      "comment" : "Upgrade screen › Top left (Button (icon)). Done once Pro is active"
+    },
+    "Nothing you type leaves this Mac." : {
+      "comment" : "Main window · Translate › Right pane (empty) (Message)"
+    },
+    "Offline translation on this Mac." : {
+      "comment" : "About window › About (Tagline)"
+    },
+    "On This Mac" : {
+      "comment" : "Main window · Translate › Language menus (Section)"
+    },
+    "One payment. No subscription." : {
+      "comment" : "Upgrade screen › Under button (Terms). Lifetime selected"
+    },
+    "Open in Translate" : {
+      "comment" : "Main window · Recent & Saved › Right-click menu (Items) | Main window · Recent & Saved › Detail pane footer (Button)"
+    },
+    "Open Settings…" : {
+      "comment" : "Main window · Recent & Saved › Empty (history off) (Button)"
+    },
+    "Open System Settings…" : {
+      "comment" : "Settings › Languages › Languages (Button)"
+    },
+    "or double-click the row" : {
+      "comment" : "Main window · Recent & Saved › Detail pane footer (Hint)"
+    },
+    "Original" : {
+      "comment" : "Main window · Recent & Saved › Table (Column headers). Saved column shows in Saved instead of When"
+    },
+    "Otherwise, press ⌘⏎ to translate." : {
+      "comment" : "Settings › General › General (Note)"
+    },
+    "Pay once" : {
+      "comment" : "Upgrade screen › Plan row 1 (Tagline)"
+    },
+    "Pick the languages you need, or add them later in Settings." : {
+      "comment" : "Onboarding (first launch) › Languages step (Footer). Nothing picked, nothing downloaded"
+    },
+    "Plan" : {
+      "comment" : "Settings › Pro › Plan card (Rows). Pro"
+    },
+    "Press ⌘⏎ to translate" : {
+      "comment" : "Main window · Translate › Right pane (empty) (Title). Nothing typed yet, Translate as you type off | Main window · Translate › Right pane (waiting) (Title). Text typed, Translate as you type off"
+    },
+    "Privacy Policy" : {
+      "comment" : "Upgrade screen › Footer (Links). Manage Subscription only with Yearly; Restore only without Pro | About window › About (Links)"
+    },
+    "Private, nothing uploaded" : {
+      "comment" : "Free days notice › Notice (Free item)"
+    },
+    "Pro" : {
+      "comment" : "PRO tags › Translate, Recent, Saved, Settings (Badge). Shown in capitals | Settings › General › Window (Tab names)"
+    },
+    "Pro adds" : {
+      "comment" : "Free days notice › Notice (Box heading). Items are the upgrade screen's feature list"
+    },
+    "Pro is active" : {
+      "comment" : "Upgrade screen › After buying (Title)"
+    },
+    "Pro removes the daily limit and unlocks every feature." : {
+      "comment" : "Settings › Pro › Header (Subtitle). Free plan"
+    },
+    "Pronunciation" : {
+      "comment" : "Main window · Translate › Right pane (Pronunciation (locked)). Free plan; followed by the PRO tag | PRO tags › Under a translation (Feature name)"
+    },
+    "Pronunciation and read-aloud" : {
+      "comment" : "Upgrade screen › Features (Item)"
+    },
+    "Pronunciation: %@" : {
+      "comment" : "Main window · Translate › Right pane (VoiceOver label)"
+    },
+    "Purchases are turned off in Screen Time on this Mac." : {
+      "comment" : "Upgrade screen › Under button (Message)"
+    },
+    "Purchases restored" : {
+      "comment" : "Purchase messages › Restore (Message)"
+    },
+    "Purchasing…" : {
+      "comment" : "Upgrade screen › Purchase button while the purchase is in progress."
+    },
+    "Quality:" : {
+      "comment" : "Settings › General › Form label for translation quality (Fast / Best quality)."
+    },
+    "Rate on the App Store" : {
+      "comment" : "About window › About (Links)"
+    },
+    "Rate Translate Offline" : {
+      "comment" : "Menu bar › App menu (Item)"
+    },
+    "Read aloud" : {
+      "comment" : "PRO tags › Right pane, history detail (Feature name). Used in the tooltip and VoiceOver below"
+    },
+    "Ready" : {
+      "comment" : "Onboarding (first launch) › All set step (Status / button). Per language"
+    },
+    "Recent" : {
+      "comment" : "Main window · Sidebar › Sidebar (Item) | Menu bar › View menu (Items). ⌘1–⌘3, from the sidebar names"
+    },
+    "Recent translations" : {
+      "comment" : "Free days notice › Notice (Free item)"
+    },
+    "Remove every translation that isn’t saved" : {
+      "comment" : "Main window · Recent & Saved › Toolbar (Recent) (Tooltip)"
+    },
+    "Remove from Saved" : {
+      "comment" : "Main window · Translate › Right pane footer (Button). Icon only (star) | Main window · Recent & Saved › Right-click menu (Items) | Main window · Recent & Saved › Detail pane footer (Recent) (Button / tooltip). Icon only (star)"
+    },
+    "Remove from Saved (⌘D)" : {
+      "comment" : "Main window · Translate › Right pane footer (Tooltip)"
+    },
+    "Renews" : {
+      "comment" : "Settings › Pro › Plan card (Rows). Pro"
+    },
+    "Renews every week. Cancel anytime." : {
+      "comment" : "Upgrade screen › Terms line under the Weekly plan."
+    },
+    "Renews every year. Cancel anytime." : {
+      "comment" : "Upgrade screen › Under button (Terms). Yearly selected; with the price and period on the Yearly row, covers what App Review asks for"
+    },
+    "Restore Purchases" : {
+      "comment" : "Upgrade screen › Footer (Links). Manage Subscription only with Yearly; Restore only without Pro | Settings › Pro › Footer (Buttons)"
+    },
+    "Restoring…" : {
+      "comment" : "Upgrade screen › Footer (Links). Manage Subscription only with Yearly; Restore only without Pro | Settings › Pro › Footer (Buttons)"
+    },
+    "Save" : {
+      "comment" : "Main window · Translate › Right pane footer (Button). Icon only (star) | Main window · Recent & Saved › Right-click menu (Items) | Main window · Recent & Saved › Detail pane footer (Recent) (Button / tooltip). Icon only (star)"
+    },
+    "Save (⌘D)" : {
+      "comment" : "Main window · Translate › Right pane footer (Tooltip)"
+    },
+    "Save Translation" : {
+      "comment" : "Main window · Recent & Saved › Edit › Undo (Undo name). Shows as “Undo Save Translation” | Menu bar › Translation menu (Item). ⌘D"
+    },
+    "Saved" : {
+      "comment" : "Main window · Sidebar › Sidebar (Item) | Main window · Recent & Saved › Table (Column headers). Saved column shows in Saved instead of When | Menu bar › View menu (Items). ⌘1–⌘3, from the sidebar names"
+    },
+    "Saved phrases" : {
+      "comment" : "PRO tags › Right pane, history detail (Feature name) | Upgrade screen › Features (Item)"
+    },
+    "Search" : {
+      "comment" : "Main window · Recent & Saved › Toolbar (Search placeholder)"
+    },
+    "See Pro Plans" : {
+      "comment" : "Free days notice › Notice (Buttons)"
+    },
+    "Selects this plan" : {
+      "comment" : "Upgrade screen › Plan rows (VoiceOver hint)"
+    },
+    "Show All Languages" : {
+      "comment" : "Onboarding (first launch) › Languages step (Button)"
+    },
+    "Show Pro plans" : {
+      "comment" : "Main window · Sidebar › Sidebar card (bottom) (Tooltip)"
+    },
+    "Show pronunciation" : {
+      "comment" : "Settings › General › General (Toggle)"
+    },
+    "Show this translation in Translate" : {
+      "comment" : "Main window · Recent & Saved › Detail pane footer (Tooltip)"
+    },
+    "Shows Pro plans" : {
+      "comment" : "PRO tags › Any PRO tag (VoiceOver hint)"
+    },
+    "Skip for Now" : {
+      "comment" : "Onboarding (first launch) › Languages step (Buttons). Continue when nothing is picked; Skip for Now only when languages are picked but the Mac is offline"
+    },
+    "Slow" : {
+      "comment" : "Settings › General › Slow end of the speaking speed slider."
+    },
+    "Some languages didn’t download" : {
+      "comment" : "Onboarding (first launch) › All set step (Title)"
+    },
+    "Speak" : {
+      "comment" : "Main window · Translate › Right pane footer (Button). Icon only | Main window · Recent & Saved › Detail pane footer (Button / tooltip)"
+    },
+    "Speak the translation" : {
+      "comment" : "Main window · Recent & Saved › Detail pane footer (Button / tooltip)"
+    },
+    "Speak the translation (⌥⌘S)" : {
+      "comment" : "Main window · Translate › Right pane footer (Tooltip)"
+    },
+    "Speak Translation" : {
+      "comment" : "Menu bar › Translation menu (Item). ⌥⌘S"
+    },
+    "Speaking speed" : {
+      "comment" : "Settings › General › Accessibility label of the speaking speed slider."
+    },
+    "Speaking speed:" : {
+      "comment" : "Settings › General › Form label for the speaking speed slider."
+    },
+    "Start Translating" : {
+      "comment" : "Main window · Recent & Saved › Empty (Recent, Saved) (Button) | Onboarding (first launch) › All set step (Button)"
+    },
+    "Start Weekly Plan" : {
+      "comment" : "Upgrade screen › Purchase button when the Weekly plan is selected."
+    },
+    "Status" : {
+      "comment" : "Settings › Languages › Languages (Columns)"
+    },
+    "Stays on this Mac" : {
+      "comment" : "Onboarding (first launch) › Welcome (Feature)"
+    },
+    "Still free" : {
+      "comment" : "Free days notice › Notice (Box heading)"
+    },
+    "Stop" : {
+      "comment" : "Main window · Translate › Right pane footer (Button). Icon only | Main window · Recent & Saved › Detail pane footer (Button / tooltip)"
+    },
+    "Stop speaking" : {
+      "comment" : "Main window · Translate › Right pane footer (Tooltip) | Main window · Recent & Saved › Detail pane footer (Button / tooltip)"
+    },
+    "Stop Speaking" : {
+      "comment" : "Menu bar › Translation menu (Item). ⌥⌘S"
+    },
+    "Swap Languages" : {
+      "comment" : "Main window · Translate › Toolbar (Button). Icon only; name used by VoiceOver | Menu bar › Translation menu (Item). ⇧⌘S"
+    },
+    "Swap languages (⇧⌘S)" : {
+      "comment" : "Main window · Translate › Toolbar (Tooltip)"
+    },
+    "Switch to Lifetime…" : {
+      "comment" : "Settings › Pro › Plan card (Buttons). Yearly"
+    },
+    "Terms of Use" : {
+      "comment" : "Upgrade screen › Footer (Links). Manage Subscription only with Yearly; Restore only without Pro"
+    },
+    "Text to translate" : {
+      "comment" : "Main window · Translate › Left pane (VoiceOver label)"
+    },
+    "Thanks for buying Translate Offline early. Pro comes with your original purchase." : {
+      "comment" : "Upgrade screen › After buying (Message). Earlier paid buyers"
+    },
+    "Thanks for supporting Translate Offline." : {
+      "comment" : "Upgrade screen › After buying (Message). Lifetime | Settings › Pro › Header (Subtitle). Pro"
+    },
+    "Thanks for supporting Translate Offline. Ends on %@." : {
+      "comment" : "Upgrade screen › After buying (Message). Yearly, cancelled"
+    },
+    "Thanks for supporting Translate Offline. Renews on %@." : {
+      "comment" : "Upgrade screen › After buying (Message). Yearly"
+    },
+    "Thanks for trying everything in Translate Offline. Starting tomorrow, you’ll be on the free plan." : {
+      "comment" : "Free days notice › Notice (Message)"
+    },
+    "Thanks for trying everything in Translate Offline. You’re now on the free plan, and Pro is there whenever you want more." : {
+      "comment" : "Free days notice › Notice (Message)"
+    },
+    "the detected language" : {
+      "comment" : "Translation errors › Right pane (error) (Stand-in name). Used as {source} with Detect Language"
+    },
+    "There’s nothing to translate." : {
+      "comment" : "Translation errors › Right pane (error) (Message)"
+    },
+    "These languages now work offline." : {
+      "comment" : "Onboarding (first launch) › All set step (Message)"
+    },
+    "This is how translations will sound." : {
+      "comment" : "Settings › General › General (Sample read aloud). Spoken after moving the slider"
+    },
+    "This removes every translation in Recent. Saved translations are kept." : {
+      "comment" : "Main window · Recent & Saved › Clear confirmation (Message)"
+    },
+    "Translate" : {
+      "comment" : "Main window · Sidebar › Sidebar (Item) | Menu bar › View menu (Items). ⌘1–⌘3, from the sidebar names"
+    },
+    "Translate as you type" : {
+      "comment" : "Free days notice › Notice (Free item) | Settings › General › General (Toggle)"
+    },
+    "Translate from" : {
+      "comment" : "Main window · Translate › Toolbar (Menu label)"
+    },
+    "Translate Now" : {
+      "comment" : "Menu bar › Translation menu (Item). ⌘⏎"
+    },
+    "Translate Offline" : {
+      "comment" : "About window › About (Title)"
+    },
+    "Translate Offline Pro" : {
+      "comment" : "Settings › Pro › Header (Title / badge). Pro"
+    },
+    "Translate text between languages on this Mac." : {
+      "comment" : "Onboarding (first launch) › Welcome (Subtitle)"
+    },
+    "Translate to" : {
+      "comment" : "Main window · Translate › Toolbar (Menu label)"
+    },
+    "Translate without limits." : {
+      "comment" : "Upgrade screen › Header (Subtitle). Free plan"
+    },
+    "Translating from %@ isn’t available. Choose another language." : {
+      "comment" : "Translation errors › Right pane (error) (Message)"
+    },
+    "Translating into %@ isn’t available. Choose another language." : {
+      "comment" : "Translation errors › Right pane (error) (Message)"
+    },
+    "Translating…" : {
+      "comment" : "Main window · Translate › Right pane header (Status). Only when a translation takes a moment"
+    },
+    "Translation" : {
+      "comment" : "Main window · Recent & Saved › Table (Column headers). Saved column shows in Saved instead of When | Menu bar › Translation menu (Menu title)"
+    },
+    "Translation between %@ and %@ isn’t available. Choose another language." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Translation between %1$@ and %2$@ isn’t available. Choose another language."
+          }
+        }
+      },
+      "comment" : "Translation errors › Right pane (error) (Message)"
+    },
+    "Translation quality" : {
+      "comment" : "Settings › General › General (VoiceOver label). The Fast / Best quality switch"
+    },
+    "Translation:" : {
+      "comment" : "Settings › General › General (Label)"
+    },
+    "Translations appear as you type" : {
+      "comment" : "Main window · Translate › Right pane (empty) (Title). Nothing typed yet | Onboarding (first launch) › Welcome (Feature)"
+    },
+    "Translations left today" : {
+      "comment" : "Settings › Pro › Usage card (Meter). Free plan"
+    },
+    "Translations you make show up here. They stay on this Mac." : {
+      "comment" : "Main window · Recent & Saved › Empty (Recent) (Message)"
+    },
+    "Try Again" : {
+      "comment" : "Upgrade screen › Under button (Button) | Onboarding (first launch) › All set step (Status / button). Per language"
+    },
+    "Try again, or add them later in Settings." : {
+      "comment" : "Onboarding (first launch) › All set step (Message)"
+    },
+    "Try again, or try shorter text." : {
+      "comment" : "Translation errors › Right pane (error) (Message)"
+    },
+    "Turn on “Keep a history of translations” in Settings to see translations here." : {
+      "comment" : "Main window · Recent & Saved › Empty (history off) (Message)"
+    },
+    "Type or paste anything." : {
+      "comment" : "Onboarding (first launch) › Welcome (Feature)"
+    },
+    "Type or paste text" : {
+      "comment" : "Main window · Translate › Left pane (Placeholder)"
+    },
+    "Unlimited translations" : {
+      "comment" : "Upgrade screen › Features (Item). Shared with the free days notice; must match the website"
+    },
+    "Upgrade to Pro" : {
+      "comment" : "Main window · Sidebar › Sidebar card (bottom) (Subtitle) | Main window · Sidebar › Sidebar card (bottom) (VoiceOver label / hint) | Upgrade screen › Header (Title)"
+    },
+    "Upgrade to Pro…" : {
+      "comment" : "Main window · Translate › Right pane (daily limit) (Button) | Settings › Pro › Footer (Buttons) | Menu bar › App menu (Item). Without Pro"
+    },
+    "Uses Apple Intelligence for more natural translations in every language, with nothing to download. Each one takes a moment longer. Still works offline." : {
+      "comment" : "Settings › General › General (Note (Best quality))"
+    },
+    "Uses the languages downloaded to this Mac. Quick enough to translate as you type." : {
+      "comment" : "Settings › General › General (Note (Fast))"
+    },
+    "Version %@ (%@)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Version %1$@ (%2$@)"
+          }
+        }
+      },
+      "comment" : "About window › About (Version)"
+    },
+    "Website" : {
+      "comment" : "About window › About (Links)"
+    },
+    "Weekly" : {
+      "comment" : "Upgrade screen / Settings › Pro › Plan name."
+    },
+    "Welcome" : {
+      "comment" : "Onboarding (first launch) › Window (Title)"
+    },
+    "Welcome to Translate Offline" : {
+      "comment" : "Onboarding (first launch) › Welcome (Title) | Menu bar › Help menu (Item). Reopens onboarding"
+    },
+    "When" : {
+      "comment" : "Main window · Recent & Saved › Table (Column headers). Saved column shows in Saved instead of When"
+    },
+    "Which languages do you need?" : {
+      "comment" : "Onboarding (first launch) › Languages step (Title)"
+    },
+    "Works without internet" : {
+      "comment" : "Onboarding (first launch) › Welcome (Feature). Icon: wifi.slash"
+    },
+    "Yearly" : {
+      "comment" : "Upgrade screen › Plan row 2 (Name) | Settings › Pro › Plan card (Value)"
+    },
+    "You can download languages anytime in Settings." : {
+      "comment" : "Onboarding (first launch) › All set step (Message). Nothing chosen"
+    },
+    "Your free days end today" : {
+      "comment" : "Free days notice › Notice (Title). Last free day (day 3)"
+    },
+    "Your free days have ended" : {
+      "comment" : "Free days notice › Notice (Title). First open after the free days, if day 3 was missed"
+    },
+    "Your purchase is waiting for approval. Pro unlocks as soon as it’s approved." : {
+      "comment" : "Purchase messages › Upgrade screen, Settings › Pro (Message). Ask to Buy"
+    },
+    "Your text is still here. Free translations reset at midnight, and Pro removes the daily limit." : {
+      "comment" : "Main window · Translate › Right pane (daily limit) (Message)"
+    },
+    "Your yearly plan is still active. To avoid another charge, cancel it in Manage Subscription." : {
+      "comment" : "Upgrade screen › After buying (Message). Bought Lifetime while Yearly still runs | Settings › Pro › Plan card (Note). Lifetime bought while Yearly still runs"
+    },
+    "You’re all set" : {
+      "comment" : "Onboarding (first launch) › All set step (Title)"
+    },
+    "You’re offline. Connect to download, or skip for now." : {
+      "comment" : "Onboarding (first launch) › Languages step (Warning). No internet"
+    },
+    "You’ve used today’s %lld free translations" : {
+      "comment" : "Main window · Translate › Result pane title when the free plan’s daily limit is used up."
+    },
+    "“Translate as you type” is off in Settings." : {
+      "comment" : "Main window · Translate › Right pane (waiting) (Message)"
+    }
+  },
+  "version" : "1.3"
+}

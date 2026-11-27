@@ -159,7 +159,7 @@ struct ProView: View {
                 Button {
                     Task { await purchases.purchase(selectedPlan, using: purchase) }
                 } label: {
-                    Text(purchases.isPurchasing ? "Purchasing…" : String(localized: selectedPlan.callToAction))
+                    Text(purchases.isPurchasing ? String(localized: "Purchasing…") : String(localized: selectedPlan.callToAction))
                         .font(.body.weight(.semibold))
                         .frame(maxWidth: .infinity)
                 }
