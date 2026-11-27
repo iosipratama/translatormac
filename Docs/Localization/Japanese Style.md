@@ -31,7 +31,7 @@ This applies the app's English voice (calm, plain, a well-made Apple utility) to
 | on this Mac | このMac | Apple's own wording |
 | needs internet once | 初回のみインターネット接続が必要 | |
 | offline / without internet | オフライン / インターネットなしで | |
-| Speak / read aloud | 読み上げ | Stop speaking → 読み上げを停止 |
+| Speak / read aloud | 読み上げる / 読み上げ | Stop speaking → 読み上げを停止 |
 | Pronunciation | 発音 | |
 | Fast / Best quality | 高速 / 高品質 | Translation quality |
 | Speaking speed Slow / Fast | 遅い / 速い | Slider ends |
@@ -45,13 +45,14 @@ This applies the app's English voice (calm, plain, a well-made Apple utility) to
 | Manage Subscription… | サブスクリプションを管理… | |
 | Cancel anytime | いつでも解約できます | |
 | Not Now | 今はしない | |
-| Try Again | 再試行 | |
+| Try Again | やり直す | macOS's wording |
 | Settings / System Settings | 設定 / システム設定 | |
 | App (other apps) | App | Apple writes App, not アプリ, in system text |
-| Apple Account | Appleアカウント | |
+| Apple Account | Apple Account | Apple Japanese keeps it in English (with a no-break space) |
 | Window | ウインドウ | Apple's spelling |
-| Website | Webサイト | |
+| Website | ウェブサイト | macOS's wording |
 
 ## Checking
+- Apple's own terms (Try Again, Not Now, setting names like 「リーダーと読み上げ」) are checked against macOS's own Japanese text on this Mac, not guessed.
 - Every line has an English back-translation in the review CSV, so the meaning can be checked without reading Japanese.
 - Look at it in the running app: Japanese is usually shorter than English, but look out for awkward line breaks in narrow places (sidebar card, plan rows, status bars).

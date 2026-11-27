@@ -7,7 +7,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@（検出）"
+            "value" : "%@（自動検出）"
           }
         }
       }
@@ -1148,7 +1148,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "このMacには%@の音声がありません。「システム設定」＞「アクセシビリティ」＞「読み上げコンテンツ」で追加してください。"
+            "value" : "このMacには%@の音声がありません。「システム設定」＞「アクセシビリティ」＞「リーダーと読み上げ」で追加してください。"
           }
         }
       }
@@ -1181,7 +1181,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "このAppleアカウントでのProの購入は見つかりませんでした。"
+            "value" : "このApple AccountでのProの購入は見つかりませんでした。"
           }
         }
       }
@@ -1896,7 +1896,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "読み上げ"
+            "value" : "読み上げる"
           }
         }
       }
@@ -2458,7 +2458,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "再試行"
+            "value" : "やり直す"
           }
         }
       }
@@ -2584,7 +2584,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "バージョン %1$@（%2$@）"
+            "value" : "バージョン%1$@（%2$@）"
           }
         }
       },
@@ -2596,7 +2596,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Webサイト"
+            "value" : "ウェブサイト"
           }
         }
       }
