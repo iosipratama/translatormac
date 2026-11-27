@@ -6,7 +6,7 @@
 # usage: Scripts/screenshots/capture.sh [dark|light] [output folder] [language]
 #   dark  (default) writes 1-translate-without-internet.png, …
 #   light           writes 1-translate-without-internet-light.png, …
-#   language        en (default), or ja, zh-Hans or ko for the localized set: the app in that
+#   language        en (default), or ja, zh-Hans, ko or de for the localized set: the app in that
 #                   language and the five App Store screens in the Figma order,
 #                   written to <output folder>/<language>/
 #
@@ -100,6 +100,14 @@ if [[ $APP_LANG != en ]]; then
         SAY_PAIR=(ko ja); SAY="갑각류 알레르기가 있어요. 이 요리에 새우나 게가 들어가나요?"
         SAVED_ROW=6    # the Paris terrace table
         RECENT_PAIR=(ko en); RECENT_ROW=9    # the Paris rail strike notice, French into Korean, no reading
+        ;;
+    de)
+        WIFI_PAIR=(de en); WIFI="Hallo, ich bin in Zimmer 1204. Das WLAN funktioniert seit gestern Abend nicht. Könnte sich das jemand vor meiner Videokonferenz morgen früh ansehen?"
+        LANGS_PAIR=(de es); LANGS="Ich möchte für Freitagabend um 19 Uhr einen Tisch für vier Personen reservieren, am liebsten an einem ruhigen Platz."
+        PRIVATE_PAIR=(es de); PRIVATE="Tome un comprimido cada ocho horas, después de comer. Puede dar sueño, así que no conduzca."
+        SAY_PAIR=(de ja); SAY="Ich bin allergisch gegen Krebstiere. Sind in diesem Gericht Garnelen oder Krabben?"
+        SAVED_ROW=6    # the Barcelona terrace table
+        RECENT_PAIR=(de en); RECENT_ROW=9    # the Barcelona metro strike notice, Spanish into German, no reading
         ;;
     *) echo "No localized set for $APP_LANG yet"; exit 1 ;;
     esac
