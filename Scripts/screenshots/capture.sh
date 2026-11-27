@@ -3,9 +3,12 @@
 # (see ScreenshotMode.swift): Pro unlocked, a sample trip in Recent and Saved,
 # and the window at 1000×587.
 #
-# usage: Scripts/screenshots/capture.sh [dark|light] [output folder]
+# usage: Scripts/screenshots/capture.sh [dark|light] [output folder] [language]
 #   dark  (default) writes 1-translate-without-internet.png, …
 #   light           writes 1-translate-without-internet-light.png, …
+#   language        en (default), or ja for the localized set: the app in that
+#                   language and the five App Store screens in the Figma order,
+#                   written to <output folder>/<language>/
 #
 # Build first with `bitrig build -destination generic/platform=macOS`.
 # Needs French, German and Japanese downloaded in System Settings, and
@@ -14,6 +17,7 @@
 set -e
 
 MODE=${1:-dark}
+APP_LANG=${3:-en}
 OUT=${2:-$HOME/Desktop/translate-screenshots}
 [[ $MODE == light ]] && SUFFIX=-light || SUFFIX=
 HERE=${0:A:h}
@@ -42,10 +46,13 @@ app() { osascript -e "tell application \"System Events\" to tell (first process 
 front() { osascript -e "tell application \"System Events\" to set frontmost of (first process whose unix id is $PID) to true"; sleep 0.6 }
 
 # Starts a fresh copy (the text box has focus right after launch) at 1000×587.
+# A third argument of NO hides pronunciation, for translations into the app's
+# own language, whose readers don't need it spelled out.
 launch() {
     [[ -n $PID ]] && { kill $PID 2>/dev/null; sleep 1.5 }
     "$APP/Contents/MacOS/Translate Offline" -screenshotMode YES -translationQuality fast -appearance $MODE \
-        -sourceLanguage $1 -targetLanguage $2 -liveTranslate YES -showPronunciation YES >/dev/null 2>&1 &
+        -sourceLanguage $1 -targetLanguage $2 -liveTranslate YES -showPronunciation ${3:-YES} \
+        -AppleLanguages "($APP_LANG)" >/dev/null 2>&1 &
     PID=$!
     sleep 5
     front
@@ -65,6 +72,37 @@ shot() { front; "$WORK/WindowShot" $PID "$OUT/$1$SUFFIX.png" }
 
 ROWS='outline 1 of scroll area 1 of group 2 of splitter group 1 of group 1 of front window'
 select_row() { app -e "set selected of row $1 of $ROWS to true"; sleep 1.5 }
+
+# The localized sets: the five screens of the App Store listing, in Figma's
+# order, with sentences someone from that country would translate.
+if [[ $APP_LANG != en ]]; then
+    case $APP_LANG in
+    ja)
+        WIFI_PAIR=(ja en); WIFI="1204号室です。昨晩からWi-Fiがつながらないので、明日の朝のビデオ会議までに見ていただけますか？"
+        LANGS_PAIR=(ja fr); LANGS="金曜日の夜7時に4名で予約したいです。静かな席はありますか？"
+        PRIVATE_PAIR=(en ja); PRIVATE="Your appointment is confirmed for tomorrow at 10:00 a.m. Please bring your passport and insurance card to the front desk on the day."
+        SAY_PAIR=(ja zh-Hans); SAY="甲殻類のアレルギーがあります。この料理にエビやカニは入っていますか？"
+        SAVED_ROW=4    # the Paris terrace table; Korean readings are letter-by-letter, so not shown off
+        ;;
+    *) echo "No localized set for $APP_LANG yet"; exit 1 ;;
+    esac
+    OUT="$OUT/$APP_LANG"; mkdir -p "$OUT"
+
+    echo "1/5 Translate without internet"
+    launch $WIFI_PAIR; translate "$WIFI"; shot 1-translate-without-internet
+    echo "2/5 Languages"
+    launch $LANGS_PAIR; translate "$LANGS"; shot 2-languages
+    echo "3/5 Nothing leaves your Mac"
+    launch $PRIVATE_PAIR NO; translate "$PRIVATE"; shot 3-nothing-leaves-your-mac
+    echo "4/5 Hear it, then say it"
+    launch $SAY_PAIR; translate "$SAY"; shot 4-hear-it-then-say-it
+    echo "5/5 Save the phrases you need"
+    app -e 'keystroke "3" using command down'; sleep 2
+    select_row $SAVED_ROW
+    shot 5-save-the-phrases
+    echo "Done: $OUT"
+    exit 0
+fi
 
 echo "1/6 Translate without internet"
 launch en ja
