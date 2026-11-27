@@ -67,6 +67,7 @@ enum ScreenshotMode {
     private static func sampleTrip(forAppLanguage language: String?) -> [Sample] {
         switch language {
         case "ja": japaneseTrip
+        case "zh-Hans": chineseTrip
         default: sampleTrip
         }
     }
@@ -117,6 +118,55 @@ enum ScreenshotMode {
         Sample(source: "fr", target: "ja",
                text: "Le musée est fermé le mardi. Les billets réservés en ligne sont valables toute la journée.",
                translation: "博物館は火曜日に休館です。オンラインで予約したチケットは一日中有効です。",
+               hoursAgo: 122),
+    ]
+
+    /// A traveller from mainland China, newest first: Tokyo today, Paris
+    /// before it. Translations come from Apple's on-device models.
+    private static let chineseTrip: [Sample] = [
+        Sample(source: "zh-Hans", target: "ja",
+               text: "退房后可以寄存行李吗？我们傍晚再来取。",
+               translation: "チェックアウト後に荷物を預けられますか？私たちは夕方に取りに来ます。",
+               hoursAgo: 0.2, isSaved: true),
+        Sample(source: "ja", target: "zh-Hans",
+               text: "朝食は2階のレストランで、7時から10時までです。",
+               translation: "早餐在2楼的餐厅，时间是7点到10点。",
+               hoursAgo: 1.4),
+        Sample(source: "zh-Hans", target: "ja",
+               text: "可以用支付宝付款吗？",
+               translation: "アリペイで支払えますか？",
+               hoursAgo: 3, isSaved: true),
+        Sample(source: "zh-Hans", target: "ja",
+               text: "请带我去浅草寺的雷门。",
+               translation: "浅草寺の雷門まで連れて行ってください。",
+               hoursAgo: 5, isSaved: true),
+        Sample(source: "ja", target: "zh-Hans",
+               text: "台風の影響で、明日の新幹線は午前中運休となります。",
+               translation: "受台风影响，明天的新干线将在上午停运。",
+               hoursAgo: 20),
+        Sample(source: "zh-Hans", target: "ja",
+               text: "我对甲壳类过敏。这道菜里有虾或者螃蟹吗？",
+               translation: "甲殻類アレルギーなんです。この料理にエビとかカニ入ってますか？",
+               hoursAgo: 26, isSaved: true),
+        Sample(source: "zh-Hans", target: "en",
+               text: "我的航班取消了，能帮我改签到明天最早的一班吗？",
+               translation: "My flight has been canceled. Could you help me rebook for the earliest flight tomorrow?",
+               hoursAgo: 49, isSaved: true),
+        Sample(source: "en", target: "zh-Hans",
+               text: "Your tax refund will be processed at the counter on the ground floor. Please have your passport and receipts ready.",
+               translation: "您的税款退款将在一楼柜台办理，请准备好您的护照和收据。",
+               hoursAgo: 53),
+        Sample(source: "fr", target: "zh-Hans",
+               text: "En raison d'une grève, le trafic sera fortement perturbé sur la ligne RER B ce jeudi.",
+               translation: "由于罢工，本周四RER B线上的交通将受到严重干扰。",
+               hoursAgo: 98),
+        Sample(source: "zh-Hans", target: "fr",
+               text: "今晚8点，露台还有两人位吗？",
+               translation: "Y a-t-il encore deux places sur la terrasse à 20 heures ce soir ?",
+               hoursAgo: 100, isSaved: true),
+        Sample(source: "fr", target: "zh-Hans",
+               text: "Le musée est fermé le mardi. Les billets réservés en ligne sont valables toute la journée.",
+               translation: "博物馆周二关闭。在线预订的门票全天有效。",
                hoursAgo: 122),
     ]
 
