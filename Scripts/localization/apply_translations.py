@@ -13,6 +13,9 @@ Usage:
 A "changes only" CSV works too: rows not in it are left alone. Each
 translation must use the same placeholders as its English key, or the
 script stops without writing anything.
+
+Counted strings in languages with plurals list each form, separated by
+" | ": "one: %lld Übersetzung | other: %lld Übersetzungen".
 """
 
 import csv
@@ -20,12 +23,31 @@ import json
 import re
 import sys
 
-COLUMNS = {"ja": "Japanese", "zh-Hans": "Chinese (Simplified)", "zh-Hant": "Chinese (Traditional)", "ko": "Korean"}
+COLUMNS = {"de": "German", "ja": "Japanese", "zh-Hans": "Chinese (Simplified)", "zh-Hant": "Chinese (Traditional)", "ko": "Korean"}
 SPECIFIER = re.compile(r"%(?:\d+\$)?(lld|ld|d|@|f)")
+
+
+PLURAL_CATEGORIES = ("zero", "one", "two", "few", "many", "other")
 
 
 def specifiers(text):
     return sorted(SPECIFIER.findall(text))
+
+
+def plural_forms(value):
+    """Splits "one: 1 Sprache | other: %lld Sprachen" into its plural forms.
+
+    Languages with plurals write counted strings this way; the catalog then
+    picks the form for each number. Returns None for an ordinary string.
+    """
+    parts = [p.strip() for p in value.split(" | ")]
+    forms = {}
+    for part in parts:
+        category, sep, text = part.partition(": ")
+        if not sep or category not in PLURAL_CATEGORIES:
+            return None
+        forms[category] = text
+    return forms if "other" in forms else None
 
 
 def main():
@@ -47,17 +69,24 @@ def main():
         key, value = row["English"], row.get(column, "").strip()
         if not value:
             continue
+        forms = plural_forms(value)
         # Keys like "SpeakingSpeed.Fast" have no placeholders of their own.
-        if specifiers(key) != specifiers(value):
-            problems.append(f"{row.get('ID', '?')}: placeholders differ: {key!r} → {value!r}")
+        bad = [v for v in (forms or {"": value}).values() if specifiers(key) != specifiers(v)]
+        if bad:
+            problems.append(f"{row.get('ID', '?')}: placeholders differ: {key!r} → {bad[0]!r}")
             continue
         entry = strings.get(key)
         if entry is None:
             entry = strings[key] = {}
             added.append(key)
-        entry.setdefault("localizations", {})[lang] = {
-            "stringUnit": {"state": "translated", "value": value}
-        }
+        if forms:
+            localization = {"variations": {"plural": {
+                category: {"stringUnit": {"state": "translated", "value": text}}
+                for category, text in forms.items()
+            }}}
+        else:
+            localization = {"stringUnit": {"state": "translated", "value": value}}
+        entry.setdefault("localizations", {})[lang] = localization
         applied += 1
 
     if problems:

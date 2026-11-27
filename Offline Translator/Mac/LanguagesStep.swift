@@ -121,16 +121,21 @@ struct LanguagesStep: View {
 
             Spacer()
 
-            // Only needed when downloading can't work.
-            if model.selectedCount > 0, !network.isOnline {
-                Button("Skip for Now", action: onSkip)
+            // In longer languages the buttons keep their full labels and
+            // the note wraps instead.
+            Group {
+                // Only needed when downloading can't work.
+                if model.selectedCount > 0, !network.isOnline {
+                    Button("Skip for Now", action: onSkip)
+                }
+                Button("Back") {
+                    model.goBack()
+                }
+                mainButton
+                    .accentProminentButton()
+                    .keyboardShortcut(.defaultAction)
             }
-            Button("Back") {
-                model.goBack()
-            }
-            mainButton
-                .accentProminentButton()
-                .keyboardShortcut(.defaultAction)
+            .fixedSize()
         }
         .animation(.snappy, value: model.selectedCount)
     }
