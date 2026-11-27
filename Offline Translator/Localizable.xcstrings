@@ -2,19 +2,59 @@
   "sourceLanguage" : "en",
   "strings" : {
     "%@ (detected)" : {
-      "comment" : "Main window · Translate › Left pane header (Title). With Detect Language, after a translation"
+      "comment" : "Main window · Translate › Left pane header (Title). With Detect Language, after a translation",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@（自動検出）"
+          }
+        }
+      }
     },
     "%@ / week" : {
-      "comment" : "Upgrade screen › Weekly plan price. %@ is the localized price."
+      "comment" : "Upgrade screen › Weekly plan price. %@ is the localized price.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@/週"
+          }
+        }
+      }
     },
     "%@ / year" : {
-      "comment" : "Upgrade screen › Yearly plan price. %@ is the localized price."
+      "comment" : "Upgrade screen › Yearly plan price. %@ is the localized price.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@/年"
+          }
+        }
+      }
     },
     "%@ is included with Pro" : {
-      "comment" : "PRO tags › Any PRO tag (Tooltip)"
+      "comment" : "PRO tags › Any PRO tag (Tooltip)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@はProで使えます"
+          }
+        }
+      }
     },
     "%@ isn’t downloaded yet." : {
-      "comment" : "Translation errors › Right pane (error) (Message)"
+      "comment" : "Translation errors › Right pane (error) (Message)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@の言語データはまだダウンロードされていません。"
+          }
+        }
+      }
     },
     "%@ → %@ isn’t downloaded yet." : {
       "localizations" : {
@@ -23,12 +63,26 @@
             "state" : "new",
             "value" : "%1$@ → %2$@ isn’t downloaded yet."
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ → %2$@の言語データはまだダウンロードされていません。"
+          }
         }
       },
       "comment" : "Translation errors › Right pane (error) (Message)"
     },
     "%@, included with Pro" : {
-      "comment" : "PRO tags › Any PRO tag (VoiceOver label)"
+      "comment" : "PRO tags › Any PRO tag (VoiceOver label)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@（Proで利用可能）"
+          }
+        }
+      }
     },
     "%lld of %lld" : {
       "localizations" : {
@@ -36,6 +90,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "%1$lld of %2$lld"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld/%2$lld回"
           }
         }
       },
@@ -48,6 +108,12 @@
             "state" : "new",
             "value" : "%1$lld of %2$lld free translations left today"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "今日の無料翻訳：残り%1$lld/%2$lld回"
+          }
         }
       },
       "comment" : "Main window · Translate › Under the source text, free plan. \"3 of 5 free translations left today\"."
@@ -59,210 +125,752 @@
             "state" : "new",
             "value" : "%1$lld of %2$lld left today"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "今日の残り：%1$lld/%2$lld回"
+          }
         }
       },
       "comment" : "Main window · Translate › Under the source text, free plan, short form when space is tight."
     },
     "%lld on this Mac" : {
-      "comment" : "Settings › Languages › Languages (Header)"
+      "comment" : "Settings › Languages › Languages (Header)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このMacに%lld言語"
+          }
+        }
+      }
     },
     "%lld saved · never deleted automatically" : {
-      "comment" : "Main window · Recent & Saved › Status bar (Saved) (Text)"
+      "comment" : "Main window · Recent & Saved › Status bar (Saved) (Text)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存済み%lld件・自動では削除されません"
+          }
+        }
+      }
     },
     "%lld translations a day" : {
-      "comment" : "Free days notice / Upgrade screen › Free plan feature list. \"5 translations a day\"."
+      "comment" : "Free days notice / Upgrade screen › Free plan feature list. \"5 translations a day\".",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1日%lld回まで翻訳"
+          }
+        }
+      }
     },
     "^[%lld character](inflect: true)" : {
-      "comment" : "Main window · Translate › Character count under the source text."
+      "comment" : "Main window · Translate › Character count under the source text.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld文字"
+          }
+        }
+      }
     },
     "^[%lld language](inflect: true) already on this Mac" : {
-      "comment" : "Onboarding › Languages step footer, when nothing is selected."
+      "comment" : "Onboarding › Languages step footer, when nothing is selected.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld言語はこのMacにダウンロード済み"
+          }
+        }
+      }
     },
     "^[%lld result](inflect: true)" : {
-      "comment" : "Main window · Recent & Saved › Status bar while searching."
+      "comment" : "Main window · Recent & Saved › Status bar while searching.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld件の結果"
+          }
+        }
+      }
     },
     "^[%lld selected](inflect: true) · needs internet once" : {
-      "comment" : "Onboarding (first launch) › Languages step (Footer). Languages picked"
+      "comment" : "Onboarding (first launch) › Languages step (Footer). Languages picked",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld言語を選択中・初回のみインターネット接続が必要"
+          }
+        }
+      }
     },
     "^[%lld translation](inflect: true) · kept on this Mac only" : {
-      "comment" : "Main window · Recent › Status bar under the list."
+      "comment" : "Main window · Recent › Status bar under the list.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld件の翻訳・このMacにのみ保存"
+          }
+        }
+      }
     },
     "About %@ a month" : {
-      "comment" : "Upgrade screen › Plan row 2 (Price / note)"
+      "comment" : "Upgrade screen › Plan row 2 (Price / note)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1か月あたり約%@"
+          }
+        }
+      }
     },
     "About Translate Offline" : {
-      "comment" : "Menu bar › App menu (Item)"
+      "comment" : "Menu bar › App menu (Item)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate Offlineについて"
+          }
+        }
+      }
     },
     "Active" : {
-      "comment" : "Settings › Pro › Header (Title / badge). Pro"
+      "comment" : "Settings › Pro › Header (Title / badge). Pro",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "有効"
+          }
+        }
+      }
     },
     "All 19 languages, offline" : {
-      "comment" : "Free days notice › Notice (Free item)"
+      "comment" : "Free days notice › Notice (Free item)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "全19言語をオフラインで"
+          }
+        }
+      }
     },
     "All languages" : {
-      "comment" : "Settings › Languages › Languages (Header)"
+      "comment" : "Settings › Languages › Languages (Header)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべての言語"
+          }
+        }
+      }
     },
     "Already on this Mac" : {
-      "comment" : "Onboarding (first launch) › Languages step (Label)"
+      "comment" : "Onboarding (first launch) › Languages step (Label)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このMacにダウンロード済み"
+          }
+        }
+      }
     },
     "Appearance:" : {
-      "comment" : "Settings › General › Form label for Automatic / Light / Dark."
+      "comment" : "Settings › General › Form label for Automatic / Light / Dark.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外観:"
+          }
+        }
+      }
     },
     "Automatic" : {
-      "comment" : "Settings › General › Appearance option: follow the system."
+      "comment" : "Settings › General › Appearance option: follow the system.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動"
+          }
+        }
+      }
     },
     "Back" : {
-      "comment" : "Onboarding (first launch) › Languages step (Buttons). Continue when nothing is picked; Skip for Now only when languages are picked but the Mac is offline"
+      "comment" : "Onboarding (first launch) › Languages step (Buttons). Continue when nothing is picked; Skip for Now only when languages are picked but the Mac is offline",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "戻る"
+          }
+        }
+      }
     },
     "Best quality" : {
-      "comment" : "PRO tags › Settings › General (Feature name) | Settings › General › General (Label / options). Only on Macs with Apple Intelligence"
+      "comment" : "PRO tags › Settings › General (Feature name) | Settings › General › General (Label / options). Only on Macs with Apple Intelligence",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "高品質"
+          }
+        }
+      }
     },
     "Best quality is on, so no downloads are needed. Downloaded languages are used with Fast." : {
-      "comment" : "Settings › Languages › Languages (Note). Only with Best quality on"
+      "comment" : "Settings › Languages › Languages (Note). Only with Best quality on",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「高品質」がオンのため、ダウンロードは不要です。ダウンロード済みの言語は「高速」で使われます。"
+          }
+        }
+      }
     },
     "Best quality uses Apple Intelligence for more natural translations, still offline. Included with Pro." : {
-      "comment" : "Settings › General › General (Note (locked)). Free plan; next to a PRO tag"
+      "comment" : "Settings › General › General (Note (locked)). Free plan; next to a PRO tag",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「高品質」はApple Intelligenceを使って、オフラインのまま、より自然に翻訳します。Proで使えます。"
+          }
+        }
+      }
     },
     "Best quality with Apple Intelligence" : {
-      "comment" : "Upgrade screen › Features (Item). Only on Macs with Apple Intelligence"
+      "comment" : "Upgrade screen › Features (Item). Only on Macs with Apple Intelligence",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple Intelligenceによる高品質な翻訳"
+          }
+        }
+      }
     },
     "Best Value" : {
-      "comment" : "Upgrade screen › Plan row 1 (Name / badge). Badge shown in capitals"
+      "comment" : "Upgrade screen › Plan row 1 (Name / badge). Badge shown in capitals",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "いちばんお得"
+          }
+        }
+      }
     },
     "Billed every week" : {
-      "comment" : "Upgrade screen › Weekly plan, line under the price."
+      "comment" : "Upgrade screen › Weekly plan, line under the price.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "毎週のお支払い"
+          }
+        }
+      }
     },
     "Bought on another Mac?" : {
-      "comment" : "Settings › Pro › Footer (Text). Pro"
+      "comment" : "Settings › Pro › Footer (Text). Pro",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "別のMacで購入済みですか？"
+          }
+        }
+      }
     },
     "Buy Lifetime" : {
-      "comment" : "Upgrade screen › Main button (Button). Lifetime selected"
+      "comment" : "Upgrade screen › Main button (Button). Lifetime selected",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "買い切りで購入"
+          }
+        }
+      }
     },
     "Cancel" : {
-      "comment" : "Main window · Recent & Saved › Clear confirmation (Buttons)"
+      "comment" : "Main window · Recent & Saved › Clear confirmation (Buttons)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャンセル"
+          }
+        }
+      }
     },
     "Cancel anytime" : {
-      "comment" : "Upgrade screen › Plan row 2 (Tagline)"
+      "comment" : "Upgrade screen › Plan row 2 (Tagline)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "いつでも解約できます"
+          }
+        }
+      }
     },
     "Choose a language to translate from first" : {
-      "comment" : "Main window · Translate › Toolbar (Tooltip). When Detect Language is chosen, so swapping isn't possible"
+      "comment" : "Main window · Translate › Toolbar (Tooltip). When Detect Language is chosen, so swapping isn't possible",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "先に翻訳元の言語を選んでください"
+          }
+        }
+      }
     },
     "Choose a plan" : {
-      "comment" : "Upgrade screen › Plans (VoiceOver label)"
+      "comment" : "Upgrade screen › Plans (VoiceOver label)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プランを選択"
+          }
+        }
+      }
     },
     "Clear all history?" : {
-      "comment" : "Main window · Recent & Saved › Clear confirmation (Title). Same alert in Settings › General"
+      "comment" : "Main window · Recent & Saved › Clear confirmation (Title). Same alert in Settings › General",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴をすべて消去しますか？"
+          }
+        }
+      }
     },
     "Clear History" : {
-      "comment" : "Main window · Recent & Saved › Clear confirmation (Buttons)"
+      "comment" : "Main window · Recent & Saved › Clear confirmation (Buttons)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴を消去"
+          }
+        }
+      }
     },
     "Clear History…" : {
-      "comment" : "Main window · Recent & Saved › Toolbar (Recent) (Button) | Settings › General › General (Button). Opens the same confirmation as in Recent"
+      "comment" : "Main window · Recent & Saved › Toolbar (Recent) (Button) | Settings › General › General (Button). Opens the same confirmation as in Recent",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴を消去…"
+          }
+        }
+      }
     },
     "Clear Text" : {
-      "comment" : "Main window · Translate › Left pane header (Button). Icon only | Menu bar › Translation menu (Item)"
+      "comment" : "Main window · Translate › Left pane header (Button). Icon only | Menu bar › Translation menu (Item)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "テキストを消去"
+          }
+        }
+      }
     },
     "Clear the text" : {
-      "comment" : "Main window · Translate › Left pane header (Tooltip)"
+      "comment" : "Main window · Translate › Left pane header (Tooltip)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "テキストを消去"
+          }
+        }
+      }
     },
     "Click the star on any translation to keep it here. Saved translations are never deleted automatically." : {
-      "comment" : "Main window · Recent & Saved › Empty (Saved) (Message)"
+      "comment" : "Main window · Recent & Saved › Empty (Saved) (Message)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳の星マークをクリックすると、ここに保存されます。保存した翻訳は自動では削除されません。"
+          }
+        }
+      }
     },
     "Close" : {
-      "comment" : "Upgrade screen › Top left (Tooltip)"
+      "comment" : "Upgrade screen › Top left (Tooltip)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "閉じる"
+          }
+        }
+      }
     },
     "Continue" : {
-      "comment" : "Upgrade screen › Main button (Button). Yearly selected | Onboarding (first launch) › Welcome (Button) | Onboarding (first launch) › Languages step (Buttons). Continue when nothing is picked; Skip for Now only when languages are picked but the Mac is offline"
+      "comment" : "Upgrade screen › Main button (Button). Yearly selected | Onboarding (first launch) › Welcome (Button) | Onboarding (first launch) › Languages step (Buttons). Continue when nothing is picked; Skip for Now only when languages are picked but the Mac is offline",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "続ける"
+          }
+        }
+      }
     },
     "Continue with Free" : {
-      "comment" : "Free days notice › Notice (Buttons)"
+      "comment" : "Free days notice › Notice (Buttons)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無料プランで続ける"
+          }
+        }
+      }
     },
     "Copied" : {
-      "comment" : "Main window · Translate › Right pane footer (Button). Copied shows for 1.5 seconds | Main window · Recent & Saved › Detail pane footer (Button)"
+      "comment" : "Main window · Translate › Right pane footer (Button). Copied shows for 1.5 seconds | Main window · Recent & Saved › Detail pane footer (Button)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コピー済み"
+          }
+        }
+      }
     },
     "Copy" : {
-      "comment" : "Main window · Translate › Right pane footer (Button). Copied shows for 1.5 seconds | Main window · Recent & Saved › Detail pane footer (Button)"
+      "comment" : "Main window · Translate › Right pane footer (Button). Copied shows for 1.5 seconds | Main window · Recent & Saved › Detail pane footer (Button)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コピー"
+          }
+        }
+      }
     },
     "Copy Original" : {
-      "comment" : "Main window · Recent & Saved › Right-click menu (Items)"
+      "comment" : "Main window · Recent & Saved › Right-click menu (Items)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "原文をコピー"
+          }
+        }
+      }
     },
     "Copy the translation (⇧⌘C)" : {
-      "comment" : "Main window · Translate › Right pane footer (Tooltip) | Main window · Recent & Saved › Detail pane footer (Tooltip)"
+      "comment" : "Main window · Translate › Right pane footer (Tooltip) | Main window · Recent & Saved › Detail pane footer (Tooltip)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳をコピー（⇧⌘C）"
+          }
+        }
+      }
     },
     "Copy Translation" : {
-      "comment" : "Main window · Recent & Saved › Right-click menu (Items) | Menu bar › Edit menu (Item)"
+      "comment" : "Main window · Recent & Saved › Right-click menu (Items) | Menu bar › Edit menu (Item)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳をコピー"
+          }
+        }
+      }
     },
     "Couldn’t complete the purchase. Try again in a moment." : {
-      "comment" : "Purchase messages › Upgrade screen, Settings › Pro (Error)"
+      "comment" : "Purchase messages › Upgrade screen, Settings › Pro (Error)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "購入を完了できませんでした。しばらくしてからもう一度お試しください。"
+          }
+        }
+      }
     },
     "Couldn’t reach the App Store. Check your connection and try again." : {
-      "comment" : "Upgrade screen › Under button (Error). Prices didn't load"
+      "comment" : "Upgrade screen › Under button (Error). Prices didn't load",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Storeに接続できませんでした。インターネット接続を確認して、もう一度お試しください。"
+          }
+        }
+      }
     },
     "Couldn’t restore purchases. Check your connection and try again." : {
-      "comment" : "Purchase messages › Restore (Error)"
+      "comment" : "Purchase messages › Restore (Error)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "購入を復元できませんでした。インターネット接続を確認して、もう一度お試しください。"
+          }
+        }
+      }
     },
     "Couldn’t tell which language this is. Choose the language you’re translating from." : {
-      "comment" : "Translation errors › Right pane (error) (Message)"
+      "comment" : "Translation errors › Right pane (error) (Message)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "言語を判別できませんでした。翻訳元の言語を選んでください。"
+          }
+        }
+      }
     },
     "Couldn’t translate" : {
-      "comment" : "Main window · Translate › Right pane (error) (Title). Message below comes from the Errors section"
+      "comment" : "Main window · Translate › Right pane (error) (Title). Message below comes from the Errors section",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳できませんでした"
+          }
+        }
+      }
     },
     "Couldn’t verify the purchase. Use Restore Purchases to try again." : {
-      "comment" : "Purchase messages › Upgrade screen, Settings › Pro (Error)"
+      "comment" : "Purchase messages › Upgrade screen, Settings › Pro (Error)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "購入を確認できませんでした。「購入を復元」からもう一度お試しください。"
+          }
+        }
+      }
     },
     "Dark" : {
-      "comment" : "Settings › General › General (Label / options)"
+      "comment" : "Settings › General › General (Label / options)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダーク"
+          }
+        }
+      }
     },
     "Delete" : {
-      "comment" : "Main window · Recent & Saved › Right-click menu (Items) | Main window · Recent & Saved › Detail pane footer (Recent) (Button). Icon only"
+      "comment" : "Main window · Recent & Saved › Right-click menu (Items) | Main window · Recent & Saved › Detail pane footer (Recent) (Button). Icon only",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削除"
+          }
+        }
+      }
     },
     "Delete this translation" : {
-      "comment" : "Main window · Recent & Saved › Detail pane footer (Recent) (Tooltip)"
+      "comment" : "Main window · Recent & Saved › Detail pane footer (Recent) (Tooltip)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この翻訳を削除"
+          }
+        }
+      }
     },
     "Delete this translation, including from Saved" : {
-      "comment" : "Main window · Recent & Saved › Detail pane footer (Recent) (Tooltip)"
+      "comment" : "Main window · Recent & Saved › Detail pane footer (Recent) (Tooltip)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この翻訳を削除（保存済みからも削除）"
+          }
+        }
+      }
     },
     "Detect Language" : {
-      "comment" : "Main window · Translate › Toolbar (Menu item). First item in Translate from"
+      "comment" : "Main window · Translate › Toolbar (Menu item). First item in Translate from",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "言語を検出"
+          }
+        }
+      }
     },
     "Detected" : {
-      "comment" : "Main window · Recent & Saved › Table (Languages column). Detected when the language was detected | Main window · Recent & Saved › Detail pane (Language title). When the source language was detected"
+      "comment" : "Main window · Recent & Saved › Table (Languages column). Detected when the language was detected | Main window · Recent & Saved › Detail pane (Language title). When the source language was detected",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動検出"
+          }
+        }
+      }
     },
     "Done" : {
-      "comment" : "Upgrade screen › Top left (Button (icon)). Done once Pro is active"
+      "comment" : "Upgrade screen › Top left (Button (icon)). Done once Pro is active",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完了"
+          }
+        }
+      }
     },
     "Download" : {
-      "comment" : "Main window · Translate › Right pane (error) (Button). When the language isn't downloaded | Settings › Languages › Languages (Button)"
+      "comment" : "Main window · Translate › Right pane (error) (Button). When the language isn't downloaded | Settings › Languages › Languages (Button)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロード"
+          }
+        }
+      }
     },
     "Download ^[%lld Language](inflect: true)" : {
-      "comment" : "Onboarding › Languages step, primary button."
+      "comment" : "Onboarding › Languages step, primary button.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld言語をダウンロード"
+          }
+        }
+      }
     },
     "Download a language once, then use it anywhere." : {
-      "comment" : "Onboarding (first launch) › Welcome (Feature). Icon: wifi.slash"
+      "comment" : "Onboarding (first launch) › Welcome (Feature). Icon: wifi.slash",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一度ダウンロードすれば、どこでも使えます。"
+          }
+        }
+      }
     },
     "Downloaded" : {
-      "comment" : "Settings › Languages › Languages (Status)"
+      "comment" : "Settings › Languages › Languages (Status)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロード済み"
+          }
+        }
+      }
     },
     "Downloading languages…" : {
-      "comment" : "Onboarding (first launch) › All set step (Title)"
+      "comment" : "Onboarding (first launch) › All set step (Title)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "言語をダウンロード中…"
+          }
+        }
+      }
     },
     "Downloading…" : {
-      "comment" : "Settings › Languages › Languages (Status)"
+      "comment" : "Settings › Languages › Languages (Status)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロード中…"
+          }
+        }
+      }
     },
     "Each one downloads once and stays on this Mac. You can add more later in Settings." : {
-      "comment" : "Onboarding (first launch) › Languages step (Subtitle)"
+      "comment" : "Onboarding (first launch) › Languages step (Subtitle)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "言語は一度ダウンロードすれば、このMacに保存されます。あとから「設定」で追加することもできます。"
+          }
+        }
+      }
     },
     "Ends" : {
-      "comment" : "Settings › Pro › Plan card (Rows). Pro"
+      "comment" : "Settings › Pro › Plan card (Rows). Pro",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "終了日"
+          }
+        }
+      }
     },
     "Every feature, without limits" : {
-      "comment" : "Settings › Pro › Plan card (Value). Includes row"
+      "comment" : "Settings › Pro › Plan card (Value). Includes row",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべての機能を制限なく"
+          }
+        }
+      }
     },
     "Everything in Free, plus:" : {
-      "comment" : "Upgrade screen › Features (Lead-in)"
+      "comment" : "Upgrade screen › Features (Lead-in)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無料プランの機能に加えて："
+          }
+        }
+      }
     },
     "Everything is unlocked through %@. Keep it all with Pro." : {
-      "comment" : "Upgrade screen › Header (Subtitle). During the free days"
+      "comment" : "Upgrade screen › Header (Subtitle). During the free days",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@まで、すべての機能を使えます。Proにすれば、このまま使い続けられます。"
+          }
+        }
+      }
     },
     "Everything is unlocked through %@. Then the free plan gives you %lld translations a day." : {
       "localizations" : {
@@ -271,411 +879,1506 @@
             "state" : "new",
             "value" : "Everything is unlocked through %1$@. Then the free plan gives you %2$lld translations a day."
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@まで、すべての機能を使えます。その後は無料プランで1日%2$lld回まで翻訳できます。"
+          }
         }
       },
       "comment" : "Settings › Pro, during the free days. %@ is a date like \"Monday, October 26\"."
     },
     "Fast" : {
-      "comment" : "Settings › General › Translation quality option, and the fast end of the speaking speed slider."
+      "comment" : "Settings › General › Translation quality option (Fast / Best quality).",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "高速"
+          }
+        }
+      }
     },
     "Free plan" : {
-      "comment" : "Settings › Pro › Header (Title). Free plan and during the free days"
+      "comment" : "Settings › Pro › Header (Title). Free plan and during the free days",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無料プラン"
+          }
+        }
+      }
     },
     "Free translations reset at midnight." : {
-      "comment" : "Settings › Pro › Usage card (Note)"
+      "comment" : "Settings › Pro › Usage card (Note)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無料翻訳の回数は毎日0時にリセットされます。"
+          }
+        }
+      }
     },
     "General" : {
-      "comment" : "Settings › General › Window (Tab names)"
+      "comment" : "Settings › General › Window (Tab names)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一般"
+          }
+        }
+      }
     },
     "History is off" : {
-      "comment" : "Main window · Recent & Saved › Empty (history off) (Title)"
+      "comment" : "Main window · Recent & Saved › Empty (history off) (Title)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴はオフになっています"
+          }
+        }
+      }
     },
     "History:" : {
-      "comment" : "Settings › General › General (Label)"
+      "comment" : "Settings › General › General (Label)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴:"
+          }
+        }
+      }
     },
     "Includes" : {
-      "comment" : "Settings › Pro › Plan card (Rows). Pro"
+      "comment" : "Settings › Pro › Plan card (Rows). Pro",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "内容"
+          }
+        }
+      }
     },
     "Keep a history of translations" : {
-      "comment" : "Settings › General › General (Toggle)"
+      "comment" : "Settings › General › General (Toggle)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳の履歴を残す"
+          }
+        }
+      }
     },
     "Keeps your translations on this Mac until you clear them. Saved translations are never deleted automatically." : {
-      "comment" : "Settings › General › General (Note (on))"
+      "comment" : "Settings › General › General (Note (on))",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳は消去するまでこのMacに残ります。保存した翻訳は自動では削除されません。"
+          }
+        }
+      }
     },
     "Language" : {
-      "comment" : "Settings › Languages › Languages (Columns)"
+      "comment" : "Settings › Languages › Languages (Columns)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "言語"
+          }
+        }
+      }
     },
     "Language of your text" : {
-      "comment" : "Main window · Translate › Toolbar (Tooltip)"
+      "comment" : "Main window · Translate › Toolbar (Tooltip)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "入力テキストの言語"
+          }
+        }
+      }
     },
     "Language to translate into" : {
-      "comment" : "Main window · Translate › Toolbar (Tooltip)"
+      "comment" : "Main window · Translate › Toolbar (Tooltip)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳先の言語"
+          }
+        }
+      }
     },
     "Languages" : {
-      "comment" : "Main window · Recent & Saved › Table (Column headers). Saved column shows in Saved instead of When | Settings › General › Window (Tab names)"
+      "comment" : "Main window · Recent & Saved › Table (Column headers). Saved column shows in Saved instead of When | Settings › General › Window (Tab names)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "言語"
+          }
+        }
+      }
     },
     "Languages are shared with other apps on this Mac. To remove one, go to System Settings › General › Language & Region › Translation Languages." : {
-      "comment" : "Settings › Languages › Languages (Footer note)"
+      "comment" : "Settings › Languages › Languages (Footer note)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "言語データはこのMacのほかのAppと共有されます。削除するには、「システム設定」＞「一般」＞「言語と地域」＞「翻訳言語」を開いてください。"
+          }
+        }
+      }
     },
     "Lifetime" : {
-      "comment" : "Upgrade screen › Plan row 1 (Name / badge). Badge shown in capitals | Settings › Pro › Plan card (Value)"
+      "comment" : "Upgrade screen › Plan row 1 (Name / badge). Badge shown in capitals | Settings › Pro › Plan card (Value)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "買い切り"
+          }
+        }
+      }
     },
     "Lifetime (original purchase)" : {
-      "comment" : "Settings › Pro › Plan card (Value). Earlier paid buyers"
+      "comment" : "Settings › Pro › Plan card (Value). Earlier paid buyers",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "買い切り（以前のご購入）"
+          }
+        }
+      }
     },
     "Light" : {
-      "comment" : "Settings › General › General (Label / options)"
+      "comment" : "Settings › General › General (Label / options)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ライト"
+          }
+        }
+      }
     },
     "macOS shows the download progress in a separate window." : {
-      "comment" : "Onboarding (first launch) › All set step (Message)"
+      "comment" : "Onboarding (first launch) › All set step (Message)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロードの進行状況は、macOSの別のウインドウに表示されます。"
+          }
+        }
+      }
     },
     "Made by Mekarya" : {
-      "comment" : "About window › About (Footer)"
+      "comment" : "About window › About (Footer)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "制作：Mekarya"
+          }
+        }
+      }
     },
     "Manage Languages…" : {
-      "comment" : "Main window · Translate › Language menus (Menu item) | Menu bar › Translation menu (Item)"
+      "comment" : "Main window · Translate › Language menus (Menu item) | Menu bar › Translation menu (Item)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "言語を管理…"
+          }
+        }
+      }
     },
     "Manage Subscription…" : {
-      "comment" : "Upgrade screen › Footer (Links). Manage Subscription only with Yearly; Restore only without Pro | Settings › Pro › Plan card (Buttons). Yearly"
+      "comment" : "Upgrade screen › Footer (Links). Manage Subscription only with Yearly; Restore only without Pro | Settings › Pro › Plan card (Buttons). Yearly",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サブスクリプションを管理…"
+          }
+        }
+      }
     },
     "Move it back to Recent" : {
-      "comment" : "Main window · Recent & Saved › Detail pane footer (Saved) (Tooltip)"
+      "comment" : "Main window · Recent & Saved › Detail pane footer (Saved) (Tooltip)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴に戻す"
+          }
+        }
+      }
     },
     "New translations aren’t added to Recent." : {
-      "comment" : "Settings › General › General (Note (off))"
+      "comment" : "Settings › General › General (Note (off))",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しい翻訳は履歴に追加されません。"
+          }
+        }
+      }
     },
     "No %@ voice is on this Mac. Add one in System Settings › Accessibility › Read & Speak." : {
-      "comment" : "Main window · Translate › Right pane footer (Tooltip). No voice installed for that language"
+      "comment" : "Main window · Translate › Right pane footer (Tooltip). No voice installed for that language",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このMacには%@の音声がありません。「システム設定」＞「アクセシビリティ」＞「リーダーと読み上げ」で追加してください。"
+          }
+        }
+      }
     },
     "No account, and nothing is uploaded." : {
-      "comment" : "Onboarding (first launch) › Welcome (Feature)"
+      "comment" : "Onboarding (first launch) › Welcome (Feature)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アカウントは不要で、何もアップロードされません。"
+          }
+        }
+      }
     },
     "No daily limit" : {
-      "comment" : "Main window · Sidebar › Sidebar card (bottom) (Title). Shown to everyone without Pro, including during the free days | Main window · Sidebar › Sidebar card (bottom) (VoiceOver label / hint)"
+      "comment" : "Main window · Sidebar › Sidebar card (bottom) (Title). Shown to everyone without Pro, including during the free days | Main window · Sidebar › Sidebar card (bottom) (VoiceOver label / hint)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1日の上限なし"
+          }
+        }
+      }
     },
     "No Pro purchase found for this Apple Account." : {
-      "comment" : "Purchase messages › Restore (Message)"
+      "comment" : "Purchase messages › Restore (Message)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このApple AccountでのProの購入は見つかりませんでした。"
+          }
+        }
+      }
     },
     "No saved translations" : {
-      "comment" : "Main window · Recent & Saved › Empty (Saved) (Title)"
+      "comment" : "Main window · Recent & Saved › Empty (Saved) (Title)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存した翻訳はありません"
+          }
+        }
+      }
     },
     "No translations yet" : {
-      "comment" : "Main window · Recent & Saved › Empty (Recent) (Title)"
+      "comment" : "Main window · Recent & Saved › Empty (Recent) (Title)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳はまだありません"
+          }
+        }
+      }
     },
     "Not Available for This Pair" : {
-      "comment" : "Main window · Translate › Language menus (Section)"
+      "comment" : "Main window · Translate › Language menus (Section)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この組み合わせでは使用できません"
+          }
+        }
+      }
     },
     "Not downloaded" : {
-      "comment" : "Settings › Languages › Languages (Status) | Onboarding (first launch) › All set step (Status / button). Per language"
+      "comment" : "Settings › Languages › Languages (Status) | Onboarding (first launch) › All set step (Status / button). Per language",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未ダウンロード"
+          }
+        }
+      }
     },
     "Not Downloaded" : {
-      "comment" : "Main window · Translate › Language menus (Section)"
+      "comment" : "Main window · Translate › Language menus (Section)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未ダウンロード"
+          }
+        }
+      }
     },
     "Not now" : {
-      "comment" : "Upgrade screen › Top left (Tooltip)"
+      "comment" : "Upgrade screen › Top left (Tooltip)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "今はしない"
+          }
+        }
+      }
     },
     "Not Now" : {
-      "comment" : "Upgrade screen › Top left (Button (icon)). Done once Pro is active"
+      "comment" : "Upgrade screen › Top left (Button (icon)). Done once Pro is active",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "今はしない"
+          }
+        }
+      }
     },
     "Nothing you type leaves this Mac." : {
-      "comment" : "Main window · Translate › Right pane (empty) (Message)"
+      "comment" : "Main window · Translate › Right pane (empty) (Message)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "入力した内容がこのMacの外に送られることはありません。"
+          }
+        }
+      }
     },
     "Offline translation on this Mac." : {
-      "comment" : "About window › About (Tagline)"
+      "comment" : "About window › About (Tagline)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このMacで完結するオフライン翻訳。"
+          }
+        }
+      }
     },
     "On This Mac" : {
-      "comment" : "Main window · Translate › Language menus (Section)"
+      "comment" : "Main window · Translate › Language menus (Section)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このMacにある言語"
+          }
+        }
+      }
     },
     "One payment. No subscription." : {
-      "comment" : "Upgrade screen › Under button (Terms). Lifetime selected"
+      "comment" : "Upgrade screen › Under button (Terms). Lifetime selected",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1回払いのみ。サブスクリプションではありません。"
+          }
+        }
+      }
     },
     "Open in Translate" : {
-      "comment" : "Main window · Recent & Saved › Right-click menu (Items) | Main window · Recent & Saved › Detail pane footer (Button)"
+      "comment" : "Main window · Recent & Saved › Right-click menu (Items) | Main window · Recent & Saved › Detail pane footer (Button)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳画面で開く"
+          }
+        }
+      }
     },
     "Open Settings…" : {
-      "comment" : "Main window · Recent & Saved › Empty (history off) (Button)"
+      "comment" : "Main window · Recent & Saved › Empty (history off) (Button)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定を開く…"
+          }
+        }
+      }
     },
     "Open System Settings…" : {
-      "comment" : "Settings › Languages › Languages (Button)"
+      "comment" : "Settings › Languages › Languages (Button)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "システム設定を開く…"
+          }
+        }
+      }
     },
     "or double-click the row" : {
-      "comment" : "Main window · Recent & Saved › Detail pane footer (Hint)"
+      "comment" : "Main window · Recent & Saved › Detail pane footer (Hint)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "または行をダブルクリック"
+          }
+        }
+      }
     },
     "Original" : {
-      "comment" : "Main window · Recent & Saved › Table (Column headers). Saved column shows in Saved instead of When"
+      "comment" : "Main window · Recent & Saved › Table (Column headers). Saved column shows in Saved instead of When",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "原文"
+          }
+        }
+      }
     },
     "Otherwise, press ⌘⏎ to translate." : {
-      "comment" : "Settings › General › General (Note)"
+      "comment" : "Settings › General › General (Note)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オフの場合は⌘⏎で翻訳します。"
+          }
+        }
+      }
     },
     "Pay once" : {
-      "comment" : "Upgrade screen › Plan row 1 (Tagline)"
+      "comment" : "Upgrade screen › Plan row 1 (Tagline)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1回払い"
+          }
+        }
+      }
     },
     "Pick the languages you need, or add them later in Settings." : {
-      "comment" : "Onboarding (first launch) › Languages step (Footer). Nothing picked, nothing downloaded"
+      "comment" : "Onboarding (first launch) › Languages step (Footer). Nothing picked, nothing downloaded",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "必要な言語を選んでください。あとから「設定」で追加することもできます。"
+          }
+        }
+      }
     },
     "Plan" : {
-      "comment" : "Settings › Pro › Plan card (Rows). Pro"
+      "comment" : "Settings › Pro › Plan card (Rows). Pro",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プラン"
+          }
+        }
+      }
     },
     "Press ⌘⏎ to translate" : {
-      "comment" : "Main window · Translate › Right pane (empty) (Title). Nothing typed yet, Translate as you type off | Main window · Translate › Right pane (waiting) (Title). Text typed, Translate as you type off"
+      "comment" : "Main window · Translate › Right pane (empty) (Title). Nothing typed yet, Translate as you type off | Main window · Translate › Right pane (waiting) (Title). Text typed, Translate as you type off",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌘⏎で翻訳"
+          }
+        }
+      }
     },
     "Privacy Policy" : {
-      "comment" : "Upgrade screen › Footer (Links). Manage Subscription only with Yearly; Restore only without Pro | About window › About (Links)"
+      "comment" : "Upgrade screen › Footer (Links). Manage Subscription only with Yearly; Restore only without Pro | About window › About (Links)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プライバシーポリシー"
+          }
+        }
+      }
     },
     "Private, nothing uploaded" : {
-      "comment" : "Free days notice › Notice (Free item)"
+      "comment" : "Free days notice › Notice (Free item)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "何もアップロードされず安心"
+          }
+        }
+      }
     },
     "Pro" : {
-      "comment" : "PRO tags › Translate, Recent, Saved, Settings (Badge). Shown in capitals | Settings › General › Window (Tab names)"
+      "comment" : "PRO tags › Translate, Recent, Saved, Settings (Badge). Shown in capitals | Settings › General › Window (Tab names)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro"
+          }
+        }
+      }
     },
     "Pro adds" : {
-      "comment" : "Free days notice › Notice (Box heading). Items are the upgrade screen's feature list"
+      "comment" : "Free days notice › Notice (Box heading). Items are the upgrade screen's feature list",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proで使える機能"
+          }
+        }
+      }
     },
     "Pro is active" : {
-      "comment" : "Upgrade screen › After buying (Title)"
+      "comment" : "Upgrade screen › After buying (Title)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proが有効になりました"
+          }
+        }
+      }
     },
     "Pro removes the daily limit and unlocks every feature." : {
-      "comment" : "Settings › Pro › Header (Subtitle). Free plan"
+      "comment" : "Settings › Pro › Header (Subtitle). Free plan",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proなら1日の上限がなくなり、すべての機能を使えます。"
+          }
+        }
+      }
     },
     "Pronunciation" : {
-      "comment" : "Main window · Translate › Right pane (Pronunciation (locked)). Free plan; followed by the PRO tag | PRO tags › Under a translation (Feature name)"
+      "comment" : "Main window · Translate › Right pane (Pronunciation (locked)). Free plan; followed by the PRO tag | PRO tags › Under a translation (Feature name)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "発音"
+          }
+        }
+      }
     },
     "Pronunciation and read-aloud" : {
-      "comment" : "Upgrade screen › Features (Item)"
+      "comment" : "Upgrade screen › Features (Item)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "発音表示と読み上げ"
+          }
+        }
+      }
     },
     "Pronunciation: %@" : {
-      "comment" : "Main window · Translate › Right pane (VoiceOver label)"
+      "comment" : "Main window · Translate › Right pane (VoiceOver label)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "発音：%@"
+          }
+        }
+      }
     },
     "Purchases are turned off in Screen Time on this Mac." : {
-      "comment" : "Upgrade screen › Under button (Message)"
+      "comment" : "Upgrade screen › Under button (Message)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このMacのスクリーンタイムで購入が制限されています。"
+          }
+        }
+      }
     },
     "Purchases restored" : {
-      "comment" : "Purchase messages › Restore (Message)"
+      "comment" : "Purchase messages › Restore (Message)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "購入を復元しました"
+          }
+        }
+      }
     },
     "Purchasing…" : {
-      "comment" : "Upgrade screen › Purchase button while the purchase is in progress."
+      "comment" : "Upgrade screen › Purchase button while the purchase is in progress.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "購入中…"
+          }
+        }
+      }
     },
     "Quality:" : {
-      "comment" : "Settings › General › Form label for translation quality (Fast / Best quality)."
+      "comment" : "Settings › General › Form label for translation quality (Fast / Best quality).",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "品質:"
+          }
+        }
+      }
     },
     "Rate on the App Store" : {
-      "comment" : "About window › About (Links)"
+      "comment" : "About window › About (Links)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Storeで評価"
+          }
+        }
+      }
     },
     "Rate Translate Offline" : {
-      "comment" : "Menu bar › App menu (Item)"
+      "comment" : "Menu bar › App menu (Item)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate Offlineを評価"
+          }
+        }
+      }
     },
     "Read aloud" : {
-      "comment" : "PRO tags › Right pane, history detail (Feature name). Used in the tooltip and VoiceOver below"
+      "comment" : "PRO tags › Right pane, history detail (Feature name). Used in the tooltip and VoiceOver below",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "読み上げ"
+          }
+        }
+      }
     },
     "Ready" : {
-      "comment" : "Onboarding (first launch) › All set step (Status / button). Per language"
+      "comment" : "Onboarding (first launch) › All set step (Status / button). Per language",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "準備完了"
+          }
+        }
+      }
     },
     "Recent" : {
-      "comment" : "Main window · Sidebar › Sidebar (Item) | Menu bar › View menu (Items). ⌘1–⌘3, from the sidebar names"
+      "comment" : "Main window · Sidebar › Sidebar (Item) | Menu bar › View menu (Items). ⌘1–⌘3, from the sidebar names",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴"
+          }
+        }
+      }
     },
     "Recent translations" : {
-      "comment" : "Free days notice › Notice (Free item)"
+      "comment" : "Free days notice › Notice (Free item)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳の履歴"
+          }
+        }
+      }
     },
     "Remove every translation that isn’t saved" : {
-      "comment" : "Main window · Recent & Saved › Toolbar (Recent) (Tooltip)"
+      "comment" : "Main window · Recent & Saved › Toolbar (Recent) (Tooltip)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存していない翻訳をすべて削除"
+          }
+        }
+      }
     },
     "Remove from Saved" : {
-      "comment" : "Main window · Translate › Right pane footer (Button). Icon only (star) | Main window · Recent & Saved › Right-click menu (Items) | Main window · Recent & Saved › Detail pane footer (Recent) (Button / tooltip). Icon only (star)"
+      "comment" : "Main window · Translate › Right pane footer (Button). Icon only (star) | Main window · Recent & Saved › Right-click menu (Items) | Main window · Recent & Saved › Detail pane footer (Recent) (Button / tooltip). Icon only (star)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存済みから削除"
+          }
+        }
+      }
     },
     "Remove from Saved (⌘D)" : {
-      "comment" : "Main window · Translate › Right pane footer (Tooltip)"
+      "comment" : "Main window · Translate › Right pane footer (Tooltip)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存済みから削除（⌘D）"
+          }
+        }
+      }
     },
     "Renews" : {
-      "comment" : "Settings › Pro › Plan card (Rows). Pro"
+      "comment" : "Settings › Pro › Plan card (Rows). Pro",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "次回更新日"
+          }
+        }
+      }
     },
     "Renews every week. Cancel anytime." : {
-      "comment" : "Upgrade screen › Terms line under the Weekly plan."
+      "comment" : "Upgrade screen › Terms line under the Weekly plan.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "毎週自動で更新されます。いつでも解約できます。"
+          }
+        }
+      }
     },
     "Renews every year. Cancel anytime." : {
-      "comment" : "Upgrade screen › Under button (Terms). Yearly selected; with the price and period on the Yearly row, covers what App Review asks for"
+      "comment" : "Upgrade screen › Under button (Terms). Yearly selected; with the price and period on the Yearly row, covers what App Review asks for",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "毎年自動で更新されます。いつでも解約できます。"
+          }
+        }
+      }
     },
     "Restore Purchases" : {
-      "comment" : "Upgrade screen › Footer (Links). Manage Subscription only with Yearly; Restore only without Pro | Settings › Pro › Footer (Buttons)"
+      "comment" : "Upgrade screen › Footer (Links). Manage Subscription only with Yearly; Restore only without Pro | Settings › Pro › Footer (Buttons)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "購入を復元"
+          }
+        }
+      }
     },
     "Restoring…" : {
-      "comment" : "Upgrade screen › Footer (Links). Manage Subscription only with Yearly; Restore only without Pro | Settings › Pro › Footer (Buttons)"
+      "comment" : "Upgrade screen › Footer (Links). Manage Subscription only with Yearly; Restore only without Pro | Settings › Pro › Footer (Buttons)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "復元中…"
+          }
+        }
+      }
     },
     "Save" : {
-      "comment" : "Main window · Translate › Right pane footer (Button). Icon only (star) | Main window · Recent & Saved › Right-click menu (Items) | Main window · Recent & Saved › Detail pane footer (Recent) (Button / tooltip). Icon only (star)"
+      "comment" : "Main window · Translate › Right pane footer (Button). Icon only (star) | Main window · Recent & Saved › Right-click menu (Items) | Main window · Recent & Saved › Detail pane footer (Recent) (Button / tooltip). Icon only (star)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存"
+          }
+        }
+      }
     },
     "Save (⌘D)" : {
-      "comment" : "Main window · Translate › Right pane footer (Tooltip)"
+      "comment" : "Main window · Translate › Right pane footer (Tooltip)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存（⌘D）"
+          }
+        }
+      }
     },
     "Save Translation" : {
-      "comment" : "Main window · Recent & Saved › Edit › Undo (Undo name). Shows as “Undo Save Translation” | Menu bar › Translation menu (Item). ⌘D"
+      "comment" : "Main window · Recent & Saved › Edit › Undo (Undo name). Shows as “Undo Save Translation” | Menu bar › Translation menu (Item). ⌘D",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳を保存"
+          }
+        }
+      }
     },
     "Saved" : {
-      "comment" : "Main window · Sidebar › Sidebar (Item) | Main window · Recent & Saved › Table (Column headers). Saved column shows in Saved instead of When | Menu bar › View menu (Items). ⌘1–⌘3, from the sidebar names"
+      "comment" : "Main window · Sidebar › Sidebar (Item) | Main window · Recent & Saved › Table (Column headers). Saved column shows in Saved instead of When | Menu bar › View menu (Items). ⌘1–⌘3, from the sidebar names",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存済み"
+          }
+        }
+      }
     },
     "Saved phrases" : {
-      "comment" : "PRO tags › Right pane, history detail (Feature name) | Upgrade screen › Features (Item)"
+      "comment" : "PRO tags › Right pane, history detail (Feature name) | Upgrade screen › Features (Item)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フレーズの保存"
+          }
+        }
+      }
     },
     "Search" : {
-      "comment" : "Main window · Recent & Saved › Toolbar (Search placeholder)"
+      "comment" : "Main window · Recent & Saved › Toolbar (Search placeholder)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検索"
+          }
+        }
+      }
     },
     "See Pro Plans" : {
-      "comment" : "Free days notice › Notice (Buttons)"
+      "comment" : "Free days notice › Notice (Buttons)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proプランを見る"
+          }
+        }
+      }
     },
     "Selects this plan" : {
-      "comment" : "Upgrade screen › Plan rows (VoiceOver hint)"
+      "comment" : "Upgrade screen › Plan rows (VoiceOver hint)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このプランを選択します"
+          }
+        }
+      }
     },
     "Show All Languages" : {
-      "comment" : "Onboarding (first launch) › Languages step (Button)"
+      "comment" : "Onboarding (first launch) › Languages step (Button)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべての言語を表示"
+          }
+        }
+      }
     },
     "Show Pro plans" : {
-      "comment" : "Main window · Sidebar › Sidebar card (bottom) (Tooltip)"
+      "comment" : "Main window · Sidebar › Sidebar card (bottom) (Tooltip)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proプランを表示"
+          }
+        }
+      }
     },
     "Show pronunciation" : {
-      "comment" : "Settings › General › General (Toggle)"
+      "comment" : "Settings › General › General (Toggle)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "発音を表示"
+          }
+        }
+      }
     },
     "Show this translation in Translate" : {
-      "comment" : "Main window · Recent & Saved › Detail pane footer (Tooltip)"
+      "comment" : "Main window · Recent & Saved › Detail pane footer (Tooltip)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この翻訳を翻訳画面に表示"
+          }
+        }
+      }
     },
     "Shows Pro plans" : {
-      "comment" : "PRO tags › Any PRO tag (VoiceOver hint)"
+      "comment" : "PRO tags › Any PRO tag (VoiceOver hint)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proプランを表示します"
+          }
+        }
+      }
     },
     "Skip for Now" : {
-      "comment" : "Onboarding (first launch) › Languages step (Buttons). Continue when nothing is picked; Skip for Now only when languages are picked but the Mac is offline"
+      "comment" : "Onboarding (first launch) › Languages step (Buttons). Continue when nothing is picked; Skip for Now only when languages are picked but the Mac is offline",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "今はスキップ"
+          }
+        }
+      }
     },
     "Slow" : {
-      "comment" : "Settings › General › Slow end of the speaking speed slider."
+      "comment" : "Settings › General › Slow end of the speaking speed slider.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "遅い"
+          }
+        }
+      }
     },
     "Some languages didn’t download" : {
-      "comment" : "Onboarding (first launch) › All set step (Title)"
+      "comment" : "Onboarding (first launch) › All set step (Title)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一部の言語をダウンロードできませんでした"
+          }
+        }
+      }
     },
     "Speak" : {
-      "comment" : "Main window · Translate › Right pane footer (Button). Icon only | Main window · Recent & Saved › Detail pane footer (Button / tooltip)"
+      "comment" : "Main window · Translate › Right pane footer (Button). Icon only | Main window · Recent & Saved › Detail pane footer (Button / tooltip)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "読み上げる"
+          }
+        }
+      }
     },
     "Speak the translation" : {
-      "comment" : "Main window · Recent & Saved › Detail pane footer (Button / tooltip)"
+      "comment" : "Main window · Recent & Saved › Detail pane footer (Button / tooltip)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳を読み上げる"
+          }
+        }
+      }
     },
     "Speak the translation (⌥⌘S)" : {
-      "comment" : "Main window · Translate › Right pane footer (Tooltip)"
+      "comment" : "Main window · Translate › Right pane footer (Tooltip)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳を読み上げる（⌥⌘S）"
+          }
+        }
+      }
     },
     "Speak Translation" : {
-      "comment" : "Menu bar › Translation menu (Item). ⌥⌘S"
+      "comment" : "Menu bar › Translation menu (Item). ⌥⌘S",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳を読み上げる"
+          }
+        }
+      }
     },
     "Speaking speed" : {
-      "comment" : "Settings › General › Accessibility label of the speaking speed slider."
+      "comment" : "Settings › General › Accessibility label of the speaking speed slider.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "読み上げ速度"
+          }
+        }
+      }
     },
     "Speaking speed:" : {
-      "comment" : "Settings › General › Form label for the speaking speed slider."
+      "comment" : "Settings › General › Form label for the speaking speed slider.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "読み上げ速度:"
+          }
+        }
+      }
+    },
+    "SpeakingSpeed.Fast" : {
+      "comment" : "Settings › General › Fast end of the speaking speed slider.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Fast"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "速い"
+          }
+        }
+      }
     },
     "Start Translating" : {
-      "comment" : "Main window · Recent & Saved › Empty (Recent, Saved) (Button) | Onboarding (first launch) › All set step (Button)"
+      "comment" : "Main window · Recent & Saved › Empty (Recent, Saved) (Button) | Onboarding (first launch) › All set step (Button)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳をはじめる"
+          }
+        }
+      }
     },
     "Start Weekly Plan" : {
-      "comment" : "Upgrade screen › Purchase button when the Weekly plan is selected."
+      "comment" : "Upgrade screen › Purchase button when the Weekly plan is selected.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "週間プランを開始"
+          }
+        }
+      }
     },
     "Status" : {
-      "comment" : "Settings › Languages › Languages (Columns)"
+      "comment" : "Settings › Languages › Languages (Columns)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "状況"
+          }
+        }
+      }
     },
     "Stays on this Mac" : {
-      "comment" : "Onboarding (first launch) › Welcome (Feature)"
+      "comment" : "Onboarding (first launch) › Welcome (Feature)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このMacの中で完結"
+          }
+        }
+      }
     },
     "Still free" : {
-      "comment" : "Free days notice › Notice (Box heading)"
+      "comment" : "Free days notice › Notice (Box heading)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "引き続き無料"
+          }
+        }
+      }
     },
     "Stop" : {
-      "comment" : "Main window · Translate › Right pane footer (Button). Icon only | Main window · Recent & Saved › Detail pane footer (Button / tooltip)"
+      "comment" : "Main window · Translate › Right pane footer (Button). Icon only | Main window · Recent & Saved › Detail pane footer (Button / tooltip)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "停止"
+          }
+        }
+      }
     },
     "Stop speaking" : {
-      "comment" : "Main window · Translate › Right pane footer (Tooltip) | Main window · Recent & Saved › Detail pane footer (Button / tooltip)"
+      "comment" : "Main window · Translate › Right pane footer (Tooltip) | Main window · Recent & Saved › Detail pane footer (Button / tooltip)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "読み上げを停止"
+          }
+        }
+      }
     },
     "Stop Speaking" : {
-      "comment" : "Menu bar › Translation menu (Item). ⌥⌘S"
+      "comment" : "Menu bar › Translation menu (Item). ⌥⌘S",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "読み上げを停止"
+          }
+        }
+      }
     },
     "Swap Languages" : {
-      "comment" : "Main window · Translate › Toolbar (Button). Icon only; name used by VoiceOver | Menu bar › Translation menu (Item). ⇧⌘S"
+      "comment" : "Main window · Translate › Toolbar (Button). Icon only; name used by VoiceOver | Menu bar › Translation menu (Item). ⇧⌘S",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "言語を入れ替え"
+          }
+        }
+      }
     },
     "Swap languages (⇧⌘S)" : {
-      "comment" : "Main window · Translate › Toolbar (Tooltip)"
+      "comment" : "Main window · Translate › Toolbar (Tooltip)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "言語を入れ替え（⇧⌘S）"
+          }
+        }
+      }
     },
     "Switch to Lifetime…" : {
-      "comment" : "Settings › Pro › Plan card (Buttons). Yearly"
+      "comment" : "Settings › Pro › Plan card (Buttons). Yearly",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "買い切りに切り替える…"
+          }
+        }
+      }
     },
     "Terms of Use" : {
-      "comment" : "Upgrade screen › Footer (Links). Manage Subscription only with Yearly; Restore only without Pro"
+      "comment" : "Upgrade screen › Footer (Links). Manage Subscription only with Yearly; Restore only without Pro",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "利用規約"
+          }
+        }
+      }
     },
     "Text to translate" : {
-      "comment" : "Main window · Translate › Left pane (VoiceOver label)"
+      "comment" : "Main window · Translate › Left pane (VoiceOver label)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳するテキスト"
+          }
+        }
+      }
     },
     "Thanks for buying Translate Offline early. Pro comes with your original purchase." : {
-      "comment" : "Upgrade screen › After buying (Message). Earlier paid buyers"
+      "comment" : "Upgrade screen › After buying (Message). Earlier paid buyers",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "早くからTranslate Offlineをご購入いただき、ありがとうございます。以前のご購入にProが含まれています。"
+          }
+        }
+      }
     },
     "Thanks for supporting Translate Offline." : {
-      "comment" : "Upgrade screen › After buying (Message). Lifetime | Settings › Pro › Header (Subtitle). Pro"
+      "comment" : "Upgrade screen › After buying (Message). Lifetime | Settings › Pro › Header (Subtitle). Pro",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate Offlineを応援していただき、ありがとうございます。"
+          }
+        }
+      }
     },
     "Thanks for supporting Translate Offline. Ends on %@." : {
-      "comment" : "Upgrade screen › After buying (Message). Yearly, cancelled"
+      "comment" : "Upgrade screen › After buying (Message). Yearly, cancelled",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate Offlineを応援していただき、ありがとうございます。%@に終了します。"
+          }
+        }
+      }
     },
     "Thanks for supporting Translate Offline. Renews on %@." : {
-      "comment" : "Upgrade screen › After buying (Message). Yearly"
+      "comment" : "Upgrade screen › After buying (Message). Yearly",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate Offlineを応援していただき、ありがとうございます。%@に更新されます。"
+          }
+        }
+      }
     },
     "Thanks for trying everything in Translate Offline. Starting tomorrow, you’ll be on the free plan." : {
-      "comment" : "Free days notice › Notice (Message)"
+      "comment" : "Free days notice › Notice (Message)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate Offlineのすべての機能をお試しいただき、ありがとうございます。明日からは無料プランになります。"
+          }
+        }
+      }
     },
     "Thanks for trying everything in Translate Offline. You’re now on the free plan, and Pro is there whenever you want more." : {
-      "comment" : "Free days notice › Notice (Message)"
+      "comment" : "Free days notice › Notice (Message)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate Offlineのすべての機能をお試しいただき、ありがとうございます。現在は無料プランです。もっと使いたくなったら、いつでもProをご利用いただけます。"
+          }
+        }
+      }
     },
     "the detected language" : {
-      "comment" : "Translation errors › Right pane (error) (Stand-in name). Used as {source} with Detect Language"
+      "comment" : "Translation errors › Right pane (error) (Stand-in name). Used as {source} with Detect Language",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検出された言語"
+          }
+        }
+      }
     },
     "There’s nothing to translate." : {
-      "comment" : "Translation errors › Right pane (error) (Message)"
+      "comment" : "Translation errors › Right pane (error) (Message)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳するテキストがありません。"
+          }
+        }
+      }
     },
     "These languages now work offline." : {
-      "comment" : "Onboarding (first launch) › All set step (Message)"
+      "comment" : "Onboarding (first launch) › All set step (Message)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "これらの言語をオフラインで使えるようになりました。"
+          }
+        }
+      }
     },
     "This is how translations will sound." : {
-      "comment" : "Settings › General › General (Sample read aloud). Spoken after moving the slider"
+      "comment" : "Settings › General › General (Sample read aloud). Spoken after moving the slider",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳はこのように読み上げられます。"
+          }
+        }
+      }
     },
     "This removes every translation in Recent. Saved translations are kept." : {
-      "comment" : "Main window · Recent & Saved › Clear confirmation (Message)"
+      "comment" : "Main window · Recent & Saved › Clear confirmation (Message)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴にあるすべての翻訳が削除されます。保存した翻訳は残ります。"
+          }
+        }
+      }
     },
     "Translate" : {
-      "comment" : "Main window · Sidebar › Sidebar (Item) | Menu bar › View menu (Items). ⌘1–⌘3, from the sidebar names"
+      "comment" : "Main window · Sidebar › Sidebar (Item) | Menu bar › View menu (Items). ⌘1–⌘3, from the sidebar names",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳"
+          }
+        }
+      }
     },
     "Translate as you type" : {
-      "comment" : "Free days notice › Notice (Free item) | Settings › General › General (Toggle)"
+      "comment" : "Free days notice › Notice (Free item) | Settings › General › General (Toggle)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "入力しながら翻訳"
+          }
+        }
+      }
     },
     "Translate from" : {
-      "comment" : "Main window · Translate › Toolbar (Menu label)"
+      "comment" : "Main window · Translate › Toolbar (Menu label)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳元"
+          }
+        }
+      }
     },
     "Translate Now" : {
-      "comment" : "Menu bar › Translation menu (Item). ⌘⏎"
+      "comment" : "Menu bar › Translation menu (Item). ⌘⏎",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "今すぐ翻訳"
+          }
+        }
+      }
     },
     "Translate Offline" : {
-      "comment" : "About window › About (Title)"
+      "comment" : "About window › About (Title)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate Offline"
+          }
+        }
+      }
     },
     "Translate Offline Pro" : {
-      "comment" : "Settings › Pro › Header (Title / badge). Pro"
+      "comment" : "Settings › Pro › Header (Title / badge). Pro",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate Offline Pro"
+          }
+        }
+      }
     },
     "Translate text between languages on this Mac." : {
-      "comment" : "Onboarding (first launch) › Welcome (Subtitle)"
+      "comment" : "Onboarding (first launch) › Welcome (Subtitle)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このMacで、さまざまな言語のテキストを翻訳できます。"
+          }
+        }
+      }
     },
     "Translate to" : {
-      "comment" : "Main window · Translate › Toolbar (Menu label)"
+      "comment" : "Main window · Translate › Toolbar (Menu label)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳先"
+          }
+        }
+      }
     },
     "Translate without limits." : {
-      "comment" : "Upgrade screen › Header (Subtitle). Free plan"
+      "comment" : "Upgrade screen › Header (Subtitle). Free plan",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "回数を気にせず翻訳できます。"
+          }
+        }
+      }
     },
     "Translating from %@ isn’t available. Choose another language." : {
-      "comment" : "Translation errors › Right pane (error) (Message)"
+      "comment" : "Translation errors › Right pane (error) (Message)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@からの翻訳には対応していません。別の言語を選んでください。"
+          }
+        }
+      }
     },
     "Translating into %@ isn’t available. Choose another language." : {
-      "comment" : "Translation errors › Right pane (error) (Message)"
+      "comment" : "Translation errors › Right pane (error) (Message)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@への翻訳には対応していません。別の言語を選んでください。"
+          }
+        }
+      }
     },
     "Translating…" : {
-      "comment" : "Main window · Translate › Right pane header (Status). Only when a translation takes a moment"
+      "comment" : "Main window · Translate › Right pane header (Status). Only when a translation takes a moment",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳中…"
+          }
+        }
+      }
     },
     "Translation" : {
-      "comment" : "Main window · Recent & Saved › Table (Column headers). Saved column shows in Saved instead of When | Menu bar › Translation menu (Menu title)"
+      "comment" : "Main window · Recent & Saved › Table (Column headers). Saved column shows in Saved instead of When | Menu bar › Translation menu (Menu title)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳"
+          }
+        }
+      }
     },
     "Translation between %@ and %@ isn’t available. Choose another language." : {
       "localizations" : {
@@ -684,57 +2387,191 @@
             "state" : "new",
             "value" : "Translation between %1$@ and %2$@ isn’t available. Choose another language."
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@と%2$@の間の翻訳には対応していません。別の言語を選んでください。"
+          }
         }
       },
       "comment" : "Translation errors › Right pane (error) (Message)"
     },
     "Translation quality" : {
-      "comment" : "Settings › General › General (VoiceOver label). The Fast / Best quality switch"
+      "comment" : "Settings › General › General (VoiceOver label). The Fast / Best quality switch",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳品質"
+          }
+        }
+      }
     },
     "Translation:" : {
-      "comment" : "Settings › General › General (Label)"
+      "comment" : "Settings › General › General (Label)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳:"
+          }
+        }
+      }
     },
     "Translations appear as you type" : {
-      "comment" : "Main window · Translate › Right pane (empty) (Title). Nothing typed yet | Onboarding (first launch) › Welcome (Feature)"
+      "comment" : "Main window · Translate › Right pane (empty) (Title). Nothing typed yet | Onboarding (first launch) › Welcome (Feature)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "入力すると、すぐに翻訳されます"
+          }
+        }
+      }
     },
     "Translations left today" : {
-      "comment" : "Settings › Pro › Usage card (Meter). Free plan"
+      "comment" : "Settings › Pro › Usage card (Meter). Free plan",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "今日の残り回数"
+          }
+        }
+      }
     },
     "Translations you make show up here. They stay on this Mac." : {
-      "comment" : "Main window · Recent & Saved › Empty (Recent) (Message)"
+      "comment" : "Main window · Recent & Saved › Empty (Recent) (Message)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳した内容がここに表示されます。データはこのMacに保存されます。"
+          }
+        }
+      }
     },
     "Try Again" : {
-      "comment" : "Upgrade screen › Under button (Button) | Onboarding (first launch) › All set step (Status / button). Per language"
+      "comment" : "Upgrade screen › Under button (Button) | Onboarding (first launch) › All set step (Status / button). Per language",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "やり直す"
+          }
+        }
+      }
     },
     "Try again, or add them later in Settings." : {
-      "comment" : "Onboarding (first launch) › All set step (Message)"
+      "comment" : "Onboarding (first launch) › All set step (Message)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "もう一度試すか、あとから「設定」で追加してください。"
+          }
+        }
+      }
     },
     "Try again, or try shorter text." : {
-      "comment" : "Translation errors › Right pane (error) (Message)"
+      "comment" : "Translation errors › Right pane (error) (Message)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "もう一度試すか、テキストを短くしてお試しください。"
+          }
+        }
+      }
     },
     "Turn on “Keep a history of translations” in Settings to see translations here." : {
-      "comment" : "Main window · Recent & Saved › Empty (history off) (Message)"
+      "comment" : "Main window · Recent & Saved › Empty (history off) (Message)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「設定」で「翻訳の履歴を残す」をオンにすると、ここに翻訳が表示されます。"
+          }
+        }
+      }
     },
     "Type or paste anything." : {
-      "comment" : "Onboarding (first launch) › Welcome (Feature)"
+      "comment" : "Onboarding (first launch) › Welcome (Feature)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "どんなテキストも、入力またはペーストするだけ。"
+          }
+        }
+      }
     },
     "Type or paste text" : {
-      "comment" : "Main window · Translate › Left pane (Placeholder)"
+      "comment" : "Main window · Translate › Left pane (Placeholder)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "テキストを入力またはペースト"
+          }
+        }
+      }
     },
     "Unlimited translations" : {
-      "comment" : "Upgrade screen › Features (Item). Shared with the free days notice; must match the website"
+      "comment" : "Upgrade screen › Features (Item). Shared with the free days notice; must match the website",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳回数の制限なし"
+          }
+        }
+      }
     },
     "Upgrade to Pro" : {
-      "comment" : "Main window · Sidebar › Sidebar card (bottom) (Subtitle) | Main window · Sidebar › Sidebar card (bottom) (VoiceOver label / hint) | Upgrade screen › Header (Title)"
+      "comment" : "Main window · Sidebar › Sidebar card (bottom) (Subtitle) | Main window · Sidebar › Sidebar card (bottom) (VoiceOver label / hint) | Upgrade screen › Header (Title)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proにアップグレード"
+          }
+        }
+      }
     },
     "Upgrade to Pro…" : {
-      "comment" : "Main window · Translate › Right pane (daily limit) (Button) | Settings › Pro › Footer (Buttons) | Menu bar › App menu (Item). Without Pro"
+      "comment" : "Main window · Translate › Right pane (daily limit) (Button) | Settings › Pro › Footer (Buttons) | Menu bar › App menu (Item). Without Pro",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proにアップグレード…"
+          }
+        }
+      }
     },
     "Uses Apple Intelligence for more natural translations in every language, with nothing to download. Each one takes a moment longer. Still works offline." : {
-      "comment" : "Settings › General › General (Note (Best quality))"
+      "comment" : "Settings › General › General (Note (Best quality))",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple Intelligenceを使って、すべての言語をより自然に翻訳します。ダウンロードは不要です。翻訳ごとに少し時間がかかりますが、オフラインでも使えます。"
+          }
+        }
+      }
     },
     "Uses the languages downloaded to this Mac. Quick enough to translate as you type." : {
-      "comment" : "Settings › General › General (Note (Fast))"
+      "comment" : "Settings › General › General (Note (Fast))",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このMacにダウンロードした言語を使います。入力しながら翻訳できる速さです。"
+          }
+        }
+      }
     },
     "Version %@ (%@)" : {
       "localizations" : {
@@ -743,63 +2580,213 @@
             "state" : "new",
             "value" : "Version %1$@ (%2$@)"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バージョン%1$@（%2$@）"
+          }
         }
       },
       "comment" : "About window › About (Version)"
     },
     "Website" : {
-      "comment" : "About window › About (Links)"
+      "comment" : "About window › About (Links)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウェブサイト"
+          }
+        }
+      }
     },
     "Weekly" : {
-      "comment" : "Upgrade screen / Settings › Pro › Plan name."
+      "comment" : "Upgrade screen / Settings › Pro › Plan name.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "週間プラン"
+          }
+        }
+      }
     },
     "Welcome" : {
-      "comment" : "Onboarding (first launch) › Window (Title)"
+      "comment" : "Onboarding (first launch) › Window (Title)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ようこそ"
+          }
+        }
+      }
     },
     "Welcome to Translate Offline" : {
-      "comment" : "Onboarding (first launch) › Welcome (Title) | Menu bar › Help menu (Item). Reopens onboarding"
+      "comment" : "Onboarding (first launch) › Welcome (Title) | Menu bar › Help menu (Item). Reopens onboarding",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate Offlineへようこそ"
+          }
+        }
+      }
     },
     "When" : {
-      "comment" : "Main window · Recent & Saved › Table (Column headers). Saved column shows in Saved instead of When"
+      "comment" : "Main window · Recent & Saved › Table (Column headers). Saved column shows in Saved instead of When",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "日時"
+          }
+        }
+      }
     },
     "Which languages do you need?" : {
-      "comment" : "Onboarding (first launch) › Languages step (Title)"
+      "comment" : "Onboarding (first launch) › Languages step (Title)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "どの言語が必要ですか？"
+          }
+        }
+      }
     },
     "Works without internet" : {
-      "comment" : "Onboarding (first launch) › Welcome (Feature). Icon: wifi.slash"
+      "comment" : "Onboarding (first launch) › Welcome (Feature). Icon: wifi.slash",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インターネットなしで使える"
+          }
+        }
+      }
     },
     "Yearly" : {
-      "comment" : "Upgrade screen › Plan row 2 (Name) | Settings › Pro › Plan card (Value)"
+      "comment" : "Upgrade screen › Plan row 2 (Name) | Settings › Pro › Plan card (Value)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "年間プラン"
+          }
+        }
+      }
     },
     "You can download languages anytime in Settings." : {
-      "comment" : "Onboarding (first launch) › All set step (Message). Nothing chosen"
+      "comment" : "Onboarding (first launch) › All set step (Message). Nothing chosen",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "言語はいつでも「設定」からダウンロードできます。"
+          }
+        }
+      }
     },
     "Your free days end today" : {
-      "comment" : "Free days notice › Notice (Title). Last free day (day 3)"
+      "comment" : "Free days notice › Notice (Title). Last free day (day 3)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無料期間は今日で終わります"
+          }
+        }
+      }
     },
     "Your free days have ended" : {
-      "comment" : "Free days notice › Notice (Title). First open after the free days, if day 3 was missed"
+      "comment" : "Free days notice › Notice (Title). First open after the free days, if day 3 was missed",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無料期間が終了しました"
+          }
+        }
+      }
     },
     "Your purchase is waiting for approval. Pro unlocks as soon as it’s approved." : {
-      "comment" : "Purchase messages › Upgrade screen, Settings › Pro (Message). Ask to Buy"
+      "comment" : "Purchase messages › Upgrade screen, Settings › Pro (Message). Ask to Buy",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "購入の承認を待っています。承認されると、すぐにProを使えるようになります。"
+          }
+        }
+      }
     },
     "Your text is still here. Free translations reset at midnight, and Pro removes the daily limit." : {
-      "comment" : "Main window · Translate › Right pane (daily limit) (Message)"
+      "comment" : "Main window · Translate › Right pane (daily limit) (Message)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "入力したテキストはそのまま残っています。無料翻訳の回数は毎日0時にリセットされます。Proなら1日の上限はありません。"
+          }
+        }
+      }
     },
     "Your yearly plan is still active. To avoid another charge, cancel it in Manage Subscription." : {
-      "comment" : "Upgrade screen › After buying (Message). Bought Lifetime while Yearly still runs | Settings › Pro › Plan card (Note). Lifetime bought while Yearly still runs"
+      "comment" : "Upgrade screen › After buying (Message). Bought Lifetime while Yearly still runs | Settings › Pro › Plan card (Note). Lifetime bought while Yearly still runs",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "年間プランはまだ有効です。次回の請求を避けるには、「サブスクリプションを管理」から解約してください。"
+          }
+        }
+      }
     },
     "You’re all set" : {
-      "comment" : "Onboarding (first launch) › All set step (Title)"
+      "comment" : "Onboarding (first launch) › All set step (Title)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "準備ができました"
+          }
+        }
+      }
     },
     "You’re offline. Connect to download, or skip for now." : {
-      "comment" : "Onboarding (first launch) › Languages step (Warning). No internet"
+      "comment" : "Onboarding (first launch) › Languages step (Warning). No internet",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オフラインです。インターネットに接続してダウンロードするか、今はスキップしてください。"
+          }
+        }
+      }
     },
     "You’ve used today’s %lld free translations" : {
-      "comment" : "Main window · Translate › Result pane title when the free plan’s daily limit is used up."
+      "comment" : "Main window · Translate › Result pane title when the free plan’s daily limit is used up.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "今日の無料翻訳%lld回を使い切りました"
+          }
+        }
+      }
     },
     "“Translate as you type” is off in Settings." : {
-      "comment" : "Main window · Translate › Right pane (waiting) (Message)"
+      "comment" : "Main window · Translate › Right pane (waiting) (Message)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「設定」で「入力しながら翻訳」がオフになっています。"
+          }
+        }
+      }
     }
   },
   "version" : "1.3"
