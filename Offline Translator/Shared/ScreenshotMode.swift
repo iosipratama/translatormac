@@ -31,7 +31,7 @@ enum ScreenshotMode {
             for: TranslationHistory.self,
             configurations: ModelConfiguration(isStoredInMemoryOnly: true)
         )
-        for sample in sampleTrip {
+        for sample in sampleTrip(forAppLanguage: Bundle.main.preferredLocalizations.first) {
             let entry = TranslationHistory(
                 sourceText: sample.text,
                 translatedText: sample.translation,
@@ -61,6 +61,64 @@ enum ScreenshotMode {
         var hoursAgo: Double
         var isSaved = false
     }
+
+    /// The trip that fits the language the app is showing, so localized App
+    /// Store screenshots show someone from that country travelling.
+    private static func sampleTrip(forAppLanguage language: String?) -> [Sample] {
+        switch language {
+        case "ja": japaneseTrip
+        default: sampleTrip
+        }
+    }
+
+    /// A Japanese traveller's week, newest first: Seoul today, a work trip
+    /// and Paris before it. Translations come from Apple's on-device models.
+    private static let japaneseTrip: [Sample] = [
+        Sample(source: "ja", target: "ko",
+               text: "チェックアウトの後、夕方まで荷物を預かってもらえますか？空港行きのバスは午後5時に出ます。",
+               translation: "체크아웃 후에 저녁까지 짐을 맡겨주실 수 있나요? 공항 가는 버스는 오후 5시에 출발합니다.",
+               hoursAgo: 0.2, isSaved: true),
+        Sample(source: "ko", target: "ja",
+               text: "조식은 2층 레스토랑에서 오전 7시부터 10시까지 제공됩니다.",
+               translation: "朝食は2階レストランで午前7時から10時まで提供されます。",
+               hoursAgo: 1.4),
+        Sample(source: "ja", target: "ko",
+               text: "辛さ控えめでお願いできますか？",
+               translation: "매운맛을 줄여서 부탁드릴 수 있나요?",
+               hoursAgo: 3, isSaved: true),
+        Sample(source: "ja", target: "ko",
+               text: "明洞駅の6番出口までお願いします。",
+               translation: "명동역 6번 출구까지 부탁드립니다.",
+               hoursAgo: 5, isSaved: true),
+        Sample(source: "ko", target: "ja",
+               text: "지하철 2호선은 공사로 인해 오늘 밤 11시까지만 운행합니다.",
+               translation: "地下鉄2号線は工事のため今夜11時まで運行します。",
+               hoursAgo: 20),
+        Sample(source: "ja", target: "ko",
+               text: "甲殻類のアレルギーがあります。この料理にエビやカニは入っていますか？",
+               translation: "갑각류 알레르기가 있습니다. 이 요리에 게나 새우가 들어있나요?",
+               hoursAgo: 26, isSaved: true),
+        Sample(source: "ja", target: "en",
+               text: "部屋のWi-Fiが昨晩からつながりません。見ていただけますか？",
+               translation: "The Wi-Fi in the room hasn't been connected since last night. Could you please check it?",
+               hoursAgo: 49, isSaved: true),
+        Sample(source: "en", target: "ja",
+               text: "Your package will be delivered between 2 and 5 p.m. Please make sure someone is available to sign for it.",
+               translation: "あなたの荷物は午後2時から5時の間に配達されます。署名できる人がいることを確認してください。",
+               hoursAgo: 53),
+        Sample(source: "fr", target: "ja",
+               text: "En raison d'une grève, le trafic sera fortement perturbé sur la ligne RER B ce jeudi.",
+               translation: "ストライキのため、今週木曜日にRER B線の交通は大幅に混乱します。",
+               hoursAgo: 98),
+        Sample(source: "ja", target: "fr",
+               text: "今夜8時に2人でテラス席は空いていますか？",
+               translation: "Y a-t-il des places en terrasse disponibles pour nous deux à 20 heures ce soir ?",
+               hoursAgo: 100, isSaved: true),
+        Sample(source: "fr", target: "ja",
+               text: "Le musée est fermé le mardi. Les billets réservés en ligne sont valables toute la journée.",
+               translation: "博物館は火曜日に休館です。オンラインで予約したチケットは一日中有効です。",
+               hoursAgo: 122),
+    ]
 
     /// A week of travel, newest first: Kyoto today, Berlin and Paris before
     /// it. Translations come from Apple's on-device models, so they match
