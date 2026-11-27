@@ -68,6 +68,7 @@ enum ScreenshotMode {
         switch language {
         case "ja": japaneseTrip
         case "zh-Hans": chineseTrip
+        case "ko": koreanTrip
         default: sampleTrip
         }
     }
@@ -167,6 +168,55 @@ enum ScreenshotMode {
         Sample(source: "fr", target: "zh-Hans",
                text: "Le musée est fermé le mardi. Les billets réservés en ligne sont valables toute la journée.",
                translation: "博物馆周二关闭。在线预订的门票全天有效。",
+               hoursAgo: 122),
+    ]
+
+    /// A traveller from Korea, newest first: Osaka today, Paris before it.
+    /// Translations come from Apple's on-device models.
+    private static let koreanTrip: [Sample] = [
+        Sample(source: "ko", target: "ja",
+               text: "체크아웃 후에 저녁까지 짐을 맡아 주실 수 있나요?",
+               translation: "チェックアウト後に夕方まで荷物を預けていただけますか？",
+               hoursAgo: 0.2, isSaved: true),
+        Sample(source: "ja", target: "ko",
+               text: "朝食は2階のレストランで、7時から10時までです。",
+               translation: "아침 식사는 2층 레스토랑에서, 7시부터 10시까지입니다.",
+               hoursAgo: 1.4),
+        Sample(source: "ko", target: "ja",
+               text: "카드로 결제할 수 있나요?",
+               translation: "カードで決済できますか？",
+               hoursAgo: 3, isSaved: true),
+        Sample(source: "ko", target: "ja",
+               text: "오사카성 공원까지 가 주세요.",
+               translation: "大阪城公園まで行ってください。",
+               hoursAgo: 5, isSaved: true),
+        Sample(source: "ja", target: "ko",
+               text: "台風の影響で、明日の新幹線は午前中運休となります。",
+               translation: "태풍의 영향으로, 내일 신칸센은 오전 중 운휴됩니다.",
+               hoursAgo: 20),
+        Sample(source: "ko", target: "ja",
+               text: "갑각류 알레르기가 있어요. 이 요리에 새우나 게가 들어가나요?",
+               translation: "甲殻類のアレルギーがあります。この料理にエビやカニが入っていますか？",
+               hoursAgo: 26, isSaved: true),
+        Sample(source: "ko", target: "en",
+               text: "비행기가 결항됐어요. 내일 첫 비행기로 바꿔 주실 수 있나요?",
+               translation: "The flight has been canceled. Can you change it to the first flight tomorrow?",
+               hoursAgo: 49, isSaved: true),
+        Sample(source: "en", target: "ko",
+               text: "Tax-free shopping is handled at the service counter on the first floor. Please bring your passport and receipts.",
+               translation: "세금 면제 쇼핑은 1층 서비스 카운터에서 처리됩니다. 여권과 영수증을 지참해 주세요.",
+               hoursAgo: 53),
+        Sample(source: "fr", target: "ko",
+               text: "En raison d'une grève, le trafic sera fortement perturbé sur la ligne RER B ce jeudi.",
+               translation: "파업으로 인해 목요일 RER B 노선의 교통이 심하게 지연될 예정입니다.",
+               hoursAgo: 98),
+        Sample(source: "ko", target: "fr",
+               text: "오늘 밤 8시에 두 명, 테라스 자리 있나요?",
+               translation: "Y a-t-il deux places sur la terrasse ce soir à 20 heures ?",
+               hoursAgo: 100, isSaved: true),
+        Sample(source: "fr", target: "ko",
+               text: "Le musée est fermé le mardi. Les billets réservés en ligne sont valables toute la journée.",
+               translation: "박물관은 화요일에 휴관합니다. 온라인으로 예약한 티켓은 하루 종일 유효합니다.",
                hoursAgo: 122),
     ]
 
